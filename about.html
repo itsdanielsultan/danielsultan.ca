@@ -6,35 +6,29 @@
     <title>About me | Daniel Sultan</title>
     <meta
       name="description"
-      content="I live in Mississauga and work in personal banking at TD. Spin the miniature on my desk or explore my writing and artwork."
+      content="From teaching and personal banking to building a 3D model of my hometown. Turn the miniature on my desk and explore my writing."
     />
     <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://danielsultan.ca/about.html" />
-    <link rel="icon" href="assets/studio/d.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png" />
+    <link rel="icon" href="assets/studio/d.svg?v=20261213n" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png?v=20261213n" />
     <meta property="og:url" content="https://danielsultan.ca/about.html" />
     <meta property="og:title" content="About me | Daniel Sultan" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Daniel Sultan" />
     <meta
       property="og:description"
-      content="I live in Mississauga and work in personal banking at TD. Spin the miniature on my desk or explore my writing and artwork."
+      content="From teaching and personal banking to building a 3D model of my hometown. Turn the miniature on my desk and explore my writing."
     />
-    <meta property="og:image" content="https://danielsultan.ca/assets/studio/social.jpg" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/studio/pixel-card-about.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="A miniature Mississauga, two finance books and a laptop on Daniel Sultan’s desk."
-    />
+    <meta property="og:image:alt" content="Pixel portrait of Daniel Sultan smiling." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/social.jpg" />
-    <meta
-      name="twitter:image:alt"
-      content="A miniature Mississauga, two finance books and a laptop on Daniel Sultan’s desk."
-    />
-    <link rel="preload" href="assets/fraunces.woff2?v=20261213b" as="font" type="font/woff2" crossorigin />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/pixel-card-about.jpg" />
+    <meta name="twitter:image:alt" content="Pixel portrait of Daniel Sultan smiling." />
+    <link rel="preload" href="assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add("js");
@@ -42,21 +36,14 @@
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213f" />
-    <script src="desk.js?v=20261213f" defer></script>
+    <link rel="stylesheet" href="desk.css?v=20261213n" />
+    <script src="desk.js?v=20261213n" defer></script>
   </head>
   <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a href="./" class="brand" aria-label="Daniel Sultan, home"
-        ><img
-          class="avatar"
-          src="assets/studio/profile.webp"
-          width="124"
-          height="124"
-          alt=""
-          decoding="async"
-        /><span>Daniel Sultan</span></a
+      <a href="./" class="brand" aria-label="DS Daniel Sultan, home"
+        ><span class="monogram" aria-hidden="true">D<i>S</i></span> <span class="wordmark">Daniel Sultan</span></a
       >
       <nav id="navigation" aria-label="Main">
         <a href="portfolio.html">Projects</a><a href="history.html">Experience</a
@@ -164,22 +151,17 @@
     </header>
     <main id="main" tabindex="-1">
       <div class="frame">
-        <section class="biography" id="experience">
-          <img
-            class="portrait"
-            src="assets/studio/portrait.webp"
-            width="400"
-            height="400"
-            alt="Daniel Sultan"
-            decoding="async"
-          />
+        <section class="bio" id="experience">
           <div>
             <h1>About me</h1>
-            <p>I’m Daniel Sultan. I live in Mississauga, Ontario, and work in personal banking at TD.</p>
             <p>
-              I started out tutoring. Years later, while studying finance, I found myself writing the same kind of
-              step-by-step explanations I used with students. Those notes became
-              <a href="cire.html">two study sites</a>.
+              I’m Daniel Sultan. I live in Mississauga, Ontario, and work in personal banking at
+              <a class="ink-link" href="history.html#td">TD</a>.
+            </p>
+            <p>
+              I tutored students one-on-one and helped teach a Saturday Urdu class. When I started studying
+              finance, I still wrote my notes as if I were explaining a problem to a student. Those notes became
+              <a class="ink-link" href="cire.html">two free study guides</a>.
             </p>
             <div class="actions">
               <a class="ln button" href="history.html"
@@ -215,20 +197,27 @@
               ></a>
             </div>
           </div>
+          <figure class="me">
+            <img
+              class="portrait-about"
+              src="assets/studio/pixel-timber.png"
+              width="476" height="629"
+              alt="Pixel art of Daniel Sultan smiling in a grey and white shirt."
+              decoding="async"
+            />
+          </figure>
         </section>
         <section class="block profile-story" id="independent-work">
           <div>
             <h2>The city on my desk</h2>
             <p>
-              In September, I changed my profile banner to a view of downtown Mississauga I’d built in Blender. The
-              twisting towers on my desk are my miniature take on Absolute World.
+              How few buildings does it take to recognise Mississauga? For this miniature of
+              <a class="ink-link" href="future-mississauga.html">Future Mississauga</a>, I started with the curves
+              of Absolute World.
             </p>
-            <p>
-              More than a dozen people and teams have sent me photos, drawings or model files for
-              <a href="future-mississauga.html">Future Mississauga</a>.
-            </p>
-            <a class="ln" href="https://medium.com/@itsdanielsultan/a-mississauga-skyline-of-my-own-7ddab1452dfa"
-              ><span>See my original skyline</span
+            <p>Turn the model to see how the two towers twist as they rise.</p>
+            <a class="ln" href="./#desk"
+              ><span>Explore the desk</span
               ><svg
                 class="icon"
                 aria-hidden="true"
@@ -240,8 +229,8 @@
                 stroke-linejoin="round"
                 stroke-linecap="round"
               >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" /></svg
             ></a>
           </div>
           <div class="spin" id="miniature">
@@ -323,14 +312,9 @@
             <span role="status" class="visually-hidden"></span>
           </div>
         </section>
-        <span class="anchor" aria-hidden="true" id="learning"></span
-        ><span class="anchor" aria-hidden="true" id="training"></span
-        ><span class="anchor" aria-hidden="true" id="awards"></span
-        ><span class="anchor" aria-hidden="true" id="history-education-title"></span
-        ><span class="anchor" aria-hidden="true" id="education"></span>
         <section class="block" id="writing">
-          <div class="section-head">
-            <h2>Art and writing</h2>
+          <div class="chapter">
+            <h2>Writing and art</h2>
             <a class="ln" href="https://medium.com/@itsdanielsultan"
               ><span>More on Medium</span
               ><svg
@@ -349,41 +333,6 @@
             ></a>
           </div>
           <div class="lines">
-            <a class="line" href="https://conveneo.eu/artprize/gallery/CHA-5EBA0789"
-              ><span class="emblem"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="M7 2h10" />
-                  <path d="M5 6h14" />
-                  <rect width="18" height="12" x="3" y="10" rx="2" /></svg
-              ></span>
-              <div>
-                <h3>One More Version</h3>
-                <p>My entry in the Human After All exhibition at De Koepel in Haarlem, the Netherlands.</p>
-              </div>
-              <svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
             <a
               class="line"
               href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
@@ -408,7 +357,46 @@
               ></span>
               <div>
                 <h3>A subway to Square One?</h3>
-                <p>I asked City staff for the original transit studies and mapped the routes.</p>
+                <p>How a question to City staff turned into a 3D map of proposed subway routes.</p>
+              </div>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+            <a
+              class="line"
+              href="https://medium.com/@itsdanielsultan/future-mississauga-needed-a-little-more-room-fcfb93a6b653"
+              ><span class="emblem"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M10 12h4" />
+                  <path d="M10 8h4" />
+                  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+                  <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+                  <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
+              ></span>
+              <div>
+                <h3>Future Mississauga needed a little more room</h3>
+                <p>What happened when architects and local groups sent photos, drawings and models.</p>
               </div>
               <svg
                 class="icon"
@@ -467,7 +455,7 @@
                 <path d="M7 7h10v10" />
                 <path d="M7 17 17 7" /></svg
             ></a>
-            <a class="line" href="https://medium.com/@itsdanielsultan/i-wanted-to-build-a-game-1a72ee7dcdb5"
+            <a class="line" href="https://conveneo.eu/artprize/gallery/CHA-5EBA0789"
               ><span class="emblem"
                 ><svg
                   class="icon"
@@ -480,18 +468,13 @@
                   stroke-linejoin="round"
                   stroke-linecap="round"
                 >
-                  <path d="M13 7 8.7 2.7a2.41 2.41 0 0 0-3.4 0L2.7 5.3a2.41 2.41 0 0 0 0 3.4L7 13" />
-                  <path d="m8 6 2-2" />
-                  <path d="m18 16 2-2" />
-                  <path d="m17 11 4.3 4.3c.94.94.94 2.46 0 3.4l-2.6 2.6c-.94.94-2.46.94-3.4 0L11 17" />
-                  <path
-                    d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
-                  />
-                  <path d="m15 5 4 4" /></svg
+                  <path d="M7 2h10" />
+                  <path d="M5 6h14" />
+                  <rect width="18" height="12" x="3" y="10" rx="2" /></svg
               ></span>
               <div>
-                <h3>I wanted to build a game</h3>
-                <p>The sketches and tests behind my first Synapse board.</p>
+                <h3>One More Version</h3>
+                <p>My piece in the Human After All online gallery.</p>
               </div>
               <svg
                 class="icon"

@@ -6,29 +6,29 @@
     <title>Synapse | Daniel Sultan</title>
     <meta
       name="description"
-      content="Play a quick memory game based on Daniel Sultan’s handmade five-by-five board. See the sketches, prototype and finished tiles."
+      content="Test your memory in this solo browser version of my five-by-five board game."
     />
     <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://danielsultan.ca/synapse.html" />
-    <link rel="icon" href="assets/studio/d.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png" />
+    <link rel="icon" href="assets/studio/d.svg?v=20261213n" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png?v=20261213n" />
     <meta property="og:url" content="https://danielsultan.ca/synapse.html" />
     <meta property="og:title" content="Synapse | Daniel Sultan" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Daniel Sultan" />
     <meta
       property="og:description"
-      content="Play a quick memory game based on Daniel Sultan’s handmade five-by-five board. See the sketches, prototype and finished tiles."
+      content="Test your memory in this solo browser version of my five-by-five board game."
     />
-    <meta property="og:image" content="https://danielsultan.ca/assets/studio/social-synapse.jpg" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/studio/cover-synapse.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="The handmade Synapse game with a red border and removable tiles." />
+    <meta property="og:image:alt" content="A pattern of blue hexagonal tiles from the playable memory game." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/social-synapse.jpg" />
-    <meta name="twitter:image:alt" content="The handmade Synapse game with a red border and removable tiles." />
-    <link rel="preload" href="assets/fraunces.woff2?v=20261213b" as="font" type="font/woff2" crossorigin />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/cover-synapse.jpg" />
+    <meta name="twitter:image:alt" content="A pattern of blue hexagonal tiles from the playable memory game." />
+    <link rel="preload" href="assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add("js");
@@ -36,21 +36,14 @@
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213f" />
-    <script src="desk.js?v=20261213f" defer></script>
+    <link rel="stylesheet" href="desk.css?v=20261213n" />
+    <script src="desk.js?v=20261213n" defer></script>
   </head>
   <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a href="./" class="brand" aria-label="Daniel Sultan, home"
-        ><img
-          class="avatar"
-          src="assets/studio/profile.webp"
-          width="124"
-          height="124"
-          alt=""
-          decoding="async"
-        /><span>Daniel Sultan</span></a
+      <a href="./" class="brand" aria-label="DS Daniel Sultan, home"
+        ><span class="monogram" aria-hidden="true">D<i>S</i></span> <span class="wordmark">Daniel Sultan</span></a
       >
       <nav id="navigation" aria-label="Main">
         <a href="portfolio.html" aria-current="true">Projects</a><a href="history.html">Experience</a
@@ -175,7 +168,7 @@
               <path d="m15 18-6-6 6-6" /></svg
           ></a>
           <h1>Synapse</h1>
-          <p>A solo version of my two-player memory game.</p>
+          <p>Remember the pattern, hide the tiles and put them back.</p>
         </header>
         <div class="game" hidden>
           <div class="board" role="group" aria-label="Five by five game board"></div>
@@ -183,7 +176,7 @@
             <span class="turn" id="round">Round 1</span>
             <h2 id="play-title">Remember the tiles</h2>
             <p role="status" id="play-report" aria-atomic="true">
-              Look at the pattern for as long as you like. When you’re ready, hide the tiles and put them back.
+              Take as long as you like. Each round adds one more tile.
             </p>
             <div class="actions">
               <button type="button" id="play" class="button ln">
@@ -207,25 +200,18 @@
             </div>
           </div>
         </div>
-        <noscript
-          ><p>
-            Turn on JavaScript to play. You can still open the board photo and read the original build story below.
-          </p></noscript
-        >
-        <section class="block making">
-          <a
-            class="tile play-photo"
-            href="assets/studio/board.webp"
-            aria-label="Synapse, 5 images"
-            data-title="Synapse"
-            data-gallery='[["assets/studio/board.webp", "The finished board with removable hexagonal tiles."], ["assets/studio/concept.webp", "An early sketch of the five-by-five board."], ["assets/studio/assembly.webp", "Planning how the frame, backing and dividers fit together."], ["assets/studio/prototype.webp", "The red backing and a single tile."], ["assets/studio/tiles.webp", "The finished layout seen from above."]]'
-            ><img
-              src="assets/studio/board.webp"
-              width="1024"
-              height="768"
-              alt="The handmade Synapse board with a red rim and hexagonal tiles."
-              decoding="async"
-            /><span class="count"
+
+        <noscript><p>Turn on JavaScript to play. You can also read the story behind the board below.</p></noscript>
+        <section class="game-story">
+          <h2>How it started</h2>
+          <div>
+            <p>
+              I built the first version for two players. One person arranged the pieces and the other tried to
+              remember where they went. I swapped my hinged tile design for loose pieces so we could shuffle them
+              between rounds.
+            </p>
+            <a class="ln" href="https://medium.com/@itsdanielsultan/i-wanted-to-build-a-game-1a72ee7dcdb5"
+              ><span>Read the build story</span
               ><svg
                 class="icon"
                 aria-hidden="true"
@@ -237,37 +223,9 @@
                 stroke-linejoin="round"
                 stroke-linecap="round"
               >
-                <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-                <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
-                <circle cx="13" cy="7" r="1" fill="currentColor" />
-                <rect x="8" y="2" width="14" height="14" rx="2" /></svg
-              >5</span
-            ></a
-          >
-          <div>
-            <h2>From sketch to board</h2>
-            <p>
-              My first sketch had hinged tiles. I switched to loose pieces so players could shuffle them, set up a
-              new pattern and swap roles.
-            </p>
-            <div class="actions">
-              <a class="ln" href="https://medium.com/@itsdanielsultan/i-wanted-to-build-a-game-1a72ee7dcdb5"
-                ><span>Read the build story</span
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="M7 7h10v10" />
-                  <path d="M7 17 17 7" /></svg
-              ></a>
-            </div>
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
           </div>
         </section>
       </div>
@@ -394,64 +352,6 @@
       </div>
       <nav aria-label="Search results"></nav>
       <p role="status"></p>
-    </dialog>
-    <dialog id="lightbox" aria-labelledby="viewer-title">
-      <div class="photo-header">
-        <h2 id="viewer-title">Gallery</h2>
-        <button type="button" class="tool close" aria-label="Close gallery" autofocus>
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
-          </svg>
-        </button>
-      </div>
-      <div class="stage"></div>
-      <div class="photo-footer">
-        <button type="button" class="tool previous" aria-label="Previous image">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="m15 18-6-6 6-6" />
-          </svg>
-        </button>
-        <div aria-live="polite" aria-atomic="true">
-          <p id="photo-caption"></p>
-          <span id="counter"></span>
-        </div>
-        <button type="button" class="tool next" aria-label="Next image">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="m9 18 6-6-6-6" />
-          </svg>
-        </button>
-      </div>
     </dialog>
   </body>
 </html>

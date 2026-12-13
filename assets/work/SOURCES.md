@@ -2,27 +2,19 @@
 
 ## December 13, 2026
 
-The current desk is a Blender scene. Six camera and lighting combinations cover phones, tablets and desktops in daylight and at night. The desk, plants, skyline, laptop, cup, books, pencils and tabletop city are 3D objects. The 3D viewer in About uses only the tabletop city. Its eight still angles are a fallback for devices without the required graphics support. The project photographs, app screens, study dashboards and city views are separate sources.
+Daniel Sultan’s site uses three pixel portraits, a rendered desk and original project material. The portraits use a small fixed colour palette and a low-resolution grid. The site serves its pictures, icons and fonts locally.
 
-- [Current credits](../../proof.html) and [Future Mississauga sources](https://futuremississauga.com/sources.html) cover the atlas views. The downtown comparison uses matching existing and future views for each time of day. Close-ups show Absolute World, M3 and Exchange District. The laptop screen shows a city view with four of Daniel’s app icons.
-- [Synapse](https://medium.com/@itsdanielsultan/i-wanted-to-build-a-game-1a72ee7dcdb5) includes Daniel’s board photographs and sketches. [Erindale Community Centre](https://erindale-community-centre.vercel.app/) includes Daniel and Abdullah’s model and Fusion design. The [electromagnetic crane](https://itsdanielsultan.github.io/Physics-Website/) photographs show the test rig and its components.
-- Daniel’s Mac project captures show Remo, Wordkit, Minigames by Berry and Mic Mini Monitor. Each Raycast extension links to its published listing. Icons come from the corresponding extension directories and retain their [licence](../studio/raycast-LICENSE.txt).
-- The [TD](https://apps.apple.com/ca/app/td-canada/id358790776) and [BMO](https://apps.apple.com/ca/app/bmo-mobile-banking/id429080319) marks come from the publishers’ Canadian App Store listings. All brand marks belong to their owners.
-- The practice questions adapt exercises a1-14, a3-01 and a3-02 in Daniel’s [IFC Prep](https://github.com/itsdanielsultan/IFC-Prep) assessment bank. Course and web app previews show the public starting screens.
-- The social previews use the same original models, portrait, game photograph and fonts as the website. The site serves its images and fonts locally.
+- Three views of the desk at two times of day come from the Blender scene. The miniature in About runs locally in WebGL and has eight still angles as a fallback. The window and tabletop city are stylised.
+- The [Future Mississauga credits](../../proof.html#city-sources) and [atlas sources](https://futuremississauga.com/sources.html) cover the skyline comparison. Matching cameras show existing buildings and proposals. The three building studies are Daniel’s public renders of [M City M1 and M2](https://futuremississauga.com/building-mcity-pair.html), [Port Credit Lighthouse](https://futuremississauga.com/building-port-credit-lighthouse.html) and [Benares House](https://futuremississauga.com/building-benares-house.html). The building pages identify the design teams and reference material.
+- The [Synapse project](https://medium.com/@itsdanielsultan/i-wanted-to-build-a-game-1a72ee7dcdb5) documents the original board game. The version on this site and its link preview use the playable digital board.
+- The Mac galleries show Daniel’s captures of Remo, Wordkit, Minigames by Berry and Mic Mini Monitor. The extension icons come from the corresponding [Raycast directories](https://github.com/raycast/extensions) and retain their [licence](../studio/raycast-LICENSE.txt).
+- The [TD](https://apps.apple.com/ca/app/td-canada/id358790776) and [BMO](https://apps.apple.com/ca/app/bmo-mobile-banking/id429080319) identifiers come from their public app listings. The marks belong to their owners.
+- Practice questions adapt exercises a1-14, a3-01 and a3-02 in Daniel’s [IFC Prep](https://github.com/itsdanielsultan/IFC-Prep) question bank.
+- The contact postcard is an original SVG illustration of Mississauga City Hall and Absolute World. The monogram uses [Newsreader](../studio/newsreader-LICENSE.txt). The link previews use the same type, photographs and artwork as the pages they represent.
 
 # Archived image notes
 
-The following notes describe earlier versions of the portfolio.
-
-## Synapse board
-
-- File: `synapse-board-top-down.webp` (960 × 720)
-- Author: Daniel Sultan
-- Published in: https://medium.com/@itsdanielsultan/i-wanted-to-build-a-game-1a72ee7dcdb5
-- Original image: https://cdn-images-1.medium.com/max/1024/1*HSI2tSXRMS6mGouAIvv3EA.png
-- Retrieved September 6, 2026 through the public author feed, https://medium.com/feed/@itsdanielsultan
-- Preparation: top-down photograph selected, resized and compressed; original composition retained. The previous angled `synapse-board.webp` image is no longer referenced by the pages.
+These notes refer to older versions of the portfolio.
 
 ## CIRE study dashboard
 

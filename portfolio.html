@@ -6,35 +6,35 @@
     <title>Projects | Daniel Sultan</title>
     <meta
       name="description"
-      content="Explore Daniel Sultan’s city models, Mac apps, Raycast extensions, study tools and handmade prototypes."
+      content="Explore Future Mississauga, four Mac apps, 16 Raycast extensions and the study tools I built from my own notes."
     />
     <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://danielsultan.ca/portfolio.html" />
-    <link rel="icon" href="assets/studio/d.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png" />
+    <link rel="icon" href="assets/studio/d.svg?v=20261213n" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png?v=20261213n" />
     <meta property="og:url" content="https://danielsultan.ca/portfolio.html" />
     <meta property="og:title" content="Projects | Daniel Sultan" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Daniel Sultan" />
     <meta
       property="og:description"
-      content="Explore Daniel Sultan’s city models, Mac apps, Raycast extensions, study tools and handmade prototypes."
+      content="Explore Future Mississauga, four Mac apps, 16 Raycast extensions and the study tools I built from my own notes."
     />
-    <meta property="og:image" content="https://danielsultan.ca/assets/studio/social-portfolio.jpg" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/studio/cover-portfolio.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Four projects from the portfolio, including a model, software, books and the Synapse board."
+      content="The Mississauga miniature, app icons, finance textbooks and Raycast extensions."
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/social-portfolio.jpg" />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/cover-portfolio.jpg" />
     <meta
       name="twitter:image:alt"
-      content="Four projects from the portfolio, including a model, software, books and the Synapse board."
+      content="The Mississauga miniature, app icons, finance textbooks and Raycast extensions."
     />
-    <link rel="preload" href="assets/fraunces.woff2?v=20261213b" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add("js");
@@ -42,21 +42,14 @@
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213f" />
-    <script src="desk.js?v=20261213f" defer></script>
+    <link rel="stylesheet" href="desk.css?v=20261213n" />
+    <script src="desk.js?v=20261213n" defer></script>
   </head>
   <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a href="./" class="brand" aria-label="Daniel Sultan, home"
-        ><img
-          class="avatar"
-          src="assets/studio/profile.webp"
-          width="124"
-          height="124"
-          alt=""
-          decoding="async"
-        /><span>Daniel Sultan</span></a
+      <a href="./" class="brand" aria-label="DS Daniel Sultan, home"
+        ><span class="monogram" aria-hidden="true">D<i>S</i></span> <span class="wordmark">Daniel Sultan</span></a
       >
       <nav id="navigation" aria-label="Main">
         <a href="portfolio.html" aria-current="page">Projects</a><a href="history.html">Experience</a
@@ -236,7 +229,7 @@
                 <path
                   d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
                 /></svg
-              >Learning</button
+              >Study</button
             ><button type="button" data-show="make" aria-pressed="false">
               <svg
                 class="icon"
@@ -249,99 +242,124 @@
                 stroke-linejoin="round"
                 stroke-linecap="round"
               >
-                <path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" />
-                <path d="m18 15 4-4" />
                 <path
-                  d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"
-                /></svg
-              >Prototypes
+                  d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"
+                />
+                <path d="M6.453 15h11.094" />
+                <path d="M8.5 2h7" /></svg
+              >Experiments
             </button>
           </div>
         </div>
         <p id="list-count" class="visually-hidden" role="status"></p>
-        <div class="collection">
-          <article class="project" id="future" data-kind="city">
+        <div class="top-shelf">
+          <article class="feature-item" id="future" data-kind="city">
             <span class="anchor" aria-hidden="true" id="portfolio-future"></span
             ><span class="anchor" aria-hidden="true" id="project-city"></span
             ><span class="anchor" aria-hidden="true" id="select-city"></span>
-            <a class="tile prop" href="future-mississauga.html" aria-label="Future Mississauga, Compare the views"
-              ><img src="assets/studio/miniature.webp" width="1250" height="880" alt="" decoding="async"
-            /></a>
-            <h2><a href="future-mississauga.html">Future Mississauga</a></h2>
-            <p>See how the downtown skyline could change.</p>
-            <a class="ln" href="future-mississauga.html"
-              ><span>Compare the views</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
-            ></a>
+            <a class="subfeature" href="future-mississauga.html"
+              ><div class="mini-model">
+                <img src="assets/studio/miniature.webp" width="1250" height="880" alt="" decoding="async" />
+              </div>
+              <h2>
+                Future Mississauga
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </h2>
+              <p>See how proposed towers could change the skyline around Square One.</p></a
+            >
           </article>
-          <article class="project" id="study-tools" data-kind="learn">
+          <article class="feature-item" id="mac" data-kind="apps">
+            <span class="anchor" aria-hidden="true" id="project-software"></span
+            ><span class="anchor" aria-hidden="true" id="select-software"></span>
+            <a class="subfeature" href="software.html"
+              ><div class="icon-art mac-art" aria-hidden="true">
+                <img src="assets/studio/icon-remo.webp" width="256" height="256" alt="" decoding="async" /><img
+                  src="assets/studio/icon-wordkit.webp"
+                  width="256"
+                  height="256"
+                  alt=""
+                  decoding="async"
+                /><img src="assets/studio/icon-berry.webp" width="256" height="256" alt="" decoding="async" /><img
+                  src="assets/studio/icon-mic.webp"
+                  width="256"
+                  height="256"
+                  alt=""
+                  decoding="async"
+                />
+              </div>
+              <h2>
+                Mac apps
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </h2>
+              <p>A Roku remote, 60 text tools, a collection of games and a microphone monitor.</p></a
+            >
+          </article>
+          <article class="feature-item" id="study-tools" data-kind="learn">
             <span class="anchor" aria-hidden="true" id="portfolio-cire"></span
             ><span class="anchor" aria-hidden="true" id="portfolio-ifc"></span
             ><span class="anchor" aria-hidden="true" id="project-learning"></span
             ><span class="anchor" aria-hidden="true" id="select-learning"></span>
-            <a class="tile prop" href="cire.html" aria-label="Finance study tools, Try a question"
-              ><img src="assets/studio/books.webp" width="1250" height="880" alt="" decoding="async"
-            /></a>
-            <h2><a href="cire.html">Finance study tools</a></h2>
-            <p>Two courses I built from my own notes.</p>
-            <a class="ln" href="cire.html"
-              ><span>Try a question</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
-            ></a>
+            <a class="subfeature" href="cire.html"
+              ><div class="books-art">
+                <img
+                  src="assets/studio/books.webp"
+                  width="1250"
+                  height="880"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h2>
+                Finance study tools
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </h2>
+              <p>Two free sites with lessons and practice questions for Canadian finance exams.</p></a
+            >
           </article>
-          <article class="project" id="mac" data-kind="apps">
-            <span class="anchor" aria-hidden="true" id="project-software"></span
-            ><span class="anchor" aria-hidden="true" id="select-software"></span>
-            <a class="tile prop" href="software.html" aria-label="Mac apps, Explore four apps"
-              ><img src="assets/studio/laptop.webp" width="1250" height="880" alt="" decoding="async"
-            /></a>
-            <h2><a href="software.html">Mac apps</a></h2>
-            <p>A TV remote, a text toolkit, games and a mic monitor.</p>
-            <a class="ln" href="software.html"
-              ><span>Explore four apps</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="raycast" data-kind="apps">
+          <article class="feature-item" id="raycast" data-kind="apps">
             <span class="anchor" aria-hidden="true" id="portfolio-raycast"></span
             ><span class="anchor" aria-hidden="true" id="portfolio-caps-lock"></span>
-            <a class="tile" href="software.html#raycast" aria-label="Raycast extensions, Browse the extensions"
+            <a class="subfeature" href="software.html#raycast"
               ><div class="icon-art ray-art" aria-hidden="true">
                 <div>
                   <img
@@ -349,161 +367,119 @@
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-affinity.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-brain-fm.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-motion-cues.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-downie.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-cleft-notes.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-microsoft-word.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-caps-lock.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-plasticity.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-sunflower.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-alter-actions.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-cluely.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-launchos-layout-search.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-highlight.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
                   /><img
                     src="assets/studio/ray-cotypist.webp"
                     width="152"
                     height="152"
                     alt=""
+                    loading="lazy"
                     decoding="async"
-                  /><img src="assets/studio/ray-wikihow.webp" width="152" height="152" alt="" decoding="async" />
-                </div></div
-            ></a>
-            <h2><a href="software.html#raycast">Raycast extensions</a></h2>
-            <p>Sixteen tools for working from the keyboard.</p>
-            <a class="ln" href="software.html#raycast"
-              ><span>Browse the extensions</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="synapse" data-kind="make">
-            <span class="anchor" aria-hidden="true" id="portfolio-synapse"></span
-            ><span class="anchor" aria-hidden="true" id="earlier-work-heading"></span>
-            <a class="tile" href="synapse.html" aria-label="Synapse, Play a round"
-              ><img
-                src="assets/studio/board-tn.webp"
-                width="780"
-                height="585"
-                alt=""
-                loading="lazy"
-                decoding="async"
-            /></a>
-            <h2><a href="synapse.html">Synapse</a></h2>
-            <p>Remember a pattern, then rebuild it from scratch.</p>
-            <a class="ln" href="synapse.html"
-              ><span>Play a round</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="erindale" data-kind="make city">
-            <a
-              class="tile"
-              href="assets/studio/erindale.webp"
-              aria-label="Erindale Community Centre, 4 images"
-              data-title="Erindale Community Centre"
-              data-gallery='[["assets/studio/erindale.webp", "The scale model with the roof off."], ["assets/studio/fusion.webp", "The layout of the centre in Autodesk Fusion."], ["assets/studio/above.webp", "The room layout from above."], ["assets/studio/angle.webp", "A view across the cardboard partitions."]]'
-              title="See project photos"
-              ><img
-                src="assets/studio/erindale-tn.webp"
-                width="780"
-                height="585"
-                alt=""
-                loading="lazy"
-                decoding="async"
-              /><span class="count"
-                ><svg
+                  /><img
+                    src="assets/studio/ray-wikihow.webp"
+                    width="152"
+                    height="152"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+              <h2>
+                Raycast extensions
+                <svg
                   class="icon"
                   aria-hidden="true"
                   focusable="false"
@@ -514,293 +490,456 @@
                   stroke-linejoin="round"
                   stroke-linecap="round"
                 >
-                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-                  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
-                  <circle cx="13" cy="7" r="1" fill="currentColor" />
-                  <rect x="8" y="2" width="14" height="14" rx="2" /></svg
-                >4</span
-              ></a
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </h2>
+              <p>16 extensions, from a quick way to toggle Caps Lock to controls for Microsoft Word.</p></a
             >
-            <h2><a href="https://erindale-community-centre.vercel.app/">Erindale Community Centre</a></h2>
-            <p>Abdullah and I designed a place for teens to meet after school.</p>
-            <a class="ln" href="https://erindale-community-centre.vercel.app/"
-              ><span>See our design</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="pocket-outside" data-kind="apps">
-            <span class="anchor" aria-hidden="true" id="smaller-work"></span
-            ><span class="anchor" aria-hidden="true" id="smaller-tools-heading"></span
-            ><span class="anchor" aria-hidden="true" id="portfolio-pocket-outside"></span>
-            <a
-              class="tile"
-              href="https://itsdanielsultan.github.io/pocket-outside/"
-              aria-label="Pocket Outside, Plan a walk"
-              ><div class="screen-art pocket-outside">
-                <img
-                  src="assets/studio/pocket-outside-tn.webp"
-                  width="760"
-                  height="494"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                /></div
-            ></a>
-            <h2><a href="https://itsdanielsultan.github.io/pocket-outside/">Pocket Outside</a></h2>
-            <p>Find a Mississauga park that fits the time you have.</p>
-            <a class="ln" href="https://itsdanielsultan.github.io/pocket-outside/"
-              ><span>Plan a walk</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="little-pile" data-kind="apps">
-            <span class="anchor" aria-hidden="true" id="portfolio-little-pile"></span>
-            <a
-              class="tile"
-              href="https://itsdanielsultan.github.io/little-pile/"
-              aria-label="Little Pile, Sort some notes"
-              ><div class="screen-art little-pile">
-                <img
-                  src="assets/studio/little-pile-tn.webp"
-                  width="760"
-                  height="494"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                /></div
-            ></a>
-            <h2><a href="https://itsdanielsultan.github.io/little-pile/">Little Pile</a></h2>
-            <p>Turn a jumble of notes into groups you can edit and export.</p>
-            <a class="ln" href="https://itsdanielsultan.github.io/little-pile/"
-              ><span>Sort some notes</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="scope-slip" data-kind="apps">
-            <span class="anchor" aria-hidden="true" id="portfolio-scope-slip"></span>
-            <a
-              class="tile"
-              href="https://itsdanielsultan.github.io/scope-slip/"
-              aria-label="Scope Slip, Try the demo"
-              ><div class="screen-art scope-slip">
-                <img
-                  src="assets/studio/scope-slip-tn.webp"
-                  width="760"
-                  height="494"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                /></div
-            ></a>
-            <h2><a href="https://itsdanielsultan.github.io/scope-slip/">Scope Slip</a></h2>
-            <p>Turn a client request into a one-page outline of the work.</p>
-            <a class="ln" href="https://itsdanielsultan.github.io/scope-slip/"
-              ><span>Try the demo</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="crane" data-kind="make">
-            <a
-              class="tile"
-              href="assets/studio/crane.webp"
-              aria-label="Electromagnetic crane, 3 images"
-              data-title="Electromagnetic crane"
-              data-gallery='[["assets/studio/crane.webp", "The crane with a dish of metal washers on a scale."], ["assets/studio/washer.webp", "Looking straight down on the lifting test."], ["assets/studio/arm.webp", "The electromagnet suspended from the end of the arm."]]'
-              title="See project photos"
-              ><img
-                src="assets/studio/crane-tn.webp"
-                width="660"
-                height="880"
-                alt=""
-                loading="lazy"
-                decoding="async"
-              /><span class="count"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-                  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
-                  <circle cx="13" cy="7" r="1" fill="currentColor" />
-                  <rect x="8" y="2" width="14" height="14" rx="2" /></svg
-                >3</span
-              ></a
-            >
-            <h2><a href="https://itsdanielsultan.github.io/Physics-Website/">Electromagnetic crane</a></h2>
-            <p>I tested how many washers my homemade crane could lift.</p>
-            <a class="ln" href="https://itsdanielsultan.github.io/Physics-Website/"
-              ><span>See the results</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="subway" data-kind="city">
-            <a
-              class="tile"
-              href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
-              aria-label="A subway to Square One?, Read the story"
-              ><svg class="drawing" viewBox="0 0 510 360" fill="none" aria-hidden="true">
-                <rect width="510" height="360" fill="#c9e3f5" />
-                <g transform="translate(0,16)">
-                  <path
-                    d="M0 258v-94h49v-31h32v47h48V87h22v154h214V130h47v40h32v-60h27v75h40v98H0Z"
-                    fill="#89b3d9"
-                  />
-                  <path d="M0 246h510v100H0Z" fill="#c1cbda" />
-                  <path d="m117 344 97-98h81l101 98" fill="#436588" />
-                  <g stroke="#f8faff" stroke-width="9"><path d="m150 344 70-96M360 344l-70-96" /></g>
-                  <g stroke="#123656" stroke-width="6"><path d="M180 305h151M165 327h184" /></g>
-                  <rect x="176" y="197" width="158" height="74" rx="18" fill="#123153" />
-                  <rect
-                    x="151"
-                    y="38"
-                    width="208"
-                    height="217"
-                    rx="45"
-                    fill="#eff6ff"
-                    stroke="#203958"
-                    stroke-width="6"
-                  />
-                  <path d="M154 172h202v32H154z" fill="#e44a3b" />
-                  <rect x="167" y="76" width="176" height="87" rx="18" fill="#172d4a" />
-                  <path d="M255 76v87" stroke="#d8eafa" stroke-width="6" />
-                  <path d="M194 150l38-62h14l-38 62zm86 0 38-62h14l-38 62z" fill="#356484" />
-                  <rect x="213" y="50" width="84" height="13" rx="5" fill="#162f50" />
-                  <path d="M225 56h60" stroke="#f8b45f" stroke-width="4" stroke-dasharray="2 3" />
-                  <g fill="#fff" stroke="#162f50" stroke-width="4">
-                    <circle cx="186" cy="221" r="11" />
-                    <circle cx="324" cy="221" r="11" />
-                  </g>
-                  <rect x="230" y="230" width="50" height="16" rx="5" fill="#2c4869" />
-                </g></svg
-            ></a>
-            <h2>
-              <a
-                href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
-                >A subway to Square One?</a
-              >
-            </h2>
-            <p>I dug through old transit studies to map routes that never got built.</p>
-            <a
-              class="ln"
-              href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
-              ><span>Read the story</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </article>
-          <article class="project" id="calculus" data-kind="learn">
-            <a
-              class="tile"
-              href="https://itsdanielsultan.github.io/calculus/"
-              aria-label="Calculus, Start a lesson"
-              ><div class="screen-art calculus">
-                <img
-                  src="assets/studio/calculus-tn.webp"
-                  width="760"
-                  height="494"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                /></div
-            ></a>
-            <h2><a href="https://itsdanielsultan.github.io/calculus/">Calculus</a></h2>
-            <p>Eleven topics and 100 questions from my final exam prep.</p>
-            <a class="ln" href="https://itsdanielsultan.github.io/calculus/"
-              ><span>Start a lesson</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
           </article>
         </div>
+        <section class="block project-index">
+          <div class="chapter">
+            <h2>More projects</h2>
+            <a class="ln" href="./#desk"
+              ><span>Desk view</span
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"
+                />
+                <path d="m3.3 7 8.7 5 8.7-5" />
+                <path d="M12 22V12" /></svg
+            ></a>
+          </div>
+          <div class="small-shelf">
+            <article id="on-my-desk" data-kind="city make">
+              <a class="line" href="about.html#miniature"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
+                    <path d="M16.472 7.528A5 10 0 1 0 13 21.798" />
+                    <path d="M21.798 11A10 5 0 1 0 19 15.57" /></svg
+                ></span>
+                <div>
+                  <h3>Mississauga in miniature</h3>
+                  <p>Turn the 3D model from my desk and look for the two towers of Absolute World.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" /></svg
+              ></a>
+            </article>
+            <article id="synapse" data-kind="make">
+              <span class="anchor" aria-hidden="true" id="portfolio-synapse"></span
+              ><span class="anchor" aria-hidden="true" id="earlier-work-heading"></span
+              ><a class="line" href="synapse.html"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <line x1="6" x2="10" y1="11" y2="11" />
+                    <line x1="8" x2="8" y1="9" y2="13" />
+                    <line x1="15" x2="15.01" y1="12" y2="12" />
+                    <line x1="18" x2="18.01" y1="10" y2="10" />
+                    <path
+                      d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5"
+                    /></svg
+                ></span>
+                <div>
+                  <h3>Synapse</h3>
+                  <p>Play a round of my five-by-five memory game.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" /></svg
+              ></a>
+            </article>
+            <article id="regulation-change-desk" data-kind="learn make">
+              <a class="line" href="https://github.com/itsdanielsultan/regulation-change-desk"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path
+                      d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                    />
+                    <path d="M9 10h6" />
+                    <path d="M12 13V7" />
+                    <path d="M9 17h6" /></svg
+                ></span>
+                <div>
+                  <h3>Regulation Change Desk</h3>
+                  <p>A prototype that flags changes in fictional regulations for a course editor.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="studybuy" data-kind="learn make">
+              <a class="line" href="https://github.com/itsdanielsultan/studybuy"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path
+                      d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+                    />
+                    <path d="m9 9.5 2 2 4-4" /></svg
+                ></span>
+                <div>
+                  <h3>StudyBuy</h3>
+                  <p>A demo that compares two fictional textbook offers against a budget and deadline.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="subway" data-kind="city">
+              <a
+                class="line"
+                href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
+                    <path d="m9 15-1-1" />
+                    <path d="m15 15 1-1" />
+                    <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
+                    <path d="m8 19-2 3" />
+                    <path d="m16 19 2 3" /></svg
+                ></span>
+                <div>
+                  <h3>A subway to Square One?</h3>
+                  <p>The proposed routes I traced from old transit studies.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="pocket-outside" data-kind="city apps">
+              <span class="anchor" aria-hidden="true" id="smaller-work"></span
+              ><span class="anchor" aria-hidden="true" id="smaller-tools-heading"></span
+              ><span class="anchor" aria-hidden="true" id="portfolio-pocket-outside"></span
+              ><a class="line" href="https://itsdanielsultan.github.io/pocket-outside/"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" />
+                    <path d="M7 16v6" />
+                    <path d="M13 19v3" />
+                    <path
+                      d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"
+                    /></svg
+                ></span>
+                <div>
+                  <h3>Pocket Outside</h3>
+                  <p>Find a Mississauga park for the time you have.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="little-pile" data-kind="apps">
+              <span class="anchor" aria-hidden="true" id="portfolio-little-pile"></span
+              ><a class="line" href="https://itsdanielsultan.github.io/little-pile/"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path
+                      d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+                    />
+                    <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+                    <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg
+                ></span>
+                <div>
+                  <h3>Little Pile</h3>
+                  <p>Sort a collection of notes into groups you can edit and export.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="scope-slip" data-kind="apps">
+              <span class="anchor" aria-hidden="true" id="portfolio-scope-slip"></span
+              ><a class="line" href="https://itsdanielsultan.github.io/scope-slip/"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M13 5h8" />
+                    <path d="M13 12h8" />
+                    <path d="M13 19h8" />
+                    <path d="m3 17 2 2 4-4" />
+                    <path d="m3 7 2 2 4-4" /></svg
+                ></span>
+                <div>
+                  <h3>Scope Slip</h3>
+                  <p>Turn a client request into a one-page outline of the work.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="erindale" data-kind="make city">
+              <a class="line" href="https://erindale-community-centre.vercel.app/"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="m12.99 6.74 1.93 3.44" />
+                    <path d="M19.136 12a10 10 0 0 1-14.271 0" />
+                    <path d="m21 21-2.16-3.84" />
+                    <path d="m3 21 8.02-14.26" />
+                    <circle cx="12" cy="5" r="2" /></svg
+                ></span>
+                <div>
+                  <h3>Erindale Community Centre</h3>
+                  <p>A proposal for a teen centre that Abdullah and I designed together.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="calculus" data-kind="learn">
+              <a class="line" href="https://itsdanielsultan.github.io/calculus/"
+                ><span class="emblem"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+                    <path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" /></svg
+                ></span>
+                <div>
+                  <h3>Calculus</h3>
+                  <p>Eleven topics and 100 questions I used for exam prep.</p>
+                </div>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+          </div>
+        </section>
+        <aside id="crane">
+          <a href="https://itsdanielsultan.github.io/Physics-Website/" class="ln"
+            >Electromagnetic crane project archive
+            <svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+        </aside>
       </div>
     </main>
     <footer class="footer">
@@ -925,64 +1064,6 @@
       </div>
       <nav aria-label="Search results"></nav>
       <p role="status"></p>
-    </dialog>
-    <dialog id="lightbox" aria-labelledby="viewer-title">
-      <div class="photo-header">
-        <h2 id="viewer-title">Gallery</h2>
-        <button type="button" class="tool close" aria-label="Close gallery" autofocus>
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
-          </svg>
-        </button>
-      </div>
-      <div class="stage"></div>
-      <div class="photo-footer">
-        <button type="button" class="tool previous" aria-label="Previous image">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="m15 18-6-6 6-6" />
-          </svg>
-        </button>
-        <div aria-live="polite" aria-atomic="true">
-          <p id="photo-caption"></p>
-          <span id="counter"></span>
-        </div>
-        <button type="button" class="tool next" aria-label="Next image">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="m9 18 6-6-6-6" />
-          </svg>
-        </button>
-      </div>
     </dialog>
   </body>
 </html>

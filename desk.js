@@ -11,8 +11,12 @@ function applyLight(value) {
   const label = dark ? "Switch to day" : "Switch to night";
   lighting.title = label;
   lighting.setAttribute("aria-label", label);
-  color.content = home ? (dark ? "#041028" : "#95bfee") : dark ? "#091427" : "#ffffff";
-  for (const asset of all("[data-timed]")) {
+  color.content = dark ? "#091427" : "#ffffff";
+  updatePictures(value, all("[data-timed]"));
+  document.dispatchEvent(new CustomEvent("sitecolor", { detail: value }));
+}
+function updatePictures(value, nodes) {
+  for (const asset of nodes) {
     for (const key of ["srcset", "src"]) {
       const attr = asset.getAttribute(key);
       if (attr) {
@@ -39,7 +43,7 @@ window.addEventListener("pageshow", (e) => {
 });
 const menu = $(".menu"),
   nav = $("#navigation");
-const small = matchMedia("(max-width:850px)");
+const small = matchMedia("(max-width:680px)");
 function showMenu(open = false) {
   menu.hidden = false;
   menu.setAttribute("aria-expanded", String(open));
@@ -79,6 +83,7 @@ const search = $(".search"),
   input = $("input", finder);
 const pages = [
   ["Projects", "portfolio.html", "all gallery"],
+  ["Explore my desk", "./#desk", "objects blender 3d illustrated table"],
   [
     "Future Mississauga",
     "future-mississauga.html",
@@ -98,7 +103,8 @@ const pages = [
   ["Raycast extensions", "software.html#raycast", "mac developer launcher desktop commands"],
   ["Synapse", "synapse.html", "physical game memory play board tiles"],
   ["Erindale Community Centre", "portfolio.html#erindale", "model fusion floor design centre"],
-  ["Electromagnetic crane", "portfolio.html#crane", "physics prototype school electromagnet"],
+  ["Regulation Change Desk", "portfolio.html#regulation-change-desk", "study software prototype changes finance"],
+  ["StudyBuy", "portfolio.html#studybuy", "study books prototype shopping"],
   ["Pocket Outside", "portfolio.html#pocket-outside", "walk browser park"],
   ["Little Pile", "portfolio.html#little-pile", "notes browser markdown"],
   ["Scope Slip", "portfolio.html#scope-slip", "freelance browser outline"],
@@ -235,7 +241,11 @@ if (filters) {
       item.hidden = tag !== "all" && !item.dataset.kind.split(" ").includes(tag);
       if (!item.hidden) shown++;
     }
-    count.textContent = shown + " projects";
+    count.textContent = shown + (shown === 1 ? " project" : " projects");
+    const heading = $(".project-index h2");
+    if (heading)
+      heading.textContent =
+        tag === "all" ? "More projects" : $(".top-shelf article:not([hidden])") ? "More projects" : "Experiments";
   };
   for (const b of buttons)
     b.addEventListener("click", () => {
@@ -328,47 +338,31 @@ if (viewer && typeof viewer.showModal === "function") {
 const range = $(".scene input[type=range]");
 if (range) {
   const surface = range.parentElement,
-    attrib = $(".attrib", surface),
     time = $(".time-view");
   range.hidden = time.hidden = false;
   function compare() {
     const p = Number(range.value);
     surface.style.setProperty("--split", p + "%");
     range.setAttribute("aria-valuetext", p + "% existing, " + (100 - p) + "% with proposals");
+    const [first, second] = all(".scene-labels span", surface);
+    const width = surface.clientWidth;
+    first.style.visibility = (p * width) / 100 >= first.offsetWidth + width * 0.025 + 10 ? "visible" : "hidden";
+    second.style.visibility =
+      ((100 - p) * width) / 100 >= second.offsetWidth + width * 0.025 + 10 ? "visible" : "hidden";
+    surface.style.setProperty("--knob", "clamp(24px," + p + "%,calc(100% - 24px))");
   }
   range.addEventListener("input", compare);
+  new ResizeObserver(compare).observe(surface);
+  document.fonts.ready.then(compare);
   compare();
-  const label = () => {
-    $("span", time).textContent = root.dataset.light === "night" ? "Day view" : "Night view";
-  };
-  time.onclick = () => lighting.click();
-  lighting.addEventListener("click", label);
-  window.addEventListener("pageshow", label);
-  label();
-  // Keep the map credit adjacent to the image. Collapse to its accessible info link
-  // only after the visitor has actually seen it, or interacted with the comparison.
-  function collapse() {
-    attrib.classList.add("compact-credit");
+  function sceneLight(mode) {
+    time.dataset.view = mode;
+    $("span", time).textContent = mode === "night" ? "Day view" : "Night view";
+    updatePictures(mode, all("[data-timed]", surface));
   }
-  range.addEventListener("input", collapse, { once: true });
-  if ("IntersectionObserver" in window) {
-    let timer;
-    const obs = new IntersectionObserver(
-      (entries) => {
-        clearTimeout(timer);
-        if (entries.some((e) => e.intersectionRatio > 0.95) && document.visibilityState === "visible") {
-          timer = setTimeout(() => {
-            if (document.visibilityState === "visible") {
-              collapse();
-              obs.disconnect();
-            }
-          }, 5500);
-        }
-      },
-      { threshold: [0, 0.96] },
-    );
-    obs.observe(attrib);
-  }
+  time.onclick = () => sceneLight(time.dataset.view === "night" ? "day" : "night");
+  document.addEventListener("sitecolor", (e) => sceneLight(e.detail));
+  sceneLight(root.dataset.light || "day");
 }
 const earlier = $(".earlier");
 if (earlier) {
@@ -425,6 +419,7 @@ const questions = [
     "The coupon pays $40 a year. Divide $40 by the $950 market price to get a current yield of about 4.21%.",
   ],
 ];
+
 const quiz = $(".quiz");
 if (quiz) {
   const title = $("h3", quiz),
@@ -458,6 +453,7 @@ if (quiz) {
         next.textContent = index + 1 === questions.length ? "Try again" : "Next question";
         next.append(symbol(index + 1 === questions.length ? "restart" : "right"));
         next.focus({ preventScroll: true });
+        if (next.getBoundingClientRect().bottom > innerHeight) next.scrollIntoView({ block: "nearest" });
       };
       choices.append(choice);
     }
@@ -607,7 +603,7 @@ if (game) {
     moveFocus(0);
     turn.textContent = "Round " + round + " of " + last;
     title.textContent = "Remember " + pattern.length + " tiles";
-    report.textContent = "Take as long as you like. Then hide the tiles and select the same squares from memory.";
+    report.textContent = "Take as long as you like. Each round adds one more tile.";
     setAction("Hide tiles");
     reset.hidden = round === 1;
     paint();
@@ -633,7 +629,7 @@ if (game) {
       n === pattern.length
         ? "A perfect match."
         : "Checks are matches. Crosses mark misplaced tiles and dashes show the ones you missed.";
-    report.textContent = verdict + (finish ? " Final score: " + points + " of 25 tiles." : "");
+    report.textContent = verdict + (finish ? " You matched " + points + " of 25 tiles in five rounds." : "");
     setAction(finish ? "Play again" : "Next round", finish ? "restart" : "right");
     reset.hidden = finish;
     paint();
@@ -776,4 +772,66 @@ if (miniature) {
     if (viaKeys) (drawing ? canvas : reset).focus({ preventScroll: true });
     if (drawing) adjust(1);
   };
+}
+
+const localTime = $("[data-time]");
+if (localTime) {
+  const nowFormat = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Toronto",
+    hour: "numeric",
+    minute: "2-digit",
+  });
+  const showTime = () => {
+    const now = new Date();
+    localTime.dateTime = now.toISOString();
+    localTime.textContent = nowFormat.format(now).toLowerCase();
+  };
+  showTime();
+  setInterval(showTime, 30000);
+}
+const prints = $(".portraits");
+if (prints) {
+  const items = all("figure", prints),
+    button = $(".swap-photo", prints);
+  let n = 0;
+  function flip() {
+    items[n].setAttribute("aria-hidden", "true");
+    items[n].classList.remove("current");
+    n = (n + 1) % items.length;
+    items[n].removeAttribute("aria-hidden");
+    items[n].classList.add("current");
+    $("[role=status]", prints).textContent = n + 1 + " of " + items.length + ". " + $("img", items[n]).alt;
+  }
+  items[0].classList.add("current");
+  items[1].setAttribute("aria-hidden", "true");
+  items[1].hidden = false;
+  button.hidden = false;
+  button.onclick = flip;
+}
+const panorama = $(".panorama");
+if (panorama) {
+  const eras = all("[data-era]", panorama);
+  const choose = (era) => {
+    const today = era === "existing";
+    panorama.dataset.view = era;
+    for (const b of eras) b.setAttribute("aria-pressed", String(era === b.dataset.era));
+    $(".today-sky", panorama).setAttribute("aria-hidden", String(!today));
+    $(".future-sky", panorama).setAttribute("aria-hidden", String(today));
+  };
+  for (const b of eras) b.onclick = () => choose(b.dataset.era);
+  $(".era-switch", panorama).hidden = false;
+}
+if (home) {
+  function navigateDesk() {
+    if (/^#select-(city|learning|software)$/.test(location.hash)) history.replaceState(null, "", "#desk");
+    const exact = location.hash === "#desk";
+    if (!exact && location.hash !== "#main") return;
+    const tgt = exact ? $("#desk") : $("#main");
+    requestAnimationFrame(() => {
+      tgt.focus({ preventScroll: true });
+      if (exact || location.hash === "#main") window.scrollTo(0, 0);
+    });
+  }
+  addEventListener("hashchange", navigateDesk);
+  if (location.hash !== "#main") navigateDesk();
 }

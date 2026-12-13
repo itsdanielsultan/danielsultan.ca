@@ -6,66 +6,31 @@
     <title>Projects | Daniel Sultan</title>
     <meta
       name="description"
-      content="Explore my 3D atlas of Mississauga, free Canadian finance study tools, Raycast extensions and smaller projects."
+      content="Future Mississauga, Canadian finance courses, Mac apps and experiments by Daniel Sultan."
     />
     <link rel="canonical" href="https://danielsultan.ca/portfolio.html" />
     <meta property="og:title" content="Projects | Daniel Sultan" />
     <meta
       property="og:description"
-      content="Explore my 3D atlas of Mississauga, free Canadian finance study tools, Raycast extensions and smaller projects."
+      content="Future Mississauga, Canadian finance courses, Mac apps and experiments by Daniel Sultan."
     />
     <meta property="og:url" content="https://danielsultan.ca/portfolio.html" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://danielsultan.ca/assets/work/downtown-native-20261023.webp" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/desk.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/ds.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="assets/daniel-sultan-portrait.png" />
+    <link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="site.css?v=20261213" />
-    <script defer src="site.js?v=20261213"></script>
+    <link rel="stylesheet" href="desk.css?v=2" />
+    <script defer src="desk.js?v=2"></script>
   </head>
-  <body id="top" class="page-portfolio">
+  <body class="page-portfolio" id="top">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a class="brand" href="./" aria-label="Daniel Sultan home"
-        ><img src="assets/daniel-sultan-portrait.png" alt="" width="48" height="48" /><svg
-          class="clock"
-          aria-hidden="true"
-          viewBox="0 0 40 40"
-          fill="none"
-          stroke="currentColor"
-        >
-          <circle cx="20" cy="20" r="18.8" stroke-width="1.4" />
-          <path d="M20 2v3" transform="rotate(0 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(30 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(60 20 20)" />
-          <path d="M20 2v3" transform="rotate(90 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(120 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(150 20 20)" />
-          <path d="M20 2v3" transform="rotate(180 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(210 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(240 20 20)" />
-          <path d="M20 2v3" transform="rotate(270 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(300 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(330 20 20)" />
-          <path id="hours" d="M20 20V10" stroke-width="2.3" />
-          <path id="minutes" d="M20 20V6" stroke-width="1.7" />
-          <circle cx="20" cy="20" r="1.1" fill="currentColor" /></svg
-        ><span>Mississauga, ON</span><time id="time"></time
-      ></a>
-      <button class="menu" hidden aria-controls="navigation" aria-expanded="false">
-        Menu
-        <svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          aria-hidden="true"
-        >
-          <path d="M2 8h20M2 16h20" />
-        </svg>
-      </button>
+      <a class="brand" href="./"
+        ><img src="assets/daniel-sultan-portrait.png" alt="" width="50" height="50" />Daniel Sultan</a
+      >
       <nav id="navigation" aria-label="Primary">
         <a href="portfolio.html" aria-current="page">Projects</a><a href="history.html">Experience</a
         ><a href="about.html">About</a
@@ -81,63 +46,74 @@
             <path d="M5 19 19 5M5 5h14v14" /></svg
         ></a>
       </nav>
+      <button class="search" hidden aria-label="Search this site">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <circle cx="10" cy="10" r="7.5" />
+          <path d="m16 16 6 6" /></svg
+        ><kbd>⌘ K</kbd></button
+      ><button class="menu" hidden aria-expanded="false" aria-controls="navigation">
+        Menu
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
+          <path d="M2 8h20M2 16h20" />
+        </svg>
+      </button>
     </header>
-    <main id="main" tabindex="-1">
+    <main tabindex="-1" id="main">
       <span id="portfolio-heading"></span><span id="portfolio-list"></span>
       <div class="intro sub">
         <h1>Projects<span class="stop" aria-hidden="true"></span></h1>
         <div>
           <p>
-            I built a 3D atlas to see how my city might change, study tools to learn finance and Mac shortcuts
-            to save a few keystrokes.
+            I make things I want to use myself. Start with a map of my city, work through a finance problem or
+            try a shortcut for your Mac.
           </p>
         </div>
       </div>
-      <span id="portfolio-future"></span>
-      <section
-        id="project-city"
-        class="gallery"
-        aria-label="Future Mississauga views"
-        aria-roledescription="carousel"
-      >
-        <div class="stage">
-          <div class="slides" aria-live="polite">
-            <figure class="slide">
+      <span id="portfolio-future"></span><span id="portfolio-cire"></span><span id="portfolio-ifc"></span
+      ><span id="portfolio-caps-lock"></span>
+      <section id="work">
+        <div class="heading"><h2>Inside the projects</h2></div>
+        <nav class="choices" aria-label="Project previews">
+          <a href="#project-city" data-go="city" id="select-city">Future Mississauga</a
+          ><a href="#project-learning" data-go="learning" id="select-learning">Finance study tools</a
+          ><a href="#project-software" data-go="software" id="select-software">Mac apps</a>
+        </nav>
+        <section class="demo" id="project-city" aria-labelledby="select-city">
+          <div class="compare">
+            <div class="scene">
               <img
                 class=""
-                src="assets/work/downtown-native-20261023.webp"
-                width="2400"
-                height="1500"
-                alt="Aerial model of downtown Mississauga with proposed towers around Square One."
-                fetchpriority="high"
-              />
-              <figcaption>
-                <a class="feature" href="future-mississauga.html"
-                  >Future Mississauga<svg
-                    class="icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg
-                ></a>
-                <p>An interactive 3D atlas of my city.</p>
-              </figcaption>
-            </figure>
-            <figure class="slide" hidden>
-              <img
-                class=""
-                src="assets/work/wide-port-credit.webp"
-                width="1600"
-                height="1000"
-                alt="Port Credit harbour and proposed waterfront development."
+                src="assets/work/home-future.webp"
+                width="2560"
+                height="1600"
+                alt="Downtown with proposed buildings in pink."
+                loading="lazy"
+              /><img
+                class="existing"
+                src="assets/work/home-existing.webp"
+                width="2560"
+                height="1600"
+                alt="The same view with existing buildings."
                 loading="lazy"
               />
-              <figcaption>
-                <a class="feature" href="https://futuremississauga.com/place-port-credit.html"
-                  >Port Credit<svg
+              <span class="left">Existing</span><span class="right">With proposals</span
+              ><span class="divider"
+                ><b aria-hidden="true"
+                  ><svg
                     class="icon"
                     viewBox="0 0 24 24"
                     fill="none"
@@ -145,126 +121,19 @@
                     stroke-width="1.8"
                     aria-hidden="true"
                   >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg
-                ></a>
-                <p>Where the Credit River meets Lake Ontario.</p>
-              </figcaption>
-            </figure>
-            <figure class="slide" hidden>
-              <img
-                class=""
-                src="assets/work/wide-streetsville.webp"
-                width="1600"
-                height="1000"
-                alt="Model of Streetsville and its river valley with proposed buildings highlighted."
-                loading="lazy"
+                    <path d="M9 6 3 12l6 6m6 0 6-6-6-6" /></svg></b
+              ></span>
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare existing and proposed buildings"
+                aria-valuetext="50% existing, 50% with proposals"
               />
-              <figcaption>
-                <a class="feature" href="https://futuremississauga.com/gallery.html"
-                  >Streetsville<svg
-                    class="icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg
-                ></a>
-                <p>Queen Street and the Credit River valley.</p>
-              </figcaption>
-            </figure>
-          </div>
-          <button hidden class="zoom round" aria-label="Expand image">
-            <svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M14 4h6v6M4 14v6h6M20 4 4 20" />
-            </svg>
-          </button>
-          <div class="controls" hidden>
-            <span class="count">01 / 03</span
-            ><button aria-label="Previous image" class="prev round">
-              <svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M2 12h19m-8-8 8 8-8 8" />
-              </svg></button
-            ><button aria-label="Next image" class="next round">
-              <svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M2 12h19m-8-8 8 8-8 8" />
-              </svg>
-            </button>
-          </div>
-        </div>
-        <small class="credit"
-          >Proposed buildings may change. City of Mississauga data ·
-          <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · Contains
-          information licensed under the
-          <a href="https://www.ontario.ca/page/open-government-licence-ontario"
-            >Open Government Licence – Ontario</a
-          >
-          · <a href="proof.html#city-sources">Full credits</a></small
-        >
-        <dialog aria-label="Expanded city model">
-          <div class="viewer">
-            <button class="round close" aria-label="Close image">
-              <svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 5l14 14M5 19 19 5" />
-              </svg>
-            </button>
-            <div class="full"></div>
-            <div class="bar">
-              <span class="details"></span>
-              <div class="controls">
-                <button aria-label="Previous image" class="prev round">
-                  <svg
-                    class="icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    aria-hidden="true"
-                  >
-                    <path d="M2 12h19m-8-8 8 8-8 8" />
-                  </svg></button
-                ><button aria-label="Next image" class="next round">
-                  <svg
-                    class="icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    aria-hidden="true"
-                  >
-                    <path d="M2 12h19m-8-8 8 8-8 8" />
-                  </svg>
-                </button>
-              </div>
+            </div>
+            <div class="key">
+              <strong>Drag to compare</strong><span>Under construction</span><span>Proposed</span>
             </div>
             <small class="credit"
               >Proposed buildings may change. City of Mississauga data ·
@@ -276,28 +145,16 @@
               · <a href="proof.html#city-sources">Full credits</a></small
             >
           </div>
-        </dialog>
-      </section>
-      <section class="block">
-        <div class="pair">
-          <article id="project-learning">
-            <span id="portfolio-cire"></span><span id="portfolio-ifc"></span
-            ><a href="cire.html"
-              ><div class="paper preview">
-                <div class="laptop">
-                  <img
-                    class=""
-                    src="assets/work/ifc-prep-home.jpg"
-                    width="1280"
-                    height="900"
-                    alt="IFC Prep study dashboard"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-              <h3>
-                Finance study tools
-                <svg
+          <div class="story">
+            <div>
+              <h3>Future Mississauga</h3>
+              <p>
+                I kept seeing proposals for individual towers around Square One. I wanted to see them
+                together, so I taught myself Blender and built an atlas where you can compare the same view at
+                different stages.
+              </p>
+              <a class="button" href="https://futuremississauga.com/"
+                >Explore the atlas<svg
                   class="icon"
                   viewBox="0 0 24 24"
                   fill="none"
@@ -305,61 +162,12 @@
                   stroke-width="1.8"
                   aria-hidden="true"
                 >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg></h3
-            ></a>
-            <p>Free lessons, flashcards and practice questions for two Canadian finance exams.</p>
-          </article>
-          <article id="project-software">
-            <span id="portfolio-caps-lock"></span
-            ><a href="https://www.raycast.com/itsdanielsultan/caps-lock"
-              ><div class="ray preview" aria-hidden="true">
-                <div class="palette">
-                  <div>〉 &nbsp; caps lock</div>
-                  <div>
-                    <svg
-                      class="icon"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M4 10h16v11H4zM7 10V7a5 5 0 0 1 10 0v3" />
-                    </svg>
-                    Toggle Caps Lock <span>↵</span>
-                  </div>
-                  <div>
-                    <svg
-                      class="icon"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M2 5h20v14H2zM5 9h2m2 0h2m2 0h2m2 0h2M5 12h2m2 0h2m2 0h2m2 0h2M8 15h8" />
-                    </svg>
-                    Turn Caps Lock On
-                  </div>
-                  <div>
-                    <svg
-                      class="icon"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M2 5h20v14H2zM5 9h2m2 0h2m2 0h2m2 0h2M5 12h2m2 0h2m2 0h2m2 0h2M8 15h8" />
-                    </svg>
-                    Turn Caps Lock Off
-                  </div>
-                </div>
-              </div>
-              <h3>
-                Caps Lock for Raycast
-                <svg
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+            <div>
+              <a class="link" href="future-mississauga.html"
+                >How I built the model<svg
                   class="icon"
                   viewBox="0 0 24 24"
                   fill="none"
@@ -367,88 +175,230 @@
                   stroke-width="1.8"
                   aria-hidden="true"
                 >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg></h3
-            ></a>
-            <p>A Mac extension that lets you use Caps Lock even after you’ve reassigned the key.</p>
-          </article>
-        </div>
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a class="link" href="https://futuremississauga.com/model.html"
+                >Building studies<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a class="link" href="https://futuremississauga.com/sources.html"
+                >Sources and estimates<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </div>
+        </section>
+        <section class="demo" id="project-learning" aria-labelledby="select-learning">
+          <div class="quiz" hidden>
+            <div class="qmeta"><b>IFC Prep</b><span></span></div>
+            <h3 tabindex="-1"></h3>
+            <div class="options"></div>
+            <p role="status"></p>
+            <button class="again" hidden>Next question →</button>
+          </div>
+          <div class="story">
+            <div>
+              <h3>Two free study sites</h3>
+              <p>
+                I turned my finance notes into short lessons and practice questions. Choose an answer above to
+                see the reasoning, including where a calculation can go wrong.
+              </p>
+              <a class="button" href="cire.html"
+                >How the courses work<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+            <div>
+              <a class="link" href="https://investmentregulation.ca/"
+                >InvestmentRegulation.ca · 69 lessons<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a class="link" href="https://ifcprep.ca/"
+                >IFC Prep · 54 lessons<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a class="link" href="https://github.com/itsdanielsultan/IFC-Prep"
+                >IFC Prep source code<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </div>
+        </section>
+        <section class="demo" id="project-software" aria-labelledby="select-software">
+          <div class="apps">
+            <article>
+              <a href="https://itsdanielsultan.github.io/remo/"
+                ><img
+                  class=""
+                  src="assets/work/remo.jpg"
+                  width="2880"
+                  height="1800"
+                  alt="Remo for macOS"
+                  loading="lazy" />
+                <h3>
+                  Remo
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg></h3
+              ></a>
+              <p>
+                A Roku remote for the Mac. Type a show title on the keyboard instead of picking letters on the
+                TV.
+              </p>
+            </article>
+            <article>
+              <a href="https://itsdanielsultan.github.io/wordkit/"
+                ><img
+                  class=""
+                  src="assets/work/wordkit.jpg"
+                  width="2880"
+                  height="1800"
+                  alt="Wordkit for macOS"
+                  loading="lazy" />
+                <h3>
+                  Wordkit
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg></h3
+              ></a>
+              <p>60 offline text tools in one Mac app, from cleaning up pasted text to formatting JSON.</p>
+            </article>
+            <article>
+              <a href="https://itsdanielsultan.github.io/minigames/"
+                ><img
+                  class=""
+                  src="assets/work/minigames.jpg"
+                  width="2880"
+                  height="1800"
+                  alt="Minigames by Berry for macOS"
+                  loading="lazy" />
+                <h3>
+                  Minigames by Berry
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg></h3
+              ></a>
+              <p>More than 30 offline games for the Mac, with tutorials and locally saved progress.</p>
+            </article>
+          </div>
+          <div class="story">
+            <div>
+              <h3>From a key to a toolkit</h3>
+              <p>
+                I remapped the Caps Lock key on my Mac and still needed a way to type in capitals. That led to
+                a Raycast command, then tools for Word, Affinity and more. My 19 merged pull requests include
+                new extensions and updates.
+              </p>
+              <a class="button" href="software.html"
+                >Browse my software<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+            <div>
+              <a class="link" href="https://www.raycast.com/itsdanielsultan/caps-lock"
+                >Caps Lock on Raycast<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a class="link" href="https://github.com/raycast/extensions/pull/33212"
+                >Microsoft Word contribution<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a
+                class="link"
+                href="https://github.com/raycast/extensions/pulls?q=is%3Apr+is%3Amerged+author%3Aitsdanielsultan"
+                >All merged pull requests<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </div>
+        </section>
       </section>
-      <section class="block ruled">
-        <div class="heading">
-          <h2>Raycast extensions</h2>
-          <a class="link" href="https://github.com/itsdanielsultan"
-            >GitHub<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </div>
-        <div class="listing">
-          <a href="https://github.com/raycast/extensions/pull/33198" id="caps-lock"
-            ><strong>Caps Lock</strong><span>Control Caps Lock after remapping the key.</span
-            ><svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a href="https://github.com/raycast/extensions/pull/34187" id="motion"
-            ><strong>Motion Cues</strong><span>Switch Vehicle Motion Cues on or off from Raycast.</span
-            ><svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a href="https://github.com/raycast/extensions/pull/33212" id="word"
-            ><strong>Microsoft Word</strong><span>Inspect a document, copy text and control Track Changes.</span
-            ><svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a href="https://github.com/raycast/extensions/pull/33209" id="scratch"
-            ><strong>Pocket Scratchpad</strong><span>Keep a local note that saves as you type.</span
-            ><svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a href="https://github.com/raycast/extensions/pull/33200" id="affinity"
-            ><strong>Affinity</strong><span>Find files and inspect open documents and layers.</span
-            ><svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </div>
-      </section>
-      <section id="smaller-work" class="block ruled">
+      <section id="smaller-work" class="block">
         <span id="smaller-tools-heading"></span><span id="earlier-work-heading"></span
         ><span id="portfolio-pieoneer"></span>
         <div class="heading"><h2>Other experiments</h2></div>
@@ -527,22 +477,20 @@
       </section>
     </main>
     <footer>
-      <a class="outro" href="contact.html"
-        >Get in touch<svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          aria-hidden="true"
-        >
-          <path d="M2 12h19m-8-8 8 8-8 8" /></svg
-      ></a>
-      <div class="foot">
-        <span>© Daniel Sultan</span>
-        <nav aria-label="Footer">
-          <a class="" href="proof.html">Sources</a
-          ><a class="" href="https://www.linkedin.com/in/daniel-sultan"
+      <div class="hello">
+        <div class="heading"><h2>Say hello</h2></div>
+        <div class="actions">
+          <a class="link" href="mailto:thedanielsultan@gmail.com"
+            >thedanielsultan@gmail.com<svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a class="link" href="https://www.linkedin.com/in/daniel-sultan"
             >LinkedIn<svg
               class="icon"
               viewBox="0 0 24 24"
@@ -552,7 +500,7 @@
               aria-hidden="true"
             >
               <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="" href="https://github.com/itsdanielsultan"
+          ><a class="link" href="https://github.com/itsdanielsultan"
             >GitHub<svg
               class="icon"
               viewBox="0 0 24 24"
@@ -562,8 +510,8 @@
               aria-hidden="true"
             >
               <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="" href="#top"
-            >Back to top<svg
+          ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
+            >Résumé<svg
               class="icon"
               viewBox="0 0 24 24"
               fill="none"
@@ -571,10 +519,47 @@
               stroke-width="1.8"
               aria-hidden="true"
             >
-              <path d="M12 22V3M4 11l8-8 8 8" /></svg
+              <path d="M5 19 19 5M5 5h14v14" /></svg
           ></a>
-        </nav>
+        </div>
+      </div>
+      <div class="foot">
+        <a href="./">© Daniel Sultan</a><a href="proof.html">Sources & credits</a
+        ><a class="" href="#top"
+          >Back to top<svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M12 22V3M4 11l8-8 8 8" /></svg
+        ></a>
       </div>
     </footer>
+    <dialog class="finder" aria-label="Search this site">
+      <div>
+        <input
+          type="search"
+          autofocus
+          placeholder="Find a project or page…"
+          aria-label="Find a project or page"
+        /><button aria-label="Close search">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 5l14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Results"></nav>
+      <p role="status"></p>
+    </dialog>
   </body>
 </html>

@@ -34,3 +34,17 @@ Daniel Sultan's Future Mississauga renders, served here without modifications. T
 - https://futuremississauga.com/gallery/edition-20261121/signed/wide-streetsville-future.webp
 
 The laptop graphic frames the existing IFC Prep dashboard. The Raycast illustration is a CSS composition using the extension's published command names.
+
+## Interactive portfolio
+The desk and mobile desk are original AI-generated illustrations of a fictional workspace. The skyline comparison uses the matched existing and proposed renders from Daniel Sultan’s atlas, with an adaptive crop on the website.
+
+- https://futuremississauga.com/gallery/edition-20261201/home-existing-2560.webp
+- https://futuremississauga.com/gallery/edition-20261201/home-future-2560.webp
+
+Three questions adapted from IFC Prep’s original assessment bank (a1-14, a3-01 and a3-02). https://github.com/itsdanielsultan/IFC-Prep
+
+Public product images from Daniel’s support pages, unmodified.
+
+- https://github.com/itsdanielsultan/remo/blob/main/shots/01-hero.jpg
+- https://github.com/itsdanielsultan/wordkit/blob/main/shots/1-home.jpg
+- https://github.com/itsdanielsultan/minigames/blob/main/shots/1-home.jpg

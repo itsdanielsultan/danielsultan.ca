@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mac apps | Daniel Sultan</title>
+    <meta
+      name="description"
+      content="Explore Remo, Wordkit, Minigames by Berry and Daniel’s contributions to Raycast."
+    />
+    <link rel="canonical" href="https://danielsultan.ca/software.html" />
+    <meta property="og:title" content="Mac apps | Daniel Sultan" />
+    <meta
+      property="og:description"
+      content="Explore Remo, Wordkit, Minigames by Berry and Daniel’s contributions to Raycast."
+    />
+    <meta property="og:url" content="https://danielsultan.ca/software.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/work/remo.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/ds.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/daniel-sultan-portrait.png" />
+    <link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="desk.css?v=2" />
+    <script defer src="desk.js?v=2"></script>
+  </head>
+  <body class="page-software" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <a class="brand" href="./"
+        ><img src="assets/daniel-sultan-portrait.png" alt="" width="50" height="50" />Daniel Sultan</a
+      >
+      <nav id="navigation" aria-label="Primary">
+        <a href="portfolio.html" class="active">Projects</a><a href="history.html">Experience</a
+        ><a href="about.html">About</a
+        ><a href="contact.html"
+          >Contact<svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+      </nav>
+      <button class="search" hidden aria-label="Search this site">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <circle cx="10" cy="10" r="7.5" />
+          <path d="m16 16 6 6" /></svg
+        ><kbd>⌘ K</kbd></button
+      ><button class="menu" hidden aria-expanded="false" aria-controls="navigation">
+        Menu
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
+          <path d="M2 8h20M2 16h20" />
+        </svg>
+      </button>
+    </header>
+    <main tabindex="-1" id="main">
+      <div class="intro sub">
+        <h1>Mac apps<span class="stop" aria-hidden="true"></span></h1>
+        <div>
+          <p>
+            I make utilities for everyday tasks, like typing a movie title into a TV or cleaning up text
+            without sending it to a website.
+          </p>
+        </div>
+      </div>
+      <div class="apps">
+        <article>
+          <a href="https://itsdanielsultan.github.io/remo/"
+            ><img
+              class=""
+              src="assets/work/remo.jpg"
+              width="2880"
+              height="1800"
+              alt="Remo for macOS"
+              loading="lazy" />
+            <h3>
+              Remo
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg></h3
+          ></a>
+          <p>
+            A Roku remote for the Mac. Type a show title on the keyboard instead of picking letters on the TV.
+          </p>
+        </article>
+        <article>
+          <a href="https://itsdanielsultan.github.io/wordkit/"
+            ><img
+              class=""
+              src="assets/work/wordkit.jpg"
+              width="2880"
+              height="1800"
+              alt="Wordkit for macOS"
+              loading="lazy" />
+            <h3>
+              Wordkit
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg></h3
+          ></a>
+          <p>60 offline text tools in one Mac app, from cleaning up pasted text to formatting JSON.</p>
+        </article>
+        <article>
+          <a href="https://itsdanielsultan.github.io/minigames/"
+            ><img
+              class=""
+              src="assets/work/minigames.jpg"
+              width="2880"
+              height="1800"
+              alt="Minigames by Berry for macOS"
+              loading="lazy" />
+            <h3>
+              Minigames by Berry
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg></h3
+          ></a>
+          <p>More than 30 offline games for the Mac, with tutorials and locally saved progress.</p>
+        </article>
+      </div>
+      <section class="part" id="raycast">
+        <h2>Building for Raycast</h2>
+        <div>
+          <p>
+            When I changed what my Caps Lock key did, I lost an easy way to switch it on. My first Raycast
+            extension paired TypeScript with a Swift helper. Later I added a menu bar indicator and separate
+            on and off commands.
+          </p>
+          <p>
+            Raycast has merged 19 of my pull requests across its extensions repository. The links below go
+            directly to the code and review history.
+          </p>
+          <div class="actions">
+            <a class="link" href="https://www.raycast.com/itsdanielsultan/caps-lock"
+              >Caps Lock in the store<svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg></a
+            ><a
+              class="link"
+              href="https://github.com/raycast/extensions/pulls?q=is%3Apr+is%3Amerged+author%3Aitsdanielsultan"
+              >All merged contributions<svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <div class="listing">
+        <a href="https://github.com/raycast/extensions/pull/33198" id="caps-lock"
+          ><strong>Caps Lock</strong><span>Control Caps Lock after remapping the key.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="https://github.com/raycast/extensions/pull/34187" id="motion"
+          ><strong>Motion Cues</strong><span>Switch Vehicle Motion Cues on or off from Raycast.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="https://github.com/raycast/extensions/pull/33212" id="word"
+          ><strong>Microsoft Word</strong><span>Inspect a document, copy text and control Track Changes.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="https://github.com/raycast/extensions/pull/33209" id="scratch"
+          ><strong>Pocket Scratchpad</strong><span>Keep a local note that saves as you type.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="https://github.com/raycast/extensions/pull/33200" id="affinity"
+          ><strong>Affinity</strong><span>Find files and inspect open documents and layers.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="https://github.com/raycast/extensions/pull/33218" id="beeper"
+          ><strong>Beeper</strong><span>Added a view for conversations awaiting a reply.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="https://github.com/raycast/extensions/pull/33219" id="spokenly"
+          ><strong>Spokenly</strong><span>Added tools for managing word replacements.</span
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+      </div>
+    </main>
+    <footer>
+      <div class="hello">
+        <div class="heading"><h2>Say hello</h2></div>
+        <div class="actions">
+          <a class="link" href="mailto:thedanielsultan@gmail.com"
+            >thedanielsultan@gmail.com<svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a class="link" href="https://www.linkedin.com/in/daniel-sultan"
+            >LinkedIn<svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a class="link" href="https://github.com/itsdanielsultan"
+            >GitHub<svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
+            >Résumé<svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="foot">
+        <a href="./">© Daniel Sultan</a><a href="proof.html">Sources & credits</a
+        ><a class="" href="#top"
+          >Back to top<svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M12 22V3M4 11l8-8 8 8" /></svg
+        ></a>
+      </div>
+    </footer>
+    <dialog class="finder" aria-label="Search this site">
+      <div>
+        <input
+          type="search"
+          autofocus
+          placeholder="Find a project or page…"
+          aria-label="Find a project or page"
+        /><button aria-label="Close search">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 5l14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Results"></nav>
+      <p role="status"></p>
+    </dialog>
+  </body>
+</html>

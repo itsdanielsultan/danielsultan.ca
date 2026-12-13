@@ -6,13 +6,13 @@
     <title>About | Daniel Sultan</title>
     <meta
       name="description"
-      content="Daniel Sultan is based in Mississauga, Ontario. Read about his work in personal banking, finance education and 3D modelling."
+      content="Daniel Sultan, personal banking and independent projects in Mississauga, Ontario."
     />
     <link rel="canonical" href="https://danielsultan.ca/about.html" />
     <meta property="og:title" content="About | Daniel Sultan" />
     <meta
       property="og:description"
-      content="Daniel Sultan is based in Mississauga, Ontario. Read about his work in personal banking, finance education and 3D modelling."
+      content="Daniel Sultan, personal banking and independent projects in Mississauga, Ontario."
     />
     <meta property="og:url" content="https://danielsultan.ca/about.html" />
     <meta property="og:type" content="website" />
@@ -20,9 +20,10 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/ds.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="assets/daniel-sultan-portrait.png" />
+    <link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="site.css?v=20261213" />
-    <script defer src="site.js?v=20261213"></script>
+    <link rel="stylesheet" href="desk.css?v=2" />
+    <script defer src="desk.js?v=2"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,48 +37,12 @@
       }
     </script>
   </head>
-  <body id="top" class="page-about">
+  <body class="page-about" id="top">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a class="brand" href="./" aria-label="Daniel Sultan home"
-        ><img src="assets/daniel-sultan-portrait.png" alt="" width="48" height="48" /><svg
-          class="clock"
-          aria-hidden="true"
-          viewBox="0 0 40 40"
-          fill="none"
-          stroke="currentColor"
-        >
-          <circle cx="20" cy="20" r="18.8" stroke-width="1.4" />
-          <path d="M20 2v3" transform="rotate(0 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(30 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(60 20 20)" />
-          <path d="M20 2v3" transform="rotate(90 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(120 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(150 20 20)" />
-          <path d="M20 2v3" transform="rotate(180 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(210 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(240 20 20)" />
-          <path d="M20 2v3" transform="rotate(270 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(300 20 20)" />
-          <path d="M20 2v1.8" transform="rotate(330 20 20)" />
-          <path id="hours" d="M20 20V10" stroke-width="2.3" />
-          <path id="minutes" d="M20 20V6" stroke-width="1.7" />
-          <circle cx="20" cy="20" r="1.1" fill="currentColor" /></svg
-        ><span>Mississauga, ON</span><time id="time"></time
-      ></a>
-      <button class="menu" hidden aria-controls="navigation" aria-expanded="false">
-        Menu
-        <svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          aria-hidden="true"
-        >
-          <path d="M2 8h20M2 16h20" />
-        </svg>
-      </button>
+      <a class="brand" href="./"
+        ><img src="assets/daniel-sultan-portrait.png" alt="" width="50" height="50" />Daniel Sultan</a
+      >
       <nav id="navigation" aria-label="Primary">
         <a href="portfolio.html">Projects</a><a href="history.html">Experience</a
         ><a href="about.html" aria-current="page">About</a
@@ -93,21 +58,45 @@
             <path d="M5 19 19 5M5 5h14v14" /></svg
         ></a>
       </nav>
+      <button class="search" hidden aria-label="Search this site">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <circle cx="10" cy="10" r="7.5" />
+          <path d="m16 16 6 6" /></svg
+        ><kbd>⌘ K</kbd></button
+      ><button class="menu" hidden aria-expanded="false" aria-controls="navigation">
+        Menu
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
+          <path d="M2 8h20M2 16h20" />
+        </svg>
+      </button>
     </header>
-    <main id="main" tabindex="-1">
+    <main tabindex="-1" id="main">
       <div class="bio" id="experience">
         <div>
           <h1>About me<span class="stop" aria-hidden="true"></span></h1>
-          <p class="lead">
-            I’m Daniel Sultan, a Personal Banking Associate at TD. I live in Mississauga, Ontario.
-          </p>
+          <p class="lead">I’m Daniel Sultan. I live in Mississauga and work in personal banking at TD.</p>
           <p>
-            Before TD, I worked as a Customer Service Representative at BMO. At Neo Financial, I helped people
-            compare credit cards and everyday accounts and guided them through applications.
+            Before TD, I helped customers at a BMO branch. At Neo Financial, I spoke with shoppers about how
+            they used their bank accounts. Sometimes, after comparing the fees and rewards, the simplest card
+            made the most sense.
           </p>
           <div class="actions">
             <a class="link" href="history.html"
-              >Experience<svg
+              >Work history<svg
                 class="icon"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -116,7 +105,7 @@
                 aria-hidden="true"
               >
                 <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf"
+            ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
               >Résumé<svg
                 class="icon"
                 viewBox="0 0 24 24"
@@ -138,20 +127,20 @@
         />
       </div>
       <section class="part" id="independent-work">
-        <h2>My city</h2>
+        <h2>A question about home</h2>
         <div>
           <p>
-            I wanted to see how the towers planned around Square One would look together. The drawings I found
-            usually showed one development at a time, so I taught myself Blender and started putting the
-            buildings on one map.
+            I kept seeing drawings of individual towers proposed for downtown Mississauga. I wanted to see
+            them all from the same spot. I started matching planning drawings to building footprints and
+            teaching myself Blender.
           </p>
           <p>
-            That map grew into Future Mississauga. You can now move between neighbourhoods and compare the city
-            as it stands with what developers have proposed.
+            That became Future Mississauga. Look at the two versions of 1355 Winding Trail. The roof and glass
+            bays show how much a simple footprint leaves out.
           </p>
           <div class="actions">
-            <a class="link" href="future-mississauga.html"
-              >Future Mississauga<svg
+            <a class="link" href="future-mississauga.html#refinements"
+              >See the comparison<svg
                 class="icon"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -165,19 +154,26 @@
         </div>
       </section>
       <section class="part" id="learning">
-        <h2>How I study</h2>
+        <h2>From tutoring to software</h2>
         <div>
           <p>
-            When I study a new subject, I try to explain it to someone who’s seeing it for the first time. I got
-            plenty of practice tutoring and helping with a Saturday Urdu class.
-          </p>
-          <p>
-            While studying finance, I turned my notes into short lessons and wrote questions to check my
-            understanding. I published the lessons and practice tools so others could use them for free.
+            As a tutor and teaching assistant, I learned to break a problem into smaller steps. When I began
+            studying finance, I wrote explanations for myself, then turned them into practice questions that
+            show each step of the answer.
           </p>
           <div class="actions">
             <a class="link" href="cire.html"
-              >Finance study tools<svg
+              >Try a question<svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg></a
+            ><a class="link" href="software.html"
+              >Explore my Mac apps<svg
                 class="icon"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -197,7 +193,9 @@
             I graduated from The Woodlands Secondary School in Mississauga in June 2026 with an Ontario
             Secondary School Diploma and Ontario Scholar recognition.
           </p>
-          <p id="training">I completed the Investment Funds in Canada coursework. My final exam is pending.</p>
+          <p id="training">
+            I completed the Investment Funds in Canada coursework. My final exam is pending.
+          </p>
           <div class="actions">
             <a class="link" href="cire.html"
               >My study tools<svg
@@ -213,24 +211,31 @@
           </div>
         </div>
       </section>
+      <section class="part" id="awards">
+        <h2>Scholarship and grant</h2>
+        <div>
+          <p>
+            In 2026, I was selected for the RBC Ignite Scholarship and received a US$1,000 grant from Live
+            Boldly for my finance education.
+          </p>
+        </div>
+      </section>
     </main>
     <footer>
-      <a class="outro" href="contact.html"
-        >Get in touch<svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          aria-hidden="true"
-        >
-          <path d="M2 12h19m-8-8 8 8-8 8" /></svg
-      ></a>
-      <div class="foot">
-        <span>© Daniel Sultan</span>
-        <nav aria-label="Footer">
-          <a class="" href="proof.html">Sources</a
-          ><a class="" href="https://www.linkedin.com/in/daniel-sultan"
+      <div class="hello">
+        <div class="heading"><h2>Say hello</h2></div>
+        <div class="actions">
+          <a class="link" href="mailto:thedanielsultan@gmail.com"
+            >thedanielsultan@gmail.com<svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a class="link" href="https://www.linkedin.com/in/daniel-sultan"
             >LinkedIn<svg
               class="icon"
               viewBox="0 0 24 24"
@@ -240,7 +245,7 @@
               aria-hidden="true"
             >
               <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="" href="https://github.com/itsdanielsultan"
+          ><a class="link" href="https://github.com/itsdanielsultan"
             >GitHub<svg
               class="icon"
               viewBox="0 0 24 24"
@@ -250,8 +255,8 @@
               aria-hidden="true"
             >
               <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="" href="#top"
-            >Back to top<svg
+          ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
+            >Résumé<svg
               class="icon"
               viewBox="0 0 24 24"
               fill="none"
@@ -259,10 +264,47 @@
               stroke-width="1.8"
               aria-hidden="true"
             >
-              <path d="M12 22V3M4 11l8-8 8 8" /></svg
+              <path d="M5 19 19 5M5 5h14v14" /></svg
           ></a>
-        </nav>
+        </div>
+      </div>
+      <div class="foot">
+        <a href="./">© Daniel Sultan</a><a href="proof.html">Sources & credits</a
+        ><a class="" href="#top"
+          >Back to top<svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M12 22V3M4 11l8-8 8 8" /></svg
+        ></a>
       </div>
     </footer>
+    <dialog class="finder" aria-label="Search this site">
+      <div>
+        <input
+          type="search"
+          autofocus
+          placeholder="Find a project or page…"
+          aria-label="Find a project or page"
+        /><button aria-label="Close search">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M5 5l14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Results"></nav>
+      <p role="status"></p>
+    </dialog>
   </body>
 </html>

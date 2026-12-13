@@ -26,3 +26,11 @@ The older `cire-home.png`, `synapse.png`, `raycast-craft.png`, and `pieoneer.png
 - `ifc-prep-home.jpg` is a real 1280 × 900 browser screenshot captured October 23, 2026 from https://ifcprep.ca/ . The initial dashboard shows zero completed lessons and no private user content. IFC Prep is an independent study companion by Daniel Sultan.
 - `caps-lock-store.jpg` is a real 1280 × 900 browser screenshot captured October 23, 2026 from https://www.raycast.com/itsdanielsultan/caps-lock . It shows the published extension and author attribution. Raycast's interface/marks retain their original rights; it is evidence of the listing, not a recreated native command interface.
 - Generated concepts guided the interface layout. They are not shipped as project evidence. All project media on the site are real screenshots, photographs or model renders.
+
+## December 2026
+Daniel Sultan's Future Mississauga renders, served here without modifications. The gallery presents a responsive crop and shows each complete image in the expanded viewer. The source links and data credits are on the gallery and Sources pages.
+
+- https://futuremississauga.com/gallery/edition-20261201/signed/wide-port-credit-future.webp
+- https://futuremississauga.com/gallery/edition-20261121/signed/wide-streetsville-future.webp
+
+The laptop graphic frames the existing IFC Prep dashboard. The Raycast illustration is a CSS composition using the extension's published command names.

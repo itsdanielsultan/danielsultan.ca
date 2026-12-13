@@ -94,7 +94,7 @@ const pages = [
   ["About Daniel", "about.html", "profile sultan background"],
   ["Spin the miniature", "about.html#miniature", "3d desk blender model mississauga skyline turn rotate city"],
   ["Contact", "contact.html", "email linkedin github message"],
-  ["Résumé", "assets/Daniel-Sultan-Public-Resume.pdf?v=20261213d", "pdf resume cv"],
+  ["Résumé", "assets/Daniel-Sultan-Public-Resume.pdf?v=20261213f", "pdf resume cv"],
   ["Raycast extensions", "software.html#raycast", "mac developer launcher desktop commands"],
   ["Synapse", "synapse.html", "physical game memory play board tiles"],
   ["Erindale Community Centre", "portfolio.html#erindale", "model fusion floor design centre"],

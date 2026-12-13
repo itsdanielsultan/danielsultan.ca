@@ -3100,3 +3100,24 @@ html:not(.js) .spin:after {
     display: flex;
   }
 }
+
+/* Keep the public contact route available when the email decoder is inactive. */
+html:not(.js) .direct-mail {
+  display: none;
+}
+html:not(.js) .footer noscript {
+  display: contents;
+}
+.readable-mail {
+  font-size: clamp(17px, 1.65vw, 23px);
+  color: var(--ink);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.quiz summary {
+  font-weight: 600;
+  color: var(--blue);
+}
+.quiz details[open] p {
+  margin-top: 0.7rem;
+}

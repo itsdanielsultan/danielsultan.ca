@@ -36,8 +36,8 @@
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213d" />
-    <script src="desk.js?v=20261213d" defer></script>
+    <link rel="stylesheet" href="desk.css?v=20261213e" />
+    <script src="desk.js?v=20261213e" defer></script>
   </head>
   <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
@@ -179,6 +179,39 @@
         </header>
         <span class="anchor" aria-hidden="true" id="starting-point"></span
         ><span class="anchor" aria-hidden="true" id="project-learning"></span>
+        <noscript>
+          <section class="quiz">
+            <div class="qmeta">
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M12 5v16" />
+                <path
+                  d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+                />
+              </svg>
+              <h2>IFC Prep</h2>
+            </div>
+            <h3>
+              A consumer price index increases from 125 to 130 over one year. What is the inflation rate measured
+              by that change?
+            </h3>
+            <details>
+              <summary>Show the answer</summary>
+              <p>
+                The index rose by 5 points. Divide that change by the starting value of 125 to get 0.04, or 4%.
+              </p>
+            </details>
+          </section>
+        </noscript>
         <section class="quiz" id="practice" hidden>
           <div class="qmeta">
             <svg
@@ -367,7 +400,7 @@
         <div class="get">
           <h2>Get in touch</h2>
           <nav aria-label="More links">
-            <a href="mailto:thedanielsultan@gmail.com"
+            <a class="direct-mail" href="mailto:thedanielsultan@gmail.com"
               ><svg
                 class="icon"
                 aria-hidden="true"
@@ -382,6 +415,23 @@
                 <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                 <rect x="2" y="4" width="20" height="16" rx="2" /></svg
               >Email</a
+            ><noscript
+              ><a href="contact.html#contact"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                  <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                >Email</a
+              ></noscript
             ><a href="https://www.linkedin.com/in/daniel-sultan"
               ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
                 <path

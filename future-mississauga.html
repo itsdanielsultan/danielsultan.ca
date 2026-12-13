@@ -1,412 +1,801 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" id="top">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Future Mississauga | Daniel Sultan</title>
     <meta
       name="description"
-      content="Explore the Mississauga model, compare two versions of 1355 Winding Trail and inspect the sources behind the 3D atlas."
+      content="Compare the downtown Mississauga skyline with proposed towers, switch between day and night, and look closely at three building studies."
     />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://danielsultan.ca/future-mississauga.html" />
+    <link rel="icon" href="assets/studio/d.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png" />
+    <meta property="og:url" content="https://danielsultan.ca/future-mississauga.html" />
     <meta property="og:title" content="Future Mississauga | Daniel Sultan" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Daniel Sultan" />
     <meta
       property="og:description"
-      content="Explore the Mississauga model, compare two versions of 1355 Winding Trail and inspect the sources behind the 3D atlas."
+      content="Compare the downtown Mississauga skyline with proposed towers, switch between day and night, and look closely at three building studies."
     />
-    <meta property="og:url" content="https://danielsultan.ca/future-mississauga.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://danielsultan.ca/assets/desk.webp?v=20261213b" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/studio/social-future-mississauga.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Daniel’s 3D desk model of Mississauga." />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/ds.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/daniel-sultan-portrait.png" />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/social-future-mississauga.jpg" />
+    <meta name="twitter:image:alt" content="Daniel’s 3D desk model of Mississauga." />
     <link rel="preload" href="assets/fraunces.woff2?v=20261213b" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="desk.css?v=20261213b" />
-    <script defer src="desk.js?v=2"></script>
+    <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="desk.css?v=20261213d" />
+    <script src="desk.js?v=20261213d" defer></script>
   </head>
-  <body class="page-future-mississauga" id="top">
+  <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a class="brand" href="./"
-        ><img src="assets/daniel-sultan-portrait.png" alt="" width="50" height="50" />Daniel Sultan</a
+      <a href="./" class="brand" aria-label="Daniel Sultan, home"
+        ><img
+          class="avatar"
+          src="assets/studio/profile.webp"
+          width="124"
+          height="124"
+          alt=""
+          decoding="async"
+        /><span>Daniel Sultan</span></a
       >
-      <nav id="navigation" aria-label="Primary">
-        <a href="portfolio.html" class="active">Projects</a><a href="history.html">Experience</a
-        ><a href="about.html">About</a
-        ><a href="contact.html"
-          >Contact<svg
+      <nav id="navigation" aria-label="Main">
+        <a href="portfolio.html" aria-current="true">Projects</a><a href="history.html">Experience</a
+        ><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="tools">
+        <button
+          type="button"
+          class="tool search"
+          hidden
+          aria-label="Search this site"
+          aria-haspopup="dialog"
+          title="Search"
+        >
+          <svg
             class="icon"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="1.8"
-            aria-hidden="true"
+            stroke-linejoin="round"
+            stroke-linecap="round"
           >
-            <path d="M5 19 19 5M5 5h14v14" /></svg
-        ></a>
-      </nav>
-      <button class="search" hidden aria-label="Search this site">
-        <svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          aria-hidden="true"
+            <path d="m21 21-4.34-4.34" />
+            <circle cx="11" cy="11" r="8" />
+          </svg>
+        </button>
+        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            /></svg
+          ><svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="tool menu"
+          hidden
+          aria-label="Open menu"
+          aria-controls="navigation"
+          aria-expanded="false"
         >
-          <circle cx="10" cy="10" r="7.5" />
-          <path d="m16 16 6 6" /></svg
-        ><kbd>⌘ K</kbd></button
-      ><button class="menu" hidden aria-expanded="false" aria-controls="navigation">
-        Menu
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" /></svg
+          ><svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="frame">
+        <span class="anchor" aria-hidden="true" id="starting-point"></span>
+        <header class="intro">
+          <a class="ln back" href="portfolio.html"
+            ><span>All projects</span
+            ><svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="m15 18-6-6 6-6" /></svg
+          ></a>
+          <h1>Future Mississauga</h1>
+          <p>
+            I kept seeing drawings of one proposed tower at a time. What would the city look like if I could see
+            them all from the same spot?
+          </p>
+        </header>
+        <figure class="skyline" id="project-city">
+          <div class="scene">
+            <img
+              class="future"
+              src="assets/studio/future-day.webp"
+              width="1920"
+              height="980"
+              alt="The model with construction and proposed towers around Square One."
+              decoding="async"
+              data-timed
+              srcset="assets/studio/future-day-sm.webp 1000w, assets/studio/future-day.webp 1920w"
+              sizes="(max-width:600px) 175vw, (max-width:1300px) 90vw, 1152px"
+            />
+            <img
+              class="existing"
+              src="assets/studio/existing-day.webp"
+              width="1920"
+              height="980"
+              alt="The existing buildings from the same camera position."
+              decoding="async"
+              data-timed
+              srcset="assets/studio/existing-day-sm.webp 1000w, assets/studio/existing-day.webp 1920w"
+              sizes="(max-width:600px) 175vw, (max-width:1300px) 90vw, 1152px"
+            />
+            <div class="scene-labels"><span>Existing</span><span>With proposals</span></div>
+            <div class="divider" aria-hidden="true">
+              <span
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m9 7-5 5 5 5" />
+                  <path d="m15 7 5 5-5 5" /></svg
+              ></span>
+            </div>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value="46"
+              aria-label="Compare the existing skyline with proposals"
+              aria-valuetext="46% existing, 54% with proposals"
+              hidden
+            />
+            <a
+              class="attrib"
+              href="proof.html#city-sources"
+              aria-label="© OpenStreetMap contributors and other model credits"
+              ><span>© OpenStreetMap contributors</span
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 16v-4" />
+                <path d="M12 8h.01" /></svg
+            ></a>
+          </div>
+          <figcaption>
+            <span class="instruction"
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="m18 8 4 4-4 4" />
+                <path d="M2 12h20" />
+                <path d="m6 8-4 4 4 4" />
+              </svg>
+              Drag to compare</span
+            >
+            <button type="button" class="time-view" hidden>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                /></svg
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2" />
+                <path d="M12 20v2" />
+                <path d="m4.93 4.93 1.41 1.41" />
+                <path d="m17.66 17.66 1.41 1.41" />
+                <path d="M2 12h2" />
+                <path d="M20 12h2" />
+                <path d="m6.34 17.66-1.41 1.41" />
+                <path d="m19.07 4.93-1.41 1.41" /></svg
+              ><span>Night view</span>
+            </button>
+          </figcaption>
+        </figure>
+        <div class="city-story">
+          <span class="anchor" aria-hidden="true" id="decisions"></span
+          ><span class="anchor" aria-hidden="true" id="limits"></span>
+          <p>
+            I taught myself Blender and started matching building footprints to planning drawings. Now I can stand
+            above Square One, add the proposals and see which towers would change the view.
+          </p>
+          <div class="actions">
+            <a class="ln button" href="https://futuremississauga.com/explore.html"
+              ><span>Explore the 3D map</span
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg></a
+            ><a class="ln" href="https://futuremississauga.com/film.html"
+              ><span>Watch the film</span
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+          </div>
+        </div>
+        <section class="block" id="refinements">
+          <div class="section-head">
+            <h2>A closer look</h2>
+            <a class="ln" href="https://futuremississauga.com/model.html"
+              ><span>More buildings</span
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+          </div>
+          <div class="photo-strip">
+            <figure>
+              <a
+                class="model-photo"
+                href="assets/studio/absolute.webp"
+                aria-label="Absolute World, 3 images"
+                data-title="Downtown Mississauga"
+                data-gallery='[["assets/studio/absolute.webp", "Absolute World. Twisting floor plates at the corner of Hurontario and Burnhamthorpe."], ["assets/studio/mcity-3.webp", "M3. The stepped balcony lines of M3 at M City."], ["assets/studio/exchange-district.webp", "Exchange District. Shifts in the façades of the Exchange District towers."]]'
+                data-initial="0"
+                ><img
+                  src="assets/studio/absolute-sm.webp"
+                  width="650"
+                  height="813"
+                  alt="Twisting floor plates at the corner of Hurontario and Burnhamthorpe."
+                  loading="lazy"
+                  decoding="async" /><span
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="m15 15 6 6" />
+                    <path d="m15 9 6-6" />
+                    <path d="M21 16v5h-5" />
+                    <path d="M21 8V3h-5" />
+                    <path d="M3 16v5h5" />
+                    <path d="m3 21 6-6" />
+                    <path d="M3 8V3h5" />
+                    <path d="M9 9 3 3" /></svg></span
+              ></a>
+              <figcaption>Absolute World</figcaption>
+            </figure>
+            <figure>
+              <a
+                class="model-photo"
+                href="assets/studio/mcity-3.webp"
+                aria-label="M3, 3 images"
+                data-title="Downtown Mississauga"
+                data-gallery='[["assets/studio/absolute.webp", "Absolute World. Twisting floor plates at the corner of Hurontario and Burnhamthorpe."], ["assets/studio/mcity-3.webp", "M3. The stepped balcony lines of M3 at M City."], ["assets/studio/exchange-district.webp", "Exchange District. Shifts in the façades of the Exchange District towers."]]'
+                data-initial="1"
+                ><img
+                  src="assets/studio/mcity-3-sm.webp"
+                  width="888"
+                  height="888"
+                  alt="The stepped balcony lines of M3 at M City."
+                  loading="lazy"
+                  decoding="async" /><span
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="m15 15 6 6" />
+                    <path d="m15 9 6-6" />
+                    <path d="M21 16v5h-5" />
+                    <path d="M21 8V3h-5" />
+                    <path d="M3 16v5h5" />
+                    <path d="m3 21 6-6" />
+                    <path d="M3 8V3h5" />
+                    <path d="M9 9 3 3" /></svg></span
+              ></a>
+              <figcaption>M3</figcaption>
+            </figure>
+            <figure>
+              <a
+                class="model-photo"
+                href="assets/studio/exchange-district.webp"
+                aria-label="Exchange District, 3 images"
+                data-title="Downtown Mississauga"
+                data-gallery='[["assets/studio/absolute.webp", "Absolute World. Twisting floor plates at the corner of Hurontario and Burnhamthorpe."], ["assets/studio/mcity-3.webp", "M3. The stepped balcony lines of M3 at M City."], ["assets/studio/exchange-district.webp", "Exchange District. Shifts in the façades of the Exchange District towers."]]'
+                data-initial="2"
+                ><img
+                  src="assets/studio/exchange-district-sm.webp"
+                  width="888"
+                  height="888"
+                  alt="Shifts in the façades of the Exchange District towers."
+                  loading="lazy"
+                  decoding="async" /><span
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="m15 15 6 6" />
+                    <path d="m15 9 6-6" />
+                    <path d="M21 16v5h-5" />
+                    <path d="M21 8V3h-5" />
+                    <path d="M3 16v5h5" />
+                    <path d="m3 21 6-6" />
+                    <path d="M3 8V3h5" />
+                    <path d="M9 9 3 3" /></svg></span
+              ></a>
+              <figcaption>Exchange District</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="block" id="media-feature">
+          <div class="section-head"><h2 id="media-feature-title">Behind the model</h2></div>
+          <div class="lines">
+            <a class="line" href="about.html#miniature"
+              ><span class="emblem"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
+                  <path d="M16.472 7.528A5 10 0 1 0 13 21.798" />
+                  <path d="M21.798 11A10 5 0 1 0 19 15.57" /></svg
+              ></span>
+              <div>
+                <h3>Spin the miniature</h3>
+                <p>Turn the model from my desk and look for the twisting towers.</p>
+              </div>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" /></svg
+            ></a>
+            <a class="line" href="https://www.instagram.com/905hub/p/Dd6sR2qFDEH/"
+              ><span class="emblem"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M15 18h-5" />
+                  <path d="M18 14h-8" />
+                  <path
+                    d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"
+                  />
+                  <rect width="8" height="4" x="10" y="6" rx="1" /></svg
+              ></span>
+              <div>
+                <h3>Downtown Mississauga on 905HUB</h3>
+                <p>A feature on my skyline visualisations.</p>
+              </div>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+            <a
+              class="line"
+              href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
+              ><span class="emblem"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
+                  <path d="m9 15-1-1" />
+                  <path d="m15 15 1-1" />
+                  <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
+                  <path d="m8 19-2 3" />
+                  <path d="m16 19 2 3" /></svg
+              ></span>
+              <div>
+                <h3>A subway to Square One?</h3>
+                <p>My trip through the transit archives.</p>
+              </div>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+            <a
+              class="line"
+              href="https://medium.com/@itsdanielsultan/future-mississauga-needed-a-little-more-room-fcfb93a6b653"
+              ><span class="emblem"
+                ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path
+                    d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"
+                  /></svg
+              ></span>
+              <div>
+                <h3>How the model grew</h3>
+                <p>Photos, drawings and model files from local contributors.</p>
+              </div>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="frame">
+        <div class="get">
+          <h2>Get in touch</h2>
+          <nav aria-label="More links">
+            <a href="mailto:thedanielsultan@gmail.com"
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+              >Email</a
+            ><a href="https://www.linkedin.com/in/daniel-sultan"
+              ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+                <path
+                  fill-rule="evenodd"
+                  d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
+                /></svg
+              >LinkedIn</a
+            ><a href="https://github.com/itsdanielsultan"
+              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                /></svg
+              >GitHub</a
+            ><a href="https://medium.com/@itsdanielsultan"
+              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path
+                  d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
+                /></svg
+              >Medium</a
+            >
+          </nav>
+        </div>
+        <div class="tail">
+          <span>© 2026 Daniel Sultan</span><a href="proof.html">Credits</a
+          ><a class="up" href="#top"
+            >Back to top
+            <svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="m5 12 7-7 7 7" />
+              <path d="M12 19V5" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog class="finder" aria-label="Site search">
+      <div class="find-line">
         <svg
           class="icon"
+          aria-hidden="true"
+          focusable="false"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
           stroke-width="1.8"
-          aria-hidden="true"
+          stroke-linejoin="round"
+          stroke-linecap="round"
         >
-          <path d="M2 8h20M2 16h20" />
-        </svg>
-      </button>
-    </header>
-    <main tabindex="-1" id="main">
-      <div class="intro sub">
-        <h1>Future Mississauga<span class="stop" aria-hidden="true"></span></h1>
-        <div>
-          <p>
-            What would all the proposed buildings look like together? I taught myself Blender to see the
-            answer across a whole city.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://futuremississauga.com/explore.html"
-              >Explore the 3D map<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://www.instagram.com/905hub/p/Dd6sR2qFDEH/"
-              >905HUB feature<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </div>
-      <div class="compare">
-        <div class="scene">
-          <img
-            class=""
-            src="assets/work/home-future.webp?v=20261213b"
-            width="2560"
-            height="1600"
-            alt="Downtown with proposed buildings in pink."
-            loading="lazy"
-          /><img
-            class="existing"
-            src="assets/work/home-existing.webp?v=20261213b"
-            width="2560"
-            height="1600"
-            alt="The same view with existing buildings."
-            loading="lazy"
-          />
-          <span class="left">Existing</span><span class="right">With proposals</span
-          ><span class="divider"
-            ><b aria-hidden="true"
-              ><svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M9 6 3 12l6 6m6 0 6-6-6-6" /></svg></b
-          ></span>
-          <input
-            type="range"
-            min="0"
-            max="100"
-            value="50"
-            aria-label="Compare existing and proposed buildings"
-            aria-valuetext="50% existing, 50% with proposals"
-          />
-        </div>
-        <div class="key">
-          <strong>Drag to compare</strong><span>Under construction</span><span>Proposed</span>
-        </div>
-        <small class="credit"
-          >Proposed buildings may change. City of Mississauga data ·
-          <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · Contains
-          information licensed under the
-          <a href="https://www.ontario.ca/page/open-government-licence-ontario"
-            >Open Government Licence – Ontario</a
-          >
-          · <a href="proof.html#city-sources">Full credits</a></small
-        >
-      </div>
-      <section class="part" id="starting-point">
-        <h2>One city, three views</h2>
-        <div>
-          <p>
-            A drawing of one tower tells you very little about the view down the street. I put buildings,
-            roads and transit on the same map so you can see how the pieces fit together.
-          </p>
-          <p>
-            On the atlas, switch between today’s buildings, construction and proposals. The viewpoint stays
-            the same, so you can see what each project adds.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://futuremississauga.com/compare.html"
-              >Compare the views<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://futuremississauga.com/neighbourhoods.html"
-              >Explore neighbourhoods<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <section class="part" id="refinements">
-        <h2>1355 Winding Trail</h2>
-        <div>
-          <p>
-            I started with the City’s footprint. Architectural references shared by Kleinfeldt Mychajlowycz
-            Architects helped me add the tower, glazed bays and lower green roofs. The two views below use the
-            same camera angle.
-          </p>
-          <div class="actions">
-            <a
-              class="link"
-              href="https://futuremississauga.com/explore.html?district=dixie-applewood&amp;project=winding-trail-1355"
-              >Open the building<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://futuremississauga.com/reference-updates.html"
-              >Study and credits<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <div class="pair study">
-        <figure class="photo">
-          <a
-            href="assets/work/winding-trail-before.webp"
-            aria-label="Open full image — Original building massing"
-            ><img
-              class=""
-              src="assets/work/winding-trail-before.webp"
-              width="1000"
-              height="750"
-              alt="Original building massing"
-              loading="lazy"
-          /></a>
-          <figcaption>Before · City footprint and mapped form</figcaption>
-        </figure>
-        <figure class="photo">
-          <a
-            href="assets/work/winding-trail-after.webp"
-            aria-label="Open full image — Detailed exterior study"
-            ><img
-              class=""
-              src="assets/work/winding-trail-after.webp"
-              width="1000"
-              height="750"
-              alt="Detailed exterior study"
-              loading="lazy"
-          /></a>
-          <figcaption>After · Reference-based exterior study</figcaption>
-        </figure>
-      </div>
-      <section class="part" id="decisions">
-        <h2>What’s estimated</h2>
-        <div>
-          <p id="limits">
-            I checked the footprint and orientation against the streets around the building. The tower height,
-            roof levels and surfaces hidden from view are estimates. The ground is a display base. Proposals
-            across the city may change or never be built.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://futuremississauga.com/accuracy-review.html"
-              >Model review<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="proof.html#city-sources"
-              >Full credits<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://futuremississauga.com/updates.html"
-              >Project updates<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <section class="part" id="media-feature">
-        <h2>905HUB</h2>
-        <div>
-          <p id="media-feature-title">
-            On September 30, 2026, 905HUB shared my visualisations in a collaborative Instagram post.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://www.instagram.com/905hub/p/Dd6sR2qFDEH/"
-              >Original feature<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <div class="hello">
-        <div class="heading"><h2>Say hello</h2></div>
-        <div class="actions">
-          <a class="link" href="mailto:thedanielsultan@gmail.com"
-            >thedanielsultan@gmail.com<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="https://www.linkedin.com/in/daniel-sultan"
-            >LinkedIn<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="https://github.com/itsdanielsultan"
-            >GitHub<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
-            >Résumé<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </div>
-      </div>
-      <div class="foot">
-        <a href="./">© Daniel Sultan</a><a href="proof.html">Sources & credits</a
-        ><a class="" href="#top"
-          >Back to top<svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M12 22V3M4 11l8-8 8 8" /></svg
-        ></a>
-      </div>
-    </footer>
-    <dialog class="finder" aria-label="Search this site">
-      <div>
-        <input
+          <path d="m21 21-4.34-4.34" />
+          <circle cx="11" cy="11" r="8" /></svg
+        ><input
           type="search"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Search this site"
+          placeholder="Search projects, work and more"
           autofocus
-          placeholder="Find a project or page…"
-          aria-label="Find a project or page"
-        /><button aria-label="Close search">
+        />
+        <button type="button" class="tool close" aria-label="Close search">
           <svg
             class="icon"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="1.8"
-            aria-hidden="true"
+            stroke-linejoin="round"
+            stroke-linecap="round"
           >
-            <path d="M5 5l14 14M5 19 19 5" />
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
           </svg>
         </button>
       </div>
-      <nav aria-label="Results"></nav>
+      <nav aria-label="Search results"></nav>
       <p role="status"></p>
+    </dialog>
+    <dialog id="lightbox" aria-labelledby="viewer-title">
+      <div class="photo-header">
+        <h2 id="viewer-title">Gallery</h2>
+        <button type="button" class="tool close" aria-label="Close gallery" autofocus>
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="stage"></div>
+      <div class="photo-footer">
+        <button type="button" class="tool previous" aria-label="Previous image">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+        <div aria-live="polite" aria-atomic="true">
+          <p id="photo-caption"></p>
+          <span id="counter"></span>
+        </div>
+        <button type="button" class="tool next" aria-label="Next image">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
     </dialog>
   </body>
 </html>

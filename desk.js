@@ -1,160 +1,410 @@
-const $ = (s, el = document) => el.querySelector(s);
-const all = (s, el = document) => [...el.querySelectorAll(s)];
-const menu = $(".menu"),
-  nav = $("#navigation"),
-  narrow = matchMedia("(max-width:700px)");
-function toggleNav(open = false) {
-  menu.hidden = !narrow.matches;
-  nav.hidden = narrow.matches && !open;
-  nav.classList.toggle("pop", narrow.matches);
-  menu.setAttribute("aria-expanded", String(open));
-  menu.firstChild.textContent = open ? "Close " : "Menu ";
+// A small static site. Links, the main gallery and the project index also work without JS.
+const $ = (sel, root = document) => root.querySelector(sel);
+const all = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+const root = document.documentElement;
+const lighting = $(".lighting");
+const color = $('meta[name="theme-color"]');
+const home = document.body.classList.contains("home");
+function applyLight(value) {
+  const dark = value === "night";
+  root.dataset.light = value;
+  const label = dark ? "Switch to day" : "Switch to night";
+  lighting.title = label;
+  lighting.setAttribute("aria-label", label);
+  color.content = home ? (dark ? "#041028" : "#95bfee") : dark ? "#091427" : "#ffffff";
+  for (const asset of all("[data-timed]")) {
+    for (const key of ["srcset", "src"]) {
+      const attr = asset.getAttribute(key);
+      if (attr) {
+        const next = attr.replace(/-(day|night)(?=-sm\.webp|\.webp)/g, "-" + value);
+        if (attr !== next) asset.setAttribute(key, next);
+      }
+    }
+  }
 }
-toggleNav();
-narrow.addEventListener("change", () => toggleNav());
-menu.onclick = () => toggleNav(nav.hidden);
-document.addEventListener("click", (e) => {
-  if (narrow.matches && !nav.hidden && !e.target.closest(".mast")) toggleNav();
+lighting.hidden = false;
+applyLight(root.dataset.light || "day");
+lighting.addEventListener("click", () => {
+  const next = root.dataset.light === "night" ? "day" : "night";
+  applyLight(next);
+  try {
+    localStorage.setItem("ds-light", next);
+  } catch {}
 });
-const find = $(".finder"),
-  search = $(".search"),
-  query = $("input", find),
-  results = $("nav", find);
-const directory = [
-  ["Home", "./", "daniel sultan desk"],
-  ["Future Mississauga", "future-mississauga.html", "buildings 3d map square one blender skyline city"],
-  ["Compare the skyline", "future-mississauga.html#project-city", "proposals slider downtown"],
-  ["Finance study tools", "cire.html", "investmentregulation.ca ifc prep cire exams practice quiz"],
-  ["Mac apps and Raycast", "software.html", "software remo roku minigames berry wordkit extensions"],
-  ["Projects", "portfolio.html", "independent work board game synapse experiments"],
-  [
-    "Banking experience",
-    "history.html",
-    "jobs td bmo neo financial personal banking associate customer service representative work history",
-  ],
-  ["Education and awards", "history.html#education", "scholarship rbc ignite live boldly grant"],
-  ["About Daniel", "about.html", "bio"],
-  ["Contact", "contact.html", "email linkedin github"],
-  ["Résumé (PDF)", "assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b", "resume cv"],
-  ["Sources and credits", "proof.html", "attribution"],
-];
-function showMatches() {
-  const q = query.value.trim().toLowerCase().split(/\s+/);
-  results.replaceChildren();
-  for (let [name, url, words] of directory) {
-    if (!q.every((w) => (name + " " + words).toLowerCase().includes(w))) continue;
-    const a = document.createElement("a");
-    a.href = url;
-    a.textContent = name;
-    const mark = document.createElement("span");
-    mark.textContent = "↗";
-    mark.setAttribute("aria-hidden", "true");
-    a.append(mark);
-    a.onclick = () => find.close();
-    results.append(a);
-  }
-  $("p", find).textContent = results.childElementCount ? "" : "No matches. Try “city”, “Mac” or “banking”.";
+window.addEventListener("pageshow", (e) => {
+  if (e.persisted)
+    try {
+      applyLight(localStorage.getItem("ds-light") === "night" ? "night" : "day");
+    } catch {}
+});
+const menu = $(".menu"),
+  nav = $("#navigation");
+const small = matchMedia("(max-width:850px)");
+function showMenu(open = false) {
+  menu.hidden = false;
+  menu.setAttribute("aria-expanded", String(open));
+  menu.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  nav.classList.toggle("open", open);
 }
-search.hidden = false;
-search.onclick = () => {
-  toggleNav();
-  query.value = "";
-  showMatches();
-  find.showModal();
-  query.focus();
-};
-$("button", find).onclick = () => find.close();
-find.onclick = (e) => {
-  if (e.target === find) find.close();
-};
-query.oninput = showMatches;
-document.addEventListener("keydown", (e) => {
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
-    e.preventDefault();
-    find.open ? find.close() : search.click();
-  }
-  if (e.key === "Escape" && narrow.matches && !nav.hidden) {
-    toggleNav();
+showMenu();
+menu.addEventListener("click", () => {
+  const open = !nav.classList.contains("open");
+  showMenu(open);
+  if (open) $("a", nav).focus({ preventScroll: true });
+});
+small.addEventListener("change", () => showMenu());
+document.addEventListener("click", (ev) => {
+  if (nav.classList.contains("open") && !ev.target.closest(".menu")) showMenu();
+});
+document.addEventListener("focusin", (ev) => {
+  if (nav.classList.contains("open") && !ev.target.closest("#navigation,.menu")) showMenu();
+});
+document.addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape" && nav.classList.contains("open")) {
+    showMenu();
     menu.focus();
   }
-  if (!find.open) return;
-  const links = all("a", find),
-    i = links.indexOf(document.activeElement);
-  if (e.key === "Enter" && document.activeElement === query && links.length) {
-    e.preventDefault();
+});
+for (const d of all("dialog")) {
+  $(".close", d).addEventListener("click", () => d.close());
+  d.addEventListener("click", (ev) => {
+    if (ev.target !== d) return;
+    const r = d.getBoundingClientRect();
+    if (ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom) d.close();
+  });
+}
+const search = $(".search"),
+  finder = $(".finder"),
+  results = $("nav", finder),
+  input = $("input", finder);
+const pages = [
+  ["Projects", "portfolio.html", "all gallery"],
+  [
+    "Future Mississauga",
+    "future-mississauga.html",
+    "buildings atlas model city blender skyline square one downtown towers",
+  ],
+  ["Mac apps", "software.html", "software macOS apple utilities"],
+  ["Finance study tools", "cire.html", "exam finance learning flashcards"],
+  [
+    "Work experience",
+    "history.html",
+    "td personal banking associate bmo customer service representative neo financial sales specialist tim hortons teaching camp tutor coaching",
+  ],
+  ["About Daniel", "about.html", "profile sultan background"],
+  ["Spin the miniature", "about.html#miniature", "3d desk blender model mississauga skyline turn rotate city"],
+  ["Contact", "contact.html", "email linkedin github message"],
+  ["Résumé", "assets/Daniel-Sultan-Public-Resume.pdf?v=20261213d", "pdf resume cv"],
+  ["Raycast extensions", "software.html#raycast", "mac developer launcher desktop commands"],
+  ["Synapse", "synapse.html", "physical game memory play board tiles"],
+  ["Erindale Community Centre", "portfolio.html#erindale", "model fusion floor design centre"],
+  ["Electromagnetic crane", "portfolio.html#crane", "physics prototype school electromagnet"],
+  ["Pocket Outside", "portfolio.html#pocket-outside", "walk browser park"],
+  ["Little Pile", "portfolio.html#little-pile", "notes browser markdown"],
+  ["Scope Slip", "portfolio.html#scope-slip", "freelance browser outline"],
+  ["Remo", "software.html#remo", "mac roku tv remote"],
+  ["Wordkit", "software.html#wordkit", "mac offline text json"],
+  ["Minigames by Berry", "software.html#berry", "offline games mac"],
+  ["Mic Mini Monitor", "software.html#mic", "mac microphones recording battery"],
+  ["IFC Prep", "cire.html#ifc-prep", "finance investment funds canada"],
+  ["InvestmentRegulation.ca", "cire.html#cire", "finance canadian investment regulatory exam cire"],
+  ["Calculus", "portfolio.html#calculus", "math lessons"],
+  [
+    "Recognition and education",
+    "history.html#education",
+    "school woodlands Ontario Scholar scholarship rbc ignite grant live boldly",
+  ],
+  ["Writing and art", "about.html#writing", "medium subway one more version haarlem art"],
+  ["Credits", "proof.html", "source references licence attribution openstreetmap ontario city"],
+  ...[
+    "Caps Lock",
+    "Motion Cues",
+    "Microsoft Word",
+    "Affinity",
+    "Pocket Scratchpad",
+    "Plasticity",
+    "Cleft Notes",
+    "Brain.fm",
+    "Downie",
+    "Highlight AI",
+    "Sunflower",
+    "Alter Actions",
+    "wikiHow",
+    "Cotypist",
+    "LaunchOS Layout Search",
+    "Cluely",
+  ].map((name) => [
+    name,
+    "software.html#" + name.toLowerCase().replace(/[ .]/g, "-").replace("highlight-ai", "highlight"),
+    "raycast extension",
+  ]),
+];
+const fold = (s) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+function searchSite() {
+  results.replaceChildren();
+  const terms = fold(input.value.trim()).split(/\s+/);
+  for (const [name, href, keywords] of pages) {
+    if (!terms.every((q) => fold(name + " " + keywords).includes(q))) continue;
+    const a = document.createElement("a");
+    a.href = href;
+    a.textContent = name;
+    const icon = document.createElement("span");
+    icon.textContent = "↗";
+    icon.setAttribute("aria-hidden", "true");
+    a.append(icon);
+    a.onclick = () => finder.close();
+    results.append(a);
+    if (!terms[0] && results.childElementCount === 8) break;
+  }
+  results.scrollTop = 0;
+  $("[role=status]", finder).textContent = results.childElementCount
+    ? ""
+    : "No matches. Try “city”, “Mac” or “banking”.";
+}
+if (typeof finder.showModal === "function") search.hidden = false;
+search.addEventListener("click", () => {
+  showMenu();
+  input.value = "";
+  searchSite();
+  finder.showModal();
+  input.focus();
+});
+input.addEventListener("input", searchSite);
+finder.addEventListener("keydown", (ev) => {
+  if (ev.altKey || ev.shiftKey || ev.ctrlKey || ev.metaKey) return;
+  const links = all("a", results),
+    n = links.indexOf(document.activeElement);
+  if (ev.key === "Enter" && document.activeElement === input && links.length) {
+    ev.preventDefault();
     links[0].click();
   }
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-    e.preventDefault();
-    const j = i + (e.key === "ArrowDown" ? 1 : -1);
-    (links[j] || query).focus();
+  if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+    ev.preventDefault();
+    const focus = links[n + (ev.key === "ArrowDown" ? 1 : -1)] || input;
+    focus.focus();
   }
 });
 const cup = $(".coffee");
 if (cup) {
-  cup.hidden = false;
   const note = $("span", cup);
-  const setCup = (open) => {
-    note.hidden = !open;
-    cup.setAttribute("aria-expanded", String(open));
-    if (open)
+  const present = (on) => {
+    note.hidden = !on;
+    cup.setAttribute("aria-expanded", String(on));
+    if (on)
       note.textContent =
-        new Intl.DateTimeFormat("en-US", {
+        new Intl.DateTimeFormat("en-CA", {
           timeZone: "America/Toronto",
           hour: "numeric",
           minute: "2-digit",
-        }).format(new Date()) + " in Mississauga ☕";
+        }).format(new Date()) + " in Mississauga";
   };
-  cup.onclick = () => setCup(note.hidden);
-  cup.onblur = () => setCup(false);
-  cup.onkeydown = (e) => {
-    if (e.key === "Escape") setCup(false);
+  cup.hidden = false;
+  cup.onclick = () => present(note.hidden);
+  cup.onblur = () => present(false);
+  cup.onkeydown = (ev) => {
+    if (ev.key === "Escape") present(false);
   };
-}
-const work = $("#work");
-if (work) {
-  const panes = all(".demo"),
-    tabs = all(".choices a");
-  function select(id, scroll) {
-    const pane = panes.find((p) => p.id === id) || panes[0];
-    for (const p of panes) p.hidden = p !== pane;
-    tabs.forEach((tab) => {
-      if (tab.hash === "#" + pane.id) tab.setAttribute("aria-current", "true");
-      else tab.removeAttribute("aria-current");
-    });
-    if (scroll) {
-      const tab = tabs.find((a) => a.hash === "#" + pane.id);
-      tab.focus({ preventScroll: true });
-      work.scrollIntoView({
-        behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "instant" : "smooth",
-      });
-    }
-  }
-  const fromUrl = () =>
-    ({
-      "#portfolio-ifc": "project-learning",
-      "#portfolio-cire": "project-learning",
-      "#portfolio-caps-lock": "project-software",
-    })[location.hash] || location.hash.slice(1);
-  select(fromUrl(), false);
-  for (const a of all("[data-go]"))
-    a.onclick = (e) => {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
-      if (location.hash !== a.hash) history.pushState(null, "", a.hash);
-      select(a.hash.slice(1), true);
-    };
-  window.addEventListener("hashchange", () => select(fromUrl(), location.hash.startsWith("#project-")));
-}
-for (const range of all(".scene input")) {
-  range.addEventListener("input", () => {
-    range.parentElement.style.setProperty("--split", range.value + "%");
-    range.setAttribute(
-      "aria-valuetext",
-      range.value + "% existing, " + (100 - Number(range.value)) + "% with proposals",
-    );
+  document.addEventListener("pointerdown", (ev) => {
+    if (!cup.contains(ev.target)) present(false);
   });
 }
+if (home) {
+  const legacy = {
+    "#project-city": "future-mississauga.html",
+    "#project-learning": "cire.html",
+    "#project-software": "software.html",
+  };
+  if (Object.hasOwn(legacy, location.hash)) location.replace(legacy[location.hash]);
+}
+
+// Retain direct links to each project even after narrowing the list.
+const filters = $(".filters");
+if (filters) {
+  const buttons = all("[data-show]", filters),
+    cards = all("[data-kind]"),
+    count = $("#list-count");
+  filters.hidden = false;
+  const filter = (tag) => {
+    let shown = 0;
+    for (const b of buttons) b.setAttribute("aria-pressed", String(b.dataset.show === tag));
+    for (const item of cards) {
+      item.hidden = tag !== "all" && !item.dataset.kind.split(" ").includes(tag);
+      if (!item.hidden) shown++;
+    }
+    count.textContent = shown + " projects";
+  };
+  for (const b of buttons)
+    b.addEventListener("click", () => {
+      filter(b.dataset.show);
+      const target = document.getElementById(location.hash.slice(1));
+      if (target?.closest("[data-kind]")?.hidden)
+        history.replaceState(null, "", location.pathname + location.search);
+    });
+  const showDirect = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.closest("[data-kind]")?.hidden) {
+      filter("all");
+      target.scrollIntoView({ block: "start" });
+    }
+  };
+  addEventListener("hashchange", showDirect);
+  addEventListener("pageshow", showDirect);
+}
+const viewer = $("#lightbox");
+if (viewer && typeof viewer.showModal === "function") {
+  const stage = $(".stage", viewer);
+  const photo = new Image(),
+    caption = $("#photo-caption", viewer),
+    counter = $("#counter", viewer);
+  photo.id = "viewer-photo";
+  photo.alt = "";
+  stage.append(photo);
+  const prev = $(".previous", viewer),
+    next = $(".next", viewer);
+  let items = [],
+    current = 0,
+    swipe = null;
+  const move = (i) => {
+    current = (i + items.length) % items.length;
+    let [src, desc] = items[current];
+    photo.classList.add("pending");
+    photo.onload = () => {
+      viewer.classList.toggle("tall", photo.naturalHeight > photo.naturalWidth);
+      photo.classList.remove("pending");
+    };
+    photo.onerror = () => {
+      photo.classList.remove("pending");
+      caption.textContent = "The photo could not be loaded. Try the link again.";
+    };
+    photo.alt = desc;
+    photo.src = src;
+    caption.textContent = desc;
+    counter.textContent = items.length > 1 ? current + 1 + " of " + items.length : "";
+    prev.hidden = next.hidden = items.length === 1;
+    const following = items[(current + 1) % items.length];
+    if (items.length > 1) {
+      const i = new Image();
+      i.src = following[0];
+    }
+  };
+  for (const el of all("[data-gallery]")) {
+    el.setAttribute("aria-haspopup", "dialog");
+    el.addEventListener("click", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      items = JSON.parse(el.dataset.gallery);
+      $("#viewer-title", viewer).textContent = el.dataset.title;
+      move(Number(el.dataset.initial) || 0);
+      viewer.showModal();
+      viewer.scrollTop = 0;
+    });
+  }
+  prev.onclick = () => move(current - 1);
+  next.onclick = () => move(current + 1);
+  viewer.addEventListener("keydown", (ev) => {
+    if (ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    if (ev.key === "ArrowLeft" || ev.key === "ArrowRight") {
+      ev.preventDefault();
+      move(current + (ev.key === "ArrowLeft" ? -1 : 1));
+    }
+  });
+  stage.addEventListener("pointerdown", (e) => {
+    if (e.isPrimary) swipe = [e.clientX, e.clientY];
+  });
+  stage.addEventListener("pointercancel", () => (swipe = null));
+  stage.addEventListener("pointerup", (e) => {
+    if (!swipe) return;
+    const dx = e.clientX - swipe[0],
+      dy = e.clientY - swipe[1];
+    if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy) * 1.4 && items.length > 1)
+      move(current + (dx > 0 ? -1 : 1));
+    swipe = null;
+  });
+}
+const range = $(".scene input[type=range]");
+if (range) {
+  const surface = range.parentElement,
+    attrib = $(".attrib", surface),
+    time = $(".time-view");
+  range.hidden = time.hidden = false;
+  function compare() {
+    const p = Number(range.value);
+    surface.style.setProperty("--split", p + "%");
+    range.setAttribute("aria-valuetext", p + "% existing, " + (100 - p) + "% with proposals");
+  }
+  range.addEventListener("input", compare);
+  compare();
+  const label = () => {
+    $("span", time).textContent = root.dataset.light === "night" ? "Day view" : "Night view";
+  };
+  time.onclick = () => lighting.click();
+  lighting.addEventListener("click", label);
+  window.addEventListener("pageshow", label);
+  label();
+  // Keep the map credit adjacent to the image. Collapse to its accessible info link
+  // only after the visitor has actually seen it, or interacted with the comparison.
+  function collapse() {
+    attrib.classList.add("compact-credit");
+  }
+  range.addEventListener("input", collapse, { once: true });
+  if ("IntersectionObserver" in window) {
+    let timer;
+    const obs = new IntersectionObserver(
+      (entries) => {
+        clearTimeout(timer);
+        if (entries.some((e) => e.intersectionRatio > 0.95) && document.visibilityState === "visible") {
+          timer = setTimeout(() => {
+            if (document.visibilityState === "visible") {
+              collapse();
+              obs.disconnect();
+            }
+          }, 5500);
+        }
+      },
+      { threshold: [0, 0.96] },
+    );
+    obs.observe(attrib);
+  }
+}
+const earlier = $(".earlier");
+if (earlier) {
+  function reveal() {
+    const anchor = document.getElementById(location.hash.slice(1));
+    if (anchor && earlier.contains(anchor)) {
+      earlier.open = true;
+      requestAnimationFrame(() => anchor.scrollIntoView({ block: "start" }));
+    }
+  }
+  reveal();
+  addEventListener("hashchange", reveal);
+}
+// A mailto link stays usable if the browser denies clipboard access.
+const copy = $("#copy-email");
+if (copy && navigator.clipboard) {
+  const message = $("#feedback"),
+    mail = $(".mail");
+  copy.hidden = false;
+  copy.onclick = async () => {
+    const address = mail.textContent.trim();
+    try {
+      if (!address.includes("@")) throw new Error("Unavailable");
+      await navigator.clipboard.writeText(address);
+      message.textContent = "Email address copied.";
+    } catch {
+      const r = document.createRange();
+      r.selectNodeContents(mail);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(r);
+      message.textContent = "The address is selected. Use your copy command.";
+    }
+  };
+}
+
 const questions = [
   [
     "A consumer price index increases from 125 to 130 over one year. What is the inflation rate measured by that change?",
@@ -175,53 +425,355 @@ const questions = [
     "The coupon pays $40 a year. Divide $40 by the $950 market price to get a current yield of about 4.21%.",
   ],
 ];
-for (const quiz of all(".quiz")) {
-  const question = $("h3", quiz),
-    options = $(".options", quiz),
-    feedback = $("[role=status]", quiz),
-    next = $(".again", quiz);
-  let i = 0;
-  function render() {
-    const [prompt, answers, correct, explanation] = questions[i];
-    $(".qmeta span", quiz).textContent = "Practice · " + (i + 1) + " of " + questions.length;
-    question.textContent = prompt;
-    options.replaceChildren();
-    feedback.textContent = "";
+const quiz = $(".quiz");
+if (quiz) {
+  const title = $("h3", quiz),
+    choices = $(".options", quiz),
+    status = $("[role=status]", quiz);
+  const next = $(".again", quiz);
+  let index = 0;
+  function showQuestion() {
+    const [text, answers, key, explanation] = questions[index];
+    title.textContent = text;
+    $(".qmeta span", quiz).textContent = "Question " + (index + 1) + " of " + questions.length;
+    choices.replaceChildren();
+    status.textContent = "";
     next.hidden = true;
-    answers.forEach((answer, j) => {
-      const b = document.createElement("button"),
-        letter = document.createElement("b");
-      letter.textContent = "ABCD"[j];
-      b.append(letter, answer);
-      b.onclick = () => {
-        for (const button of options.children) button.disabled = true;
-        options.children[correct].classList.add("correct");
-        if (j !== correct) b.classList.add("wrong");
-        feedback.textContent =
-          (j === correct ? "Correct. " : "The answer is " + answers[correct] + ". ") + explanation;
+    for (const [i, answer] of answers.entries()) {
+      const choice = document.createElement("button");
+      const letter = document.createElement("b");
+      letter.textContent = "ABCD"[i];
+      choice.append(letter, document.createTextNode(answer));
+      choice.onclick = () => {
+        for (const button of choices.children) button.disabled = true;
+        const correct = choices.children[key];
+        correct.classList.add("correct");
+        correct.append(symbol("check"));
+        if (i !== key) {
+          choice.classList.add("wrong");
+          choice.append(symbol("x"));
+        }
+        status.textContent = (key === i ? "Correct. " : "The answer is " + answers[key] + ". ") + explanation;
         next.hidden = false;
-        next.textContent = i === questions.length - 1 ? "Try again ↻" : "Next question →";
+        next.textContent = index + 1 === questions.length ? "Try again" : "Next question";
+        next.append(symbol(index + 1 === questions.length ? "restart" : "right"));
+        next.focus({ preventScroll: true });
       };
-      options.append(b);
-    });
+      choices.append(choice);
+    }
   }
   next.onclick = () => {
-    i = (i + 1) % questions.length;
-    render();
-    question.focus({ preventScroll: true });
+    index = (index + 1) % questions.length;
+    showQuestion();
+    title.focus({ preventScroll: true });
+    const r = quiz.getBoundingClientRect();
+    if (r.top < 0 || r.bottom > innerHeight) quiz.scrollIntoView({ block: "start" });
   };
-  render();
+  showQuestion();
   quiz.hidden = false;
 }
-const copy = $("#copy-email");
-if (copy && navigator.clipboard) {
-  copy.hidden = false;
-  copy.onclick = async () => {
-    try {
-      await navigator.clipboard.writeText($(".mail").textContent.trim());
-      $("#feedback").textContent = "Email address copied.";
-    } catch {
-      $("#feedback").textContent = "Select the email address above to copy it.";
+function symbol(name) {
+  const ns = "http://www.w3.org/2000/svg";
+  const el = document.createElementNS(ns, "svg");
+  const path = document.createElementNS(ns, "path");
+  const d = {
+    check: "m5 12 4 4 10-10",
+    x: "m6 6 12 12M6 18 18 6",
+    right: "M4 12h16m-7-7 7 7-7 7",
+    restart: "M3 4v6h6M3 10a9 9 0 1 1 2 8",
+    miss: "M5 12h14",
+    left: "M20 12H4m7 7-7-7 7-7",
+  };
+  el.setAttribute("viewBox", "0 0 24 24");
+  el.setAttribute("aria-hidden", "true");
+  el.setAttribute("class", "icon");
+  path.setAttribute("d", d[name]);
+  path.setAttribute("stroke", "currentColor");
+  path.setAttribute("stroke-linecap", "round");
+  path.setAttribute("stroke-linejoin", "round");
+  path.setAttribute("stroke-width", "2.3");
+  path.setAttribute("fill", "none");
+  el.appendChild(path);
+  return el;
+}
+// Five rounds, no timer and no saved scores. Reuse cells to preserve keyboard focus.
+const game = $(".game");
+if (game) {
+  const board = $(".board", game),
+    turn = $("#round"),
+    title = $("#play-title"),
+    report = $("#play-report");
+  const play = $("#play"),
+    reset = $("#reset");
+  const squares = [],
+    selected = new Set();
+  let pattern = [],
+    round = 0,
+    phase = "study",
+    points = 0;
+  let roving = 0;
+  const size = 5,
+    last = 5;
+  const moveFocus = (index) => {
+    squares[roving].tabIndex = -1;
+    roving = index;
+    squares[roving].tabIndex = 0;
+  };
+  for (let i = 0; i < size * size; i++) {
+    const cell = document.createElement("button");
+    cell.type = "button";
+    cell.tabIndex = i === 0 ? 0 : -1;
+    cell.addEventListener("focus", () => moveFocus(i));
+    cell.addEventListener("click", () => {
+      if (phase !== "place") return;
+      moveFocus(i);
+      if (selected.has(i)) selected.delete(i);
+      else if (selected.size === pattern.length) {
+        report.textContent =
+          "You’ve placed all " + pattern.length + " tiles. Select one to move it, or check the pattern.";
+        return;
+      } else selected.add(i);
+      const left = pattern.length - selected.size;
+      report.textContent = left
+        ? left === 1
+          ? "One tile left."
+          : left + " tiles left."
+        : "Ready? You can move a tile or check your pattern.";
+      play.disabled = left !== 0;
+      paint();
+    });
+    cell.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      const step = { ArrowUp: -size, ArrowDown: size, ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (!step) return;
+      event.preventDefault();
+      const target = i + step;
+      if (Math.abs(step) === 1 && Math.floor(target / size) !== Math.floor(i / size)) return;
+      if (squares[target]) squares[target].focus({ preventScroll: true });
+    });
+    squares.push(cell);
+    board.appendChild(cell);
+  }
+  function paint() {
+    squares.forEach((cell, i) => {
+      const answer = pattern.includes(i),
+        picked = selected.has(i);
+      let state = "",
+        mark = "",
+        occupied = phase === "study" ? answer : picked;
+      if (phase === "score") {
+        if (picked && answer) {
+          state = "match";
+          mark = "check";
+        } else if (answer) {
+          state = "miss";
+          mark = "miss";
+        } else if (picked) {
+          state = "off";
+          mark = "x";
+        }
+        occupied = answer || picked;
+      }
+      cell.className = state;
+      cell.setAttribute("aria-disabled", String(phase !== "place"));
+      cell.setAttribute("aria-pressed", String(occupied));
+      const kind = { match: "correct", miss: "missed", off: "incorrect" }[state] || (occupied ? "tile" : "empty");
+      cell.setAttribute(
+        "aria-label",
+        "Row " + (1 + Math.floor(i / size)) + ", column " + (1 + (i % size)) + ", " + kind,
+      );
+      cell.replaceChildren();
+      if (occupied) {
+        const stone = document.createElement("span");
+        stone.className = "stone";
+        if (mark) stone.append(symbol(mark));
+        cell.append(stone);
+      }
+    });
+  }
+  function setAction(label, icon = "right") {
+    play.disabled = false;
+    $("span", play).textContent = label;
+    $("svg", play).replaceWith(symbol(icon));
+  }
+  function study(newRound) {
+    round = newRound;
+    if (round === 1) points = 0;
+    const pool = Array.from({ length: 25 }, (_, i) => i);
+    pattern = [];
+    for (let i = 0; i < round + 2; i++) pattern.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+    phase = "study";
+    selected.clear();
+    moveFocus(0);
+    turn.textContent = "Round " + round + " of " + last;
+    title.textContent = "Remember " + pattern.length + " tiles";
+    report.textContent = "Take as long as you like. Then hide the tiles and select the same squares from memory.";
+    setAction("Hide tiles");
+    reset.hidden = round === 1;
+    paint();
+  }
+  function place() {
+    phase = "place";
+    title.textContent = "Rebuild the pattern";
+    report.textContent = "Select " + pattern.length + " squares. Select a square again to remove its tile.";
+    setAction("Check pattern", "check");
+    reset.hidden = false;
+    play.disabled = true;
+    paint();
+    squares[0].focus({ preventScroll: true });
+  }
+  function score() {
+    if (selected.size !== pattern.length) return;
+    phase = "score";
+    const n = pattern.filter((i) => selected.has(i)).length;
+    points += n;
+    const finish = round === last;
+    title.textContent = n + " of " + pattern.length + " correct";
+    const verdict =
+      n === pattern.length
+        ? "A perfect match."
+        : "Checks are matches. Crosses mark misplaced tiles and dashes show the ones you missed.";
+    report.textContent = verdict + (finish ? " Final score: " + points + " of 25 tiles." : "");
+    setAction(finish ? "Play again" : "Next round", finish ? "restart" : "right");
+    reset.hidden = finish;
+    paint();
+  }
+  play.addEventListener("click", () => {
+    if (phase === "study") place();
+    else if (phase === "place") score();
+    else study(round === last ? 1 : round + 1);
+  });
+  reset.addEventListener("click", () => {
+    study(1);
+    play.focus({ preventScroll: true });
+  });
+  game.hidden = false;
+  study(1);
+}
+
+// Load the interactive miniature only if someone asks to handle it.
+const miniature = $(".spin");
+if (miniature) {
+  const button = $(".turn-on", miniature);
+  const original = $("img", miniature),
+    controls = $(".spin-controls", miniature),
+    status = $("[role=status]", miniature);
+  button.hidden = false;
+  button.onclick = async () => {
+    if (button.disabled) return;
+    button.disabled = true;
+    const viaKeys = button.matches(":focus-visible");
+    button.textContent = "Loading miniature…";
+    const canvas = document.createElement("canvas");
+    const tau = 2 * Math.PI;
+    const startAngle = (28 / 360) * tau;
+    let angle = startAngle,
+      tilt = 0.413,
+      drawing = null,
+      turn = 0,
+      last = 0;
+    function still() {
+      const frame = Math.round(((angle - startAngle) * 8) / tau + 8 * 1000) % 8;
+      original.src = frame ? "assets/studio/turn-" + frame + ".webp" : "assets/studio/miniature.webp";
+      original.alt = "The downtown miniature, angle " + (frame + 1) + " of 8.";
+      status.textContent = original.alt;
     }
+    function fallback() {
+      drawing = null;
+      canvas.remove();
+      original.hidden = false;
+      miniature.classList.remove("rendering");
+      still();
+    }
+    function paint() {
+      if (drawing) drawing(angle, tilt);
+      else still();
+    }
+    function adjust(direction) {
+      cancelAnimationFrame(turn);
+      const from = angle,
+        dist = (drawing ? tau / 12 : tau / 8) * direction;
+      const begin = performance.now();
+      const render = (t) => {
+        const f = Math.max(0, Math.min(1, (t - begin) / 260));
+        angle = from + (1 - (1 - f) ** 3) * dist;
+        paint();
+        if (f < 1) turn = requestAnimationFrame(render);
+      };
+      if (drawing && !matchMedia("(prefers-reduced-motion:reduce)").matches) turn = requestAnimationFrame(render);
+      else {
+        angle += dist;
+        paint();
+      }
+    }
+    function resetView() {
+      cancelAnimationFrame(turn);
+      angle = startAngle;
+      tilt = 0.413;
+      paint();
+    }
+    const reset = $(".start-angle", miniature);
+    $(".turn-left", miniature).onclick = () => adjust(-1);
+    $(".turn-right", miniature).onclick = () => adjust(1);
+    reset.onclick = resetView;
+    try {
+      const mod = await import("./assets/studio/turntable.js");
+      drawing = await mod.renderer(canvas);
+      canvas.setAttribute(
+        "aria-label",
+        "3D miniature of Mississauga. Drag to turn, or use the arrow keys. Home resets the view.",
+      );
+      canvas.setAttribute("role", "img");
+      canvas.tabIndex = 0;
+      miniature.insertBefore(canvas, controls);
+      original.hidden = true;
+      miniature.classList.add("rendering");
+      const observe = new ResizeObserver(() => {
+        if (drawing) paint();
+      });
+      observe.observe(canvas);
+      canvas.addEventListener("webglcontextlost", () => {
+        observe.disconnect();
+        fallback();
+      });
+      canvas.addEventListener("keydown", (e) => {
+        if (e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home"].includes(e.key)) return;
+        e.preventDefault();
+        if (e.key === "ArrowLeft") adjust(-1);
+        if (e.key === "ArrowRight") adjust(1);
+        if (e.key === "Home") resetView();
+        if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+          tilt = Math.max(0.21, Math.min(0.84, tilt + (e.key === "ArrowUp" ? 0.12 : -0.12)));
+          paint();
+        }
+      });
+      let hold = null;
+      canvas.onpointerdown = (e) => {
+        if (e.button !== 0 || !e.isPrimary) return;
+        cancelAnimationFrame(turn);
+        canvas.setPointerCapture(e.pointerId);
+        hold = { x: e.clientX, y: e.clientY, u: angle, a: tilt };
+      };
+      canvas.onpointermove = (e) => {
+        if (!hold || !canvas.hasPointerCapture(e.pointerId)) return;
+        angle = hold.u - ((e.clientX - hold.x) * 6) / canvas.clientWidth;
+        if (e.pointerType !== "touch")
+          tilt = Math.max(0.21, Math.min(0.84, hold.a + (e.clientY - hold.y) * 0.006));
+        cancelAnimationFrame(last);
+        last = requestAnimationFrame(paint);
+      };
+      canvas.onlostpointercapture = () => {
+        hold = null;
+      };
+      status.textContent = "Drag the miniature or use the arrow keys to look around.";
+    } catch {
+      fallback();
+    }
+    controls.hidden = false;
+    button.hidden = true;
+    paint();
+    if (viaKeys) (drawing ? canvas : reset).focus({ preventScroll: true });
+    if (drawing) adjust(1);
   };
 }

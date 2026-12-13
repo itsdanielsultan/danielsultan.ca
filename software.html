@@ -1,367 +1,1161 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" id="top">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Mac apps | Daniel Sultan</title>
+    <title>Mac apps and Raycast extensions | Daniel Sultan</title>
     <meta
       name="description"
-      content="Explore Remo, Wordkit, Minigames by Berry and Daniel’s contributions to Raycast."
+      content="See Remo, Wordkit, Minigames by Berry and Mic Mini Monitor, plus 16 extensions in the Raycast Store."
     />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://danielsultan.ca/software.html" />
-    <meta property="og:title" content="Mac apps | Daniel Sultan" />
+    <link rel="icon" href="assets/studio/d.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png" />
+    <meta property="og:url" content="https://danielsultan.ca/software.html" />
+    <meta property="og:title" content="Mac apps and Raycast extensions | Daniel Sultan" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Daniel Sultan" />
     <meta
       property="og:description"
-      content="Explore Remo, Wordkit, Minigames by Berry and Daniel’s contributions to Raycast."
+      content="See Remo, Wordkit, Minigames by Berry and Mic Mini Monitor, plus 16 extensions in the Raycast Store."
     />
-    <meta property="og:url" content="https://danielsultan.ca/software.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://danielsultan.ca/assets/work/remo.jpg?v=20261213b" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/studio/social-software.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A model laptop showing the four Mac app icons." />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/ds.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/daniel-sultan-portrait.png" />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/social-software.jpg" />
+    <meta name="twitter:image:alt" content="A model laptop showing the four Mac app icons." />
     <link rel="preload" href="assets/fraunces.woff2?v=20261213b" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="desk.css?v=20261213b" />
-    <script defer src="desk.js?v=2"></script>
+    <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="desk.css?v=20261213d" />
+    <script src="desk.js?v=20261213d" defer></script>
   </head>
-  <body class="page-software" id="top">
+  <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a class="brand" href="./"
-        ><img src="assets/daniel-sultan-portrait.png" alt="" width="50" height="50" />Daniel Sultan</a
+      <a href="./" class="brand" aria-label="Daniel Sultan, home"
+        ><img
+          class="avatar"
+          src="assets/studio/profile.webp"
+          width="124"
+          height="124"
+          alt=""
+          decoding="async"
+        /><span>Daniel Sultan</span></a
       >
-      <nav id="navigation" aria-label="Primary">
-        <a href="portfolio.html" class="active">Projects</a><a href="history.html">Experience</a
-        ><a href="about.html">About</a
-        ><a href="contact.html"
-          >Contact<svg
+      <nav id="navigation" aria-label="Main">
+        <a href="portfolio.html" aria-current="true">Projects</a><a href="history.html">Experience</a
+        ><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="tools">
+        <button
+          type="button"
+          class="tool search"
+          hidden
+          aria-label="Search this site"
+          aria-haspopup="dialog"
+          title="Search"
+        >
+          <svg
             class="icon"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="1.8"
-            aria-hidden="true"
+            stroke-linejoin="round"
+            stroke-linecap="round"
           >
-            <path d="M5 19 19 5M5 5h14v14" /></svg
-        ></a>
-      </nav>
-      <button class="search" hidden aria-label="Search this site">
-        <svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          aria-hidden="true"
+            <path d="m21 21-4.34-4.34" />
+            <circle cx="11" cy="11" r="8" />
+          </svg>
+        </button>
+        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            /></svg
+          ><svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="tool menu"
+          hidden
+          aria-label="Open menu"
+          aria-controls="navigation"
+          aria-expanded="false"
         >
-          <circle cx="10" cy="10" r="7.5" />
-          <path d="m16 16 6 6" /></svg
-        ><kbd>⌘ K</kbd></button
-      ><button class="menu" hidden aria-expanded="false" aria-controls="navigation">
-        Menu
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" /></svg
+          ><svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="frame">
+        <header class="intro">
+          <a class="ln back" href="portfolio.html"
+            ><span>All projects</span
+            ><svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="m15 18-6-6 6-6" /></svg
+          ></a>
+          <h1>Mac apps</h1>
+          <a class="ln jump" href="#raycast"
+            ><span>Jump to Raycast extensions</span
+            ><svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M12 5v14" />
+              <path d="m19 12-7 7-7-7" /></svg
+          ></a>
+        </header>
+        <div class="app-grid">
+          <article id="remo" class="mac-item">
+            <a
+              class="screenshot surface-remo"
+              href="assets/studio/remo-1.webp"
+              aria-label="Remo, 3 images"
+              data-title="Remo"
+              data-gallery='[["assets/studio/remo-1.webp", "The remote, number pad and favourite channels."], ["assets/studio/remo-2.webp", "Searching on the TV from a Mac keyboard."], ["assets/studio/remo-3.webp", "Scenes and automations for the TV."]]'
+              ><img src="assets/studio/remo-tn.webp" width="760" height="500" alt="" decoding="async" /><span
+                class="count"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
+                  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
+                  <circle cx="13" cy="7" r="1" fill="currentColor" />
+                  <rect x="8" y="2" width="14" height="14" rx="2" /></svg
+                >3</span
+              ></a
+            >
+            <div class="app-copy">
+              <img
+                class="app-icon"
+                src="assets/studio/icon-remo.webp"
+                width="256"
+                height="256"
+                alt=""
+                decoding="async"
+              />
+              <div>
+                <h2>Remo</h2>
+                <p>
+                  I wanted to type a show title on my Mac instead of clicking through an on-screen alphabet. Remo
+                  turns the Mac into a Roku remote.
+                </p>
+                <a class="ln" href="https://itsdanielsultan.github.io/remo/"
+                  ><span>About Remo</span
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" /></svg
+                ></a>
+              </div>
+            </div>
+          </article>
+          <article id="wordkit" class="mac-item">
+            <a
+              class="screenshot surface-wordkit"
+              href="assets/studio/wordkit-1.webp"
+              aria-label="Wordkit, 3 images"
+              data-title="Wordkit"
+              data-gallery='[["assets/studio/wordkit-1.webp", "The library of offline text tools."], ["assets/studio/wordkit-2.webp", "Changing the case of a passage."], ["assets/studio/wordkit-3.webp", "Formatting JSON side by side."]]'
+              ><img src="assets/studio/wordkit-tn.webp" width="760" height="494" alt="" decoding="async" /><span
+                class="count"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
+                  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
+                  <circle cx="13" cy="7" r="1" fill="currentColor" />
+                  <rect x="8" y="2" width="14" height="14" rx="2" /></svg
+                >3</span
+              ></a
+            >
+            <div class="app-copy">
+              <img
+                class="app-icon"
+                src="assets/studio/icon-wordkit.webp"
+                width="256"
+                height="256"
+                alt=""
+                decoding="async"
+              />
+              <div>
+                <h2>Wordkit</h2>
+                <p>Clean up pasted text, change its case or format JSON. All 60 tools work offline.</p>
+                <a class="ln" href="https://itsdanielsultan.github.io/wordkit/"
+                  ><span>About Wordkit</span
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" /></svg
+                ></a>
+              </div>
+            </div>
+          </article>
+          <article id="berry" class="mac-item">
+            <a
+              class="screenshot surface-berry"
+              href="assets/studio/berry-1.webp"
+              aria-label="Minigames by Berry, 3 images"
+              data-title="Minigames by Berry"
+              data-gallery='[["assets/studio/berry-1.webp", "The game library."], ["assets/studio/berry-2.webp", "A word search in progress."], ["assets/studio/berry-3.webp", "Sorting the colours in Water Sort."]]'
+              ><img
+                src="assets/studio/berry-tn.webp"
+                width="760"
+                height="491"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              /><span class="count"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
+                  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
+                  <circle cx="13" cy="7" r="1" fill="currentColor" />
+                  <rect x="8" y="2" width="14" height="14" rx="2" /></svg
+                >3</span
+              ></a
+            >
+            <div class="app-copy">
+              <img
+                class="app-icon"
+                src="assets/studio/icon-berry.webp"
+                width="256"
+                height="256"
+                alt=""
+                decoding="async"
+              />
+              <div>
+                <h2>Minigames by Berry</h2>
+                <p>
+                  Play more than 30 games offline, from word searches to solitaire. Tutorials and saved games stay
+                  on the Mac.
+                </p>
+                <a class="ln" href="https://itsdanielsultan.github.io/minigames/"
+                  ><span>About Minigames by Berry</span
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" /></svg
+                ></a>
+              </div>
+            </div>
+          </article>
+          <article id="mic" class="mac-item">
+            <a
+              class="screenshot surface-mic"
+              href="assets/studio/mic-1.webp"
+              aria-label="Mic Mini Monitor, 3 images"
+              data-title="Mic Mini Monitor"
+              data-gallery='[["assets/studio/mic-1.webp", "The battery level of each microphone."], ["assets/studio/mic-2.webp", "The first microphone’s audio controls."], ["assets/studio/mic-3.webp", "The receiver’s recording settings."]]'
+              ><img
+                src="assets/studio/mic-tn.webp"
+                width="760"
+                height="478"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              /><span class="count"
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
+                  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
+                  <circle cx="13" cy="7" r="1" fill="currentColor" />
+                  <rect x="8" y="2" width="14" height="14" rx="2" /></svg
+                >3</span
+              ></a
+            >
+            <div class="app-copy">
+              <img
+                class="app-icon"
+                src="assets/studio/icon-mic.webp"
+                width="256"
+                height="256"
+                alt=""
+                decoding="async"
+              />
+              <div>
+                <h2>Mic Mini Monitor</h2>
+                <p>
+                  Check both microphone batteries and adjust audio settings from the Mac. I’m developing this for
+                  the DJI Mic Mini.
+                </p>
+                <span class="in-progress"
+                  ><svg
+                    class="icon"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  >
+                    <path
+                      d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"
+                    /></svg
+                  >In development</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+        <section class="block" id="raycast">
+          <div class="headline">
+            <h2>Raycast extensions</h2>
+            <p>
+              When I remapped Caps Lock, I lost the quickest way to type in capitals.
+              <a href="https://medium.com/@itsdanielsultan/caps-lock-is-now-on-the-raycast-store-19cb679aa891"
+                >I made a command to bring it back.</a
+              >
+              Now I have 16 extensions in the Raycast Store.
+            </p>
+          </div>
+          <ul class="extensions">
+            <li id="caps-lock">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/caps-lock"
+                ><img
+                  src="assets/studio/ray-caps-lock.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Caps
+                    <span
+                      >Lock<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Toggle a remapped key.</p>
+                </div></a
+              >
+            </li>
+            <li id="motion-cues">
+              <span class="anchor" aria-hidden="true" id="motion"></span
+              ><a class="extension" href="https://www.raycast.com/itsdanielsultan/motion-cues"
+                ><img
+                  src="assets/studio/ray-motion-cues.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Motion
+                    <span
+                      >Cues<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Turn vehicle motion cues on or off.</p>
+                </div></a
+              >
+            </li>
+            <li id="microsoft-word">
+              <span class="anchor" aria-hidden="true" id="word"></span
+              ><a class="extension" href="https://www.raycast.com/itsdanielsultan/microsoft-word"
+                ><img
+                  src="assets/studio/ray-microsoft-word.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Microsoft
+                    <span
+                      >Word<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Read a document or toggle Track Changes.</p>
+                </div></a
+              >
+            </li>
+            <li id="affinity">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/affinity"
+                ><img
+                  src="assets/studio/ray-affinity.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Affinity<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Inspect open documents and layers.</p>
+                </div></a
+              >
+            </li>
+            <li id="pocket-scratchpad">
+              <span class="anchor" aria-hidden="true" id="scratch"></span
+              ><a class="extension" href="https://www.raycast.com/itsdanielsultan/pocket-scratchpad"
+                ><img
+                  src="assets/studio/ray-pocket-scratchpad.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Pocket
+                    <span
+                      >Scratchpad<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Keep a local note that saves as you type.</p>
+                </div></a
+              >
+            </li>
+            <li id="plasticity">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/plasticity"
+                ><img
+                  src="assets/studio/ray-plasticity.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Plasticity<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Find and inspect 3D models.</p>
+                </div></a
+              >
+            </li>
+            <li id="cleft-notes">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/cleft-notes"
+                ><img
+                  src="assets/studio/ray-cleft-notes.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Cleft
+                    <span
+                      >Notes<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Search notes and start voice capture.</p>
+                </div></a
+              >
+            </li>
+            <li id="brain-fm">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/brain-fm"
+                ><img
+                  src="assets/studio/ray-brain-fm.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Brain.fm<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Control a session and check the timer.</p>
+                </div></a
+              >
+            </li>
+            <li id="downie">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/downie"
+                ><img
+                  src="assets/studio/ray-downie.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Downie<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Choose a format and destination for a download.</p>
+                </div></a
+              >
+            </li>
+            <li id="highlight">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/highlight"
+                ><img
+                  src="assets/studio/ray-highlight.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Highlight
+                    <span
+                      >AI<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Start a chat or capture a task.</p>
+                </div></a
+              >
+            </li>
+            <li id="sunflower">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/sunflower"
+                ><img
+                  src="assets/studio/ray-sunflower.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Sunflower<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Run a disk scan and browse the results.</p>
+                </div></a
+              >
+            </li>
+            <li id="alter-actions">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/alter-actions"
+                ><img
+                  src="assets/studio/ray-alter-actions.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    Alter
+                    <span
+                      >Actions<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Run an action on selected text.</p>
+                </div></a
+              >
+            </li>
+            <li id="wikihow">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/wikihow"
+                ><img
+                  src="assets/studio/ray-wikihow.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >wikiHow<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Search guides and revisit recent articles.</p>
+                </div></a
+              >
+            </li>
+            <li id="cotypist">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/cotypist"
+                ><img
+                  src="assets/studio/ray-cotypist.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Cotypist<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Adjust text completions.</p>
+                </div></a
+              >
+            </li>
+            <li id="launchos-layout-search">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/launchos-layout-search"
+                ><img
+                  src="assets/studio/ray-launchos-layout-search.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    LaunchOS Layout
+                    <span
+                      >Search<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Find apps, folders and aliases.</p>
+                </div></a
+              >
+            </li>
+            <li id="cluely">
+              <a class="extension" href="https://www.raycast.com/itsdanielsultan/cluely"
+                ><img
+                  src="assets/studio/ray-cluely.webp"
+                  width="152"
+                  height="152"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3>
+                    <span
+                      >Cluely<svg
+                        class="icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" /></svg
+                    ></span>
+                  </h3>
+                  <p>Look up past meeting summaries.</p>
+                </div></a
+              >
+            </li>
+          </ul>
+          <p class="fine">
+            <span class="anchor" aria-hidden="true" id="beeper"></span
+            ><span class="anchor" aria-hidden="true" id="spokenly"></span>I also added a follow-up view to
+            <a href="https://github.com/raycast/extensions/pull/33218">Beeper</a> and word replacements to
+            <a href="https://github.com/raycast/extensions/pull/33219">Spokenly</a>.
+          </p>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="frame">
+        <div class="get">
+          <h2>Get in touch</h2>
+          <nav aria-label="More links">
+            <a href="mailto:thedanielsultan@gmail.com"
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+              >Email</a
+            ><a href="https://www.linkedin.com/in/daniel-sultan"
+              ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+                <path
+                  fill-rule="evenodd"
+                  d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
+                /></svg
+              >LinkedIn</a
+            ><a href="https://github.com/itsdanielsultan"
+              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                /></svg
+              >GitHub</a
+            ><a href="https://medium.com/@itsdanielsultan"
+              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path
+                  d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
+                /></svg
+              >Medium</a
+            >
+          </nav>
+        </div>
+        <div class="tail">
+          <span>© 2026 Daniel Sultan</span><a href="proof.html">Credits</a
+          ><a class="up" href="#top"
+            >Back to top
+            <svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="m5 12 7-7 7 7" />
+              <path d="M12 19V5" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog class="finder" aria-label="Site search">
+      <div class="find-line">
         <svg
           class="icon"
+          aria-hidden="true"
+          focusable="false"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
           stroke-width="1.8"
-          aria-hidden="true"
+          stroke-linejoin="round"
+          stroke-linecap="round"
         >
-          <path d="M2 8h20M2 16h20" />
-        </svg>
-      </button>
-    </header>
-    <main tabindex="-1" id="main">
-      <div class="intro sub">
-        <h1>Mac apps<span class="stop" aria-hidden="true"></span></h1>
-        <div>
-          <p>
-            I make utilities for everyday tasks, like typing a movie title into a TV or cleaning up text
-            without sending it to a website.
-          </p>
-        </div>
-      </div>
-      <div class="apps">
-        <article>
-          <a href="https://itsdanielsultan.github.io/remo/"
-            ><img
-              class=""
-              src="assets/work/remo.jpg?v=20261213b"
-              width="2880"
-              height="1800"
-              alt="Remo for macOS"
-              loading="lazy" />
-            <h3>
-              Remo
-              <svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg></h3
-          ></a>
-          <p>
-            A Roku remote for the Mac. Type a show title on the keyboard instead of picking letters on the TV.
-          </p>
-        </article>
-        <article>
-          <a href="https://itsdanielsultan.github.io/wordkit/"
-            ><img
-              class=""
-              src="assets/work/wordkit.jpg?v=20261213b"
-              width="2880"
-              height="1800"
-              alt="Wordkit for macOS"
-              loading="lazy" />
-            <h3>
-              Wordkit
-              <svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg></h3
-          ></a>
-          <p>60 offline text tools in one Mac app, from cleaning up pasted text to formatting JSON.</p>
-        </article>
-        <article>
-          <a href="https://itsdanielsultan.github.io/minigames/"
-            ><img
-              class=""
-              src="assets/work/minigames.jpg?v=20261213b"
-              width="2880"
-              height="1800"
-              alt="Minigames by Berry for macOS"
-              loading="lazy" />
-            <h3>
-              Minigames by Berry
-              <svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg></h3
-          ></a>
-          <p>More than 30 offline games for the Mac, with tutorials and locally saved progress.</p>
-        </article>
-      </div>
-      <section class="part" id="raycast">
-        <h2>Building for Raycast</h2>
-        <div>
-          <p>
-            When I changed what my Caps Lock key did, I lost an easy way to switch it on. My first Raycast
-            extension paired TypeScript with a Swift helper. Later I added a menu bar indicator and separate
-            on and off commands.
-          </p>
-          <p>
-            Raycast has merged 19 of my pull requests across its extensions repository. The links below go
-            directly to the code and review history.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://www.raycast.com/itsdanielsultan/caps-lock"
-              >Caps Lock in the store<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a
-              class="link"
-              href="https://github.com/raycast/extensions/pulls?q=is%3Apr+is%3Amerged+author%3Aitsdanielsultan"
-              >All merged contributions<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <div class="listing">
-        <a href="https://github.com/raycast/extensions/pull/33198" id="caps-lock"
-          ><strong>Caps Lock</strong><span>Control Caps Lock after remapping the key.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
-        ><a href="https://github.com/raycast/extensions/pull/34187" id="motion"
-          ><strong>Motion Cues</strong><span>Switch Vehicle Motion Cues on or off from Raycast.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
-        ><a href="https://github.com/raycast/extensions/pull/33212" id="word"
-          ><strong>Microsoft Word</strong><span>Inspect a document, copy text and control Track Changes.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
-        ><a href="https://github.com/raycast/extensions/pull/33209" id="scratch"
-          ><strong>Pocket Scratchpad</strong><span>Keep a local note that saves as you type.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
-        ><a href="https://github.com/raycast/extensions/pull/33200" id="affinity"
-          ><strong>Affinity</strong><span>Find files and inspect open documents and layers.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
-        ><a href="https://github.com/raycast/extensions/pull/33218" id="beeper"
-          ><strong>Beeper</strong><span>Added a view for conversations awaiting a reply.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
-        ><a href="https://github.com/raycast/extensions/pull/33219" id="spokenly"
-          ><strong>Spokenly</strong><span>Added tools for managing word replacements.</span
-          ><svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg
-        ></a>
-      </div>
-    </main>
-    <footer>
-      <div class="hello">
-        <div class="heading"><h2>Say hello</h2></div>
-        <div class="actions">
-          <a class="link" href="mailto:thedanielsultan@gmail.com"
-            >thedanielsultan@gmail.com<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="https://www.linkedin.com/in/daniel-sultan"
-            >LinkedIn<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="https://github.com/itsdanielsultan"
-            >GitHub<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
-            >Résumé<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </div>
-      </div>
-      <div class="foot">
-        <a href="./">© Daniel Sultan</a><a href="proof.html">Sources & credits</a
-        ><a class="" href="#top"
-          >Back to top<svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M12 22V3M4 11l8-8 8 8" /></svg
-        ></a>
-      </div>
-    </footer>
-    <dialog class="finder" aria-label="Search this site">
-      <div>
-        <input
+          <path d="m21 21-4.34-4.34" />
+          <circle cx="11" cy="11" r="8" /></svg
+        ><input
           type="search"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Search this site"
+          placeholder="Search projects, work and more"
           autofocus
-          placeholder="Find a project or page…"
-          aria-label="Find a project or page"
-        /><button aria-label="Close search">
+        />
+        <button type="button" class="tool close" aria-label="Close search">
           <svg
             class="icon"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="1.8"
-            aria-hidden="true"
+            stroke-linejoin="round"
+            stroke-linecap="round"
           >
-            <path d="M5 5l14 14M5 19 19 5" />
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
           </svg>
         </button>
       </div>
-      <nav aria-label="Results"></nav>
+      <nav aria-label="Search results"></nav>
       <p role="status"></p>
+    </dialog>
+    <dialog id="lightbox" aria-labelledby="viewer-title">
+      <div class="photo-header">
+        <h2 id="viewer-title">Gallery</h2>
+        <button type="button" class="tool close" aria-label="Close gallery" autofocus>
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="stage"></div>
+      <div class="photo-footer">
+        <button type="button" class="tool previous" aria-label="Previous image">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+        <div aria-live="polite" aria-atomic="true">
+          <p id="photo-caption"></p>
+          <span id="counter"></span>
+        </div>
+        <button type="button" class="tool next" aria-label="Next image">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
     </dialog>
   </body>
 </html>

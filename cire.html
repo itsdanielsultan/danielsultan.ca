@@ -1,345 +1,530 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" id="top">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Finance study tools | Daniel Sultan</title>
     <meta
       name="description"
-      content="Free lessons, practice questions and review tools for the Canadian Investment Regulatory Exam and Investment Funds in Canada."
+      content="Try a question from IFC Prep and explore two free study guides for the Investment Funds in Canada course and the Canadian Investment Regulatory Exam."
     />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://danielsultan.ca/cire.html" />
+    <link rel="icon" href="assets/studio/d.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png" />
+    <meta property="og:url" content="https://danielsultan.ca/cire.html" />
     <meta property="og:title" content="Finance study tools | Daniel Sultan" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Daniel Sultan" />
     <meta
       property="og:description"
-      content="Free lessons, practice questions and review tools for the Canadian Investment Regulatory Exam and Investment Funds in Canada."
+      content="Try a question from IFC Prep and explore two free study guides for the Investment Funds in Canada course and the Canadian Investment Regulatory Exam."
     />
-    <meta property="og:url" content="https://danielsultan.ca/cire.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://danielsultan.ca/assets/work/ifc-prep-home.jpg" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/studio/social-cire.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Two finance textbooks on the desk beside a pencil and a notebook." />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/ds.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/daniel-sultan-portrait.png" />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/social-cire.jpg" />
+    <meta name="twitter:image:alt" content="Two finance textbooks on the desk beside a pencil and a notebook." />
     <link rel="preload" href="assets/fraunces.woff2?v=20261213b" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="desk.css?v=20261213b" />
-    <script defer src="desk.js?v=2"></script>
+    <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="desk.css?v=20261213d" />
+    <script src="desk.js?v=20261213d" defer></script>
   </head>
-  <body class="page-cire" id="top">
+  <body class="interior">
     <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <a class="brand" href="./"
-        ><img src="assets/daniel-sultan-portrait.png" alt="" width="50" height="50" />Daniel Sultan</a
+      <a href="./" class="brand" aria-label="Daniel Sultan, home"
+        ><img
+          class="avatar"
+          src="assets/studio/profile.webp"
+          width="124"
+          height="124"
+          alt=""
+          decoding="async"
+        /><span>Daniel Sultan</span></a
       >
-      <nav id="navigation" aria-label="Primary">
-        <a href="portfolio.html" class="active">Projects</a><a href="history.html">Experience</a
-        ><a href="about.html">About</a
-        ><a href="contact.html"
-          >Contact<svg
+      <nav id="navigation" aria-label="Main">
+        <a href="portfolio.html" aria-current="true">Projects</a><a href="history.html">Experience</a
+        ><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="tools">
+        <button
+          type="button"
+          class="tool search"
+          hidden
+          aria-label="Search this site"
+          aria-haspopup="dialog"
+          title="Search"
+        >
+          <svg
             class="icon"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="1.8"
-            aria-hidden="true"
+            stroke-linejoin="round"
+            stroke-linecap="round"
           >
-            <path d="M5 19 19 5M5 5h14v14" /></svg
-        ></a>
-      </nav>
-      <button class="search" hidden aria-label="Search this site">
-        <svg
-          class="icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          aria-hidden="true"
+            <path d="m21 21-4.34-4.34" />
+            <circle cx="11" cy="11" r="8" />
+          </svg>
+        </button>
+        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            /></svg
+          ><svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="tool menu"
+          hidden
+          aria-label="Open menu"
+          aria-controls="navigation"
+          aria-expanded="false"
         >
-          <circle cx="10" cy="10" r="7.5" />
-          <path d="m16 16 6 6" /></svg
-        ><kbd>⌘ K</kbd></button
-      ><button class="menu" hidden aria-expanded="false" aria-controls="navigation">
-        Menu
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" /></svg
+          ><svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="frame narrow">
+        <header class="intro">
+          <a class="ln back" href="portfolio.html"
+            ><span>All projects</span
+            ><svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="m15 18-6-6 6-6" /></svg
+          ></a>
+          <h1>Finance study tools</h1>
+          <p>I turned my finance notes into two free study sites. Here’s a question from IFC Prep.</p>
+        </header>
+        <span class="anchor" aria-hidden="true" id="starting-point"></span
+        ><span class="anchor" aria-hidden="true" id="project-learning"></span>
+        <section class="quiz" id="practice" hidden>
+          <div class="qmeta">
+            <svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M12 5v16" />
+              <path
+                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+              />
+            </svg>
+            <h2>IFC Prep</h2>
+            <span></span>
+          </div>
+          <h3 tabindex="-1">Practice question</h3>
+          <div class="options"></div>
+          <p role="status" aria-atomic="true"></p>
+          <button type="button" class="again ln" hidden>
+            Next question
+            <svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </section>
+        <section class="block">
+          <div class="section-head">
+            <h2>Both courses</h2>
+            <a
+              class="ln"
+              href="https://medium.com/@itsdanielsultan/introducing-investmentregulation-ca-659e3e421be0"
+              ><span>How I started</span
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+          </div>
+          <div class="course-grid">
+            <article id="cire" class="course">
+              <a
+                class="study-image study"
+                href="assets/studio/study.webp"
+                aria-label="InvestmentRegulation.ca, enlarge image"
+                data-title="InvestmentRegulation.ca"
+                data-gallery='[["assets/studio/study.webp", "Canadian Investment Regulatory Exam study dashboard."]]'
+                ><img
+                  src="assets/studio/study-tn.webp"
+                  width="760"
+                  height="494"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m15 15 6 6" />
+                  <path d="m15 9 6-6" />
+                  <path d="M21 16v5h-5" />
+                  <path d="M21 8V3h-5" />
+                  <path d="M3 16v5h5" />
+                  <path d="m3 21 6-6" />
+                  <path d="M3 8V3h5" />
+                  <path d="M9 9 3 3" /></svg
+              ></a>
+              <h3>InvestmentRegulation.ca</h3>
+              <p><strong>Canadian Investment Regulatory Exam</strong></p>
+              <p>69 lessons, flashcards and 100 practice questions. You can revisit the questions you missed.</p>
+              <a class="ln" href="https://investmentregulation.ca/"
+                ><span>Study for the CIRE</span
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+            <article id="ifc-prep" class="course">
+              <a
+                class="study-image ifc"
+                href="assets/studio/ifc.webp"
+                aria-label="IFC Prep, enlarge image"
+                data-title="IFC Prep"
+                data-gallery='[["assets/studio/ifc.webp", "Investment Funds in Canada study dashboard."]]'
+                ><img
+                  src="assets/studio/ifc-tn.webp"
+                  width="760"
+                  height="494"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="m15 15 6 6" />
+                  <path d="m15 9 6-6" />
+                  <path d="M21 16v5h-5" />
+                  <path d="M21 8V3h-5" />
+                  <path d="M3 16v5h5" />
+                  <path d="m3 21 6-6" />
+                  <path d="M3 8V3h5" />
+                  <path d="M9 9 3 3" /></svg
+              ></a>
+              <h3>IFC Prep</h3>
+              <p><strong>Investment Funds in Canada</strong></p>
+              <p>
+                54 lessons, 18 workshops and 324 practice questions, with worked examples and a printable
+                companion.
+              </p>
+              <a class="ln" href="https://ifcprep.ca/"
+                ><span>Open IFC Prep</span
+                ><svg
+                  class="icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </article>
+          </div>
+        </section>
+        <span class="anchor" aria-hidden="true" id="decisions"></span>
+        <p class="fine" id="limits">
+          I wrote these questions for independent practice. Both sites save progress in your browser.
+          <a href="proof.html#learning-sources">Course details and code</a>
+        </p>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="frame">
+        <div class="get">
+          <h2>Get in touch</h2>
+          <nav aria-label="More links">
+            <a href="mailto:thedanielsultan@gmail.com"
+              ><svg
+                class="icon"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+              >Email</a
+            ><a href="https://www.linkedin.com/in/daniel-sultan"
+              ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+                <path
+                  fill-rule="evenodd"
+                  d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
+                /></svg
+              >LinkedIn</a
+            ><a href="https://github.com/itsdanielsultan"
+              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                /></svg
+              >GitHub</a
+            ><a href="https://medium.com/@itsdanielsultan"
+              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path
+                  d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
+                /></svg
+              >Medium</a
+            >
+          </nav>
+        </div>
+        <div class="tail">
+          <span>© 2026 Daniel Sultan</span><a href="proof.html">Credits</a
+          ><a class="up" href="#top"
+            >Back to top
+            <svg
+              class="icon"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="m5 12 7-7 7 7" />
+              <path d="M12 19V5" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog class="finder" aria-label="Site search">
+      <div class="find-line">
         <svg
           class="icon"
+          aria-hidden="true"
+          focusable="false"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
           stroke-width="1.8"
-          aria-hidden="true"
+          stroke-linejoin="round"
+          stroke-linecap="round"
         >
-          <path d="M2 8h20M2 16h20" />
-        </svg>
-      </button>
-    </header>
-    <main tabindex="-1" id="main">
-      <div class="intro sub">
-        <h1>Finance study tools<span class="stop" aria-hidden="true"></span></h1>
-        <div>
-          <p>
-            I wanted to understand each idea before trying to answer exam questions. I built two free study
-            sites around that order.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://investmentregulation.ca/"
-              >InvestmentRegulation.ca<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://ifcprep.ca/"
-              >IFC Prep<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </div>
-      <div class="quiz" hidden>
-        <div class="qmeta"><b>IFC Prep</b><span></span></div>
-        <h3 tabindex="-1"></h3>
-        <div class="options"></div>
-        <p role="status"></p>
-        <button class="again" hidden>Next question →</button>
-      </div>
-      <div class="pair study">
-        <figure class="photo">
-          <a href="assets/work/cire-study-screen.webp" aria-label="Open full image — CIRE study dashboard"
-            ><img
-              class=""
-              src="assets/work/cire-study-screen.webp"
-              width="1000"
-              height="720"
-              alt="CIRE study dashboard"
-              loading="lazy"
-          /></a>
-          <figcaption>InvestmentRegulation.ca · September 2026</figcaption>
-        </figure>
-        <figure class="photo">
-          <a href="assets/work/ifc-prep-home.jpg" aria-label="Open full image — IFC Prep dashboard"
-            ><img
-              class=""
-              src="assets/work/ifc-prep-home.jpg"
-              width="1280"
-              height="900"
-              alt="IFC Prep dashboard"
-              loading="lazy"
-          /></a>
-          <figcaption>IFC Prep · October 2026</figcaption>
-        </figure>
-      </div>
-      <section class="part" id="starting-point">
-        <h2>Where to begin</h2>
-        <div>
-          <p>
-            I spent three weeks building the first version of InvestmentRegulation.ca. The syllabus told me
-            what to cover. To work out where to start, I went back to a question I could explain without
-            technical terms. What is investing?
-          </p>
-          <div class="actions">
-            <a
-              class="link"
-              href="https://medium.com/@itsdanielsultan/introducing-investmentregulation-ca-659e3e421be0"
-              >Read the build story<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <section class="part" id="cire">
-        <h2>InvestmentRegulation.ca</h2>
-        <div>
-          <p>
-            I organised the Canadian Investment Regulatory Exam material into 69 lessons across eight
-            chapters. After a lesson, learners can review flashcards, practise with a bank of 100 questions
-            and revisit the ones they missed.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://investmentregulation.ca/"
-              >Study for the CIRE<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://github.com/itsdanielsultan/Daniel-CIRE"
-              >Source code<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <section class="part" id="ifc-prep">
-        <h2>IFC Prep</h2>
-        <div>
-          <p>
-            For Investment Funds in Canada, I built 54 lessons, 18 chapter workshops and a bank of 324
-            practice questions. Worked examples lead into practice questions and written exercises. There’s
-            also a printable companion for studying offline.
-          </p>
-          <div class="actions">
-            <a class="link" href="https://ifcprep.ca/"
-              >Open IFC Prep<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="link" href="https://github.com/itsdanielsultan/IFC-Prep"
-              >Source code<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-      <section class="part" id="decisions">
-        <h2>Independent study</h2>
-        <div>
-          <p>
-            Both tools save progress in your browser. I published the code and original study material under
-            the MIT licence.
-          </p>
-          <p id="limits">
-            I wrote the practice questions myself. Neither site is affiliated with an exam provider or
-            regulator. IFC Prep is independent of CSI and doesn’t replace the purchased course.
-          </p>
-          <div class="actions">
-            <a class="link" href="proof.html#learning-sources"
-              >Sources<svg
-                class="icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <div class="hello">
-        <div class="heading"><h2>Say hello</h2></div>
-        <div class="actions">
-          <a class="link" href="mailto:thedanielsultan@gmail.com"
-            >thedanielsultan@gmail.com<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="https://www.linkedin.com/in/daniel-sultan"
-            >LinkedIn<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="https://github.com/itsdanielsultan"
-            >GitHub<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a
-          ><a class="link" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213b"
-            >Résumé<svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </div>
-      </div>
-      <div class="foot">
-        <a href="./">© Daniel Sultan</a><a href="proof.html">Sources & credits</a
-        ><a class="" href="#top"
-          >Back to top<svg
-            class="icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M12 22V3M4 11l8-8 8 8" /></svg
-        ></a>
-      </div>
-    </footer>
-    <dialog class="finder" aria-label="Search this site">
-      <div>
-        <input
+          <path d="m21 21-4.34-4.34" />
+          <circle cx="11" cy="11" r="8" /></svg
+        ><input
           type="search"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Search this site"
+          placeholder="Search projects, work and more"
           autofocus
-          placeholder="Find a project or page…"
-          aria-label="Find a project or page"
-        /><button aria-label="Close search">
+        />
+        <button type="button" class="tool close" aria-label="Close search">
           <svg
             class="icon"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="1.8"
-            aria-hidden="true"
+            stroke-linejoin="round"
+            stroke-linecap="round"
           >
-            <path d="M5 5l14 14M5 19 19 5" />
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
           </svg>
         </button>
       </div>
-      <nav aria-label="Results"></nav>
+      <nav aria-label="Search results"></nav>
       <p role="status"></p>
+    </dialog>
+    <dialog id="lightbox" aria-labelledby="viewer-title">
+      <div class="photo-header">
+        <h2 id="viewer-title">Gallery</h2>
+        <button type="button" class="tool close" aria-label="Close gallery" autofocus>
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="stage"></div>
+      <div class="photo-footer">
+        <button type="button" class="tool previous" aria-label="Previous image">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+        <div aria-live="polite" aria-atomic="true">
+          <p id="photo-caption"></p>
+          <span id="counter"></span>
+        </div>
+        <button type="button" class="tool next" aria-label="Next image">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
     </dialog>
   </body>
 </html>

@@ -1,150 +1,133 @@
 <!doctype html>
-<html lang="en-CA" id="top">
+
+<html id="top" lang="en-CA">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <title>Contact | Daniel Sultan</title>
-    <meta name="description" content="Email Daniel Sultan or find me on LinkedIn, GitHub and Medium." />
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="canonical" href="https://danielsultan.ca/contact.html" />
-    <link rel="icon" href="assets/studio/d.svg?v=20261213n" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png?v=20261213n" />
-    <meta property="og:url" content="https://danielsultan.ca/contact.html" />
-    <meta property="og:title" content="Contact | Daniel Sultan" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Daniel Sultan" />
-    <meta property="og:description" content="Email Daniel Sultan or find me on LinkedIn, GitHub and Medium." />
-    <meta property="og:image" content="https://danielsultan.ca/assets/studio/cover-contact.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta content="Email Daniel Sultan or find me on LinkedIn, GitHub and Medium." name="description" />
+    <meta content="#0a1739" name="theme-color" />
+    <link href="https://danielsultan.ca/contact.html" rel="canonical" />
+    <link href="assets/arcade/icon.png" rel="icon" type="image/png" />
+    <link href="assets/arcade/apple.png" rel="apple-touch-icon" />
+    <meta content="https://danielsultan.ca/contact.html" property="og:url" />
+    <meta content="Contact | Daniel Sultan" property="og:title" />
+    <meta content="website" property="og:type" />
+    <meta content="Daniel Sultan" property="og:site_name" />
+    <meta content="Email Daniel Sultan or find me on LinkedIn, GitHub and Medium." property="og:description" />
+    <meta content="https://danielsultan.ca/assets/arcade/share-contact.jpg" property="og:image" />
+    <meta content="image/jpeg" property="og:image:type" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
     <meta
+      content="Daniel Sultan. Contact. A cardinal carries a letter over Mississauga."
       property="og:image:alt"
-      content="An illustrated postcard of Mississauga with City Hall and Absolute World."
     />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/cover-contact.jpg" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="https://danielsultan.ca/assets/arcade/share-contact.jpg" name="twitter:image" />
     <meta
+      content="Daniel Sultan. Contact. A cardinal carries a letter over Mississauga."
       name="twitter:image:alt"
-      content="An illustrated postcard of Mississauga with City Hall and Absolute World."
     />
-    <link rel="preload" href="assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link as="font" crossorigin href="assets/arcade/cardinal.woff2" rel="preload" type="font/woff2" />
+    <link as="font" crossorigin href="assets/studio/source-serif.woff2" rel="preload" type="font/woff2" />
     <script>
       document.documentElement.classList.add("js");
       try {
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213n" />
-    <script src="desk.js?v=20261213n" defer></script>
+    <link href="desk.css?v=a261213" rel="stylesheet" />
+    <link href="arcade.css?v=a261213" rel="stylesheet" />
+    <script defer src="desk.js?v=a261213"></script>
   </head>
-  <body class="interior">
+  <body class="interior route-contact">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
-      <a href="./" class="brand" aria-label="DS Daniel Sultan, home"
-        ><span class="monogram" aria-hidden="true">D<i>S</i></span> <span class="wordmark">Daniel Sultan</span></a
+    <header class="game-nav">
+      <a aria-label="Daniel Sultan, home" class="bird" href="./"
+        ><img alt="" class="sprite" decoding="async" src="assets/arcade/cardinal.svg" /><span
+          >Daniel Sultan</span
+        ></a
       >
-      <nav id="navigation" aria-label="Main">
-        <a href="portfolio.html">Projects</a><a href="history.html">Experience</a><a href="about.html">About</a
-        ><a href="contact.html" aria-current="page">Contact</a>
+      <nav aria-label="Main" id="journey-menu">
+        <a href="./#beginning">Story</a><a href="portfolio.html">Projects</a><a href="history.html">Experience</a
+        ><a href="about.html">About</a><a aria-current="page" href="contact.html">Contact</a
+        ><a class="drawer" href="album.html">Album</a>
       </nav>
-      <div class="tools">
+      <div class="nav-tools">
         <button
-          type="button"
+          aria-haspopup="dialog"
+          aria-label="Search this site"
           class="tool search"
           hidden
-          aria-label="Search this site"
-          aria-haspopup="dialog"
           title="Search"
+          type="button"
         >
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="m21 21-4.34-4.34" />
-            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.34-4.34"></path>
+            <circle cx="11" cy="11" r="8"></circle>
           </svg>
         </button>
-        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
+        <button aria-label="Switch to night" class="tool lighting" hidden title="Switch to night" type="button">
+          <svg aria-hidden="true" class="icon luna" fill="currentColor" viewBox="0 0 24 24">
             <path
-              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
-            /></svg
-          ><svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2" />
-            <path d="M12 20v2" />
-            <path d="m4.93 4.93 1.41 1.41" />
-            <path d="m17.66 17.66 1.41 1.41" />
-            <path d="M2 12h2" />
-            <path d="M20 12h2" />
-            <path d="m6.34 17.66-1.41 1.41" />
-            <path d="m19.07 4.93-1.41 1.41" />
-          </svg>
-        </button>
-        <button
-          type="button"
+              d="M9 1h7v3h-3v4h1v3h2v2h3v1h3v-1h2v4h-2v2h-2v2h-3v2H9v-1H6v-2H4v-2H2v-3H1V9h1V6h2V4h2V2h3Z"
+              fill="#091331"
+            ></path>
+            <path
+              d="M8 4h3v6h2v3h2v2h3v1h3v1h-2v2h-3v2h-6v-1H7v-2H5v-2H4v-2H3v-4h1V7h2V5h2Z"
+              fill="#fff8d8"
+            ></path></svg
+          ><svg aria-hidden="true" class="icon sol" fill="#ffdf5a" viewBox="0 0 24 24">
+            <path
+              d="M11 0h2v4h-2zM11 20h2v4h-2zM0 11h4v2H0zM20 11h4v2h-4zM3 3h3v3H3zM18 3h3v3h-3zM3 18h3v3H3zM18 18h3v3h-3zM9 6h6v1h2v2h1v6h-1v2h-2v1H9v-1H7v-2H6V9h1V7h2Z"
+            ></path>
+          </svg></button
+        ><button
+          aria-controls="journey-menu"
+          aria-expanded="false"
+          aria-label="Open menu"
           class="tool menu"
           hidden
-          aria-label="Open menu"
-          aria-controls="navigation"
-          aria-expanded="false"
+          type="button"
         >
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M4 5h16" />
-            <path d="M4 12h16" />
-            <path d="M4 19h16" /></svg
+            <path d="M4 5h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 19h16"></path></svg
           ><svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
           </svg>
         </button>
       </div>
@@ -155,904 +138,46 @@
           <div>
             <h1 id="contact-title">Say hello</h1>
             <p>
-              Have a question about one of my projects or a tip about a building I missed? I’d love to hear from
-              you.
+              Working on something in Mississauga? Found a building I missed, or a shortcut my Mac apps could use?
+              I’d love to hear from you.
             </p>
             <div class="email">
               <a class="mail direct-mail" href="mailto:thedanielsultan@gmail.com">thedanielsultan@gmail.com</a
               ><noscript><span class="readable-mail">thedanielsultan [at] gmail.com</span></noscript
               ><button
-                type="button"
+                aria-label="Copy email address"
                 class="tool"
                 hidden
                 id="copy-email"
-                aria-label="Copy email address"
                 title="Copy email"
+                type="button"
               >
                 <svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
-                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  <rect height="14" rx="2" ry="2" width="14" x="8" y="8"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
                 </svg>
               </button>
             </div>
             <span id="feedback" role="status"></span>
           </div>
           <figure class="postcard">
-            <svg aria-hidden="true" focusable="false" viewBox="0 0 660 430">
-              <defs>
-                <linearGradient id="sauga-sky" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="var(--sky-top)" />
-                  <stop offset="100%" stop-color="var(--sky-end)" />
-                </linearGradient>
-              </defs>
-              <rect width="660" height="430" fill="url(#sauga-sky)" />
-              <g class="daylight">
-                <path
-                  fill="#fff"
-                  opacity=".56"
-                  d="M26 162h145q-7-14-44-10-3-6-17-4-9-19-26-18-22 0-26 19-21-5-32 13ZM428 74h95q-8-6-28-7-12-28-33-2-15-1-34 9Z"
-                />
-                <circle cx="340" cy="150" r="54" fill="#fff9e6" />
-              </g>
-              <g class="nightfall">
-                <circle cx="539" cy="16" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="496" cy="54" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="483" cy="9" r="1" fill="#fff" opacity=".7" />
-                <circle cx="584" cy="12" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="361" cy="114" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="284" cy="140" r="1" fill="#fff" opacity=".7" />
-                <circle cx="643" cy="198" r="1" fill="#fff" opacity=".7" />
-                <circle cx="566" cy="56" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="362" cy="101" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="239" cy="164" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="565" cy="74" r="1" fill="#fff" opacity=".7" />
-                <circle cx="563" cy="129" r="1" fill="#fff" opacity=".7" />
-                <circle cx="500" cy="78" r="1" fill="#fff" opacity=".7" />
-                <circle cx="178" cy="141" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="385" cy="201" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="627" cy="150" r="1" fill="#fff" opacity=".7" />
-                <circle cx="558" cy="171" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="458" cy="13" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="37" cy="81" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="342" cy="153" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="579" cy="165" r="1" fill="#fff" opacity=".7" />
-                <circle cx="418" cy="112" r="1" fill="#fff" opacity=".7" />
-                <circle cx="200" cy="156" r="1" fill="#fff" opacity=".7" />
-                <circle cx="400" cy="143" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="282" cy="28" r="1" fill="#fff" opacity=".7" />
-                <circle cx="55" cy="96" r="1" fill="#fff" opacity=".7" />
-                <circle cx="85" cy="12" r="1" fill="#fff" opacity=".7" />
-                <circle cx="639" cy="177" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="35" cy="90" r="1" fill="#fff" opacity=".7" />
-                <circle cx="347" cy="67" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="16" cy="186" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="50" cy="159" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="80" cy="129" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="453" cy="148" r="1.5" fill="#fff" opacity=".7" />
-                <circle cx="535" cy="55" r="1" fill="#fff" opacity=".7" />
-                <circle cx="582" cy="171" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="312" cy="186" r="0.7" fill="#fff" opacity=".7" />
-                <circle cx="652" cy="106" r="0.7" fill="#fff" opacity=".7" />
-                <path d="M367 114a45 45 0 1 1-56-49 46 46 0 0 0 56 49Z" fill="#fff9ef" />
-              </g>
-              <rect x="-6" y="257" width="26" height="193" fill="var(--sky-far)" />
-              <rect x="-2" y="251" width="13" height="9" fill="var(--sky-far)" />
-              <rect x="27" y="261" width="34" height="189" fill="var(--sky-far)" />
-              <rect x="31" y="255" width="21" height="9" fill="var(--sky-far)" />
-              <rect x="64" y="237" width="32" height="213" fill="var(--sky-far)" />
-              <rect x="68" y="231" width="19" height="9" fill="var(--sky-far)" />
-              <rect x="103" y="236" width="34" height="214" fill="var(--sky-far)" />
-              <rect x="107" y="230" width="21" height="9" fill="var(--sky-far)" />
-              <rect x="143" y="224" width="25" height="226" fill="var(--sky-far)" />
-              <rect x="147" y="218" width="12" height="9" fill="var(--sky-far)" />
-              <rect x="175" y="247" width="34" height="203" fill="var(--sky-far)" />
-              <rect x="179" y="241" width="21" height="9" fill="var(--sky-far)" />
-              <rect x="211" y="284" width="43" height="166" fill="var(--sky-far)" />
-              <rect x="215" y="278" width="30" height="9" fill="var(--sky-far)" />
-              <rect x="261" y="220" width="26" height="230" fill="var(--sky-far)" />
-              <rect x="265" y="214" width="13" height="9" fill="var(--sky-far)" />
-              <rect x="295" y="265" width="28" height="185" fill="var(--sky-far)" />
-              <rect x="299" y="259" width="15" height="9" fill="var(--sky-far)" />
-              <rect x="328" y="216" width="36" height="234" fill="var(--sky-far)" />
-              <rect x="332" y="210" width="23" height="9" fill="var(--sky-far)" />
-              <rect x="371" y="262" width="16" height="188" fill="var(--sky-far)" />
-              <rect x="375" y="256" width="3" height="9" fill="var(--sky-far)" />
-              <rect x="391" y="246" width="15" height="204" fill="var(--sky-far)" />
-              <rect x="395" y="240" width="2" height="9" fill="var(--sky-far)" />
-              <rect x="414" y="214" width="34" height="236" fill="var(--sky-far)" />
-              <rect x="418" y="208" width="21" height="9" fill="var(--sky-far)" />
-              <rect x="451" y="247" width="41" height="203" fill="var(--sky-far)" />
-              <rect x="455" y="241" width="28" height="9" fill="var(--sky-far)" />
-              <rect x="496" y="239" width="43" height="211" fill="var(--sky-far)" />
-              <rect x="500" y="233" width="30" height="9" fill="var(--sky-far)" />
-              <rect x="543" y="264" width="17" height="186" fill="var(--sky-far)" />
-              <rect x="547" y="258" width="4" height="9" fill="var(--sky-far)" />
-              <rect x="568" y="277" width="42" height="173" fill="var(--sky-far)" />
-              <rect x="572" y="271" width="29" height="9" fill="var(--sky-far)" />
-              <rect x="617" y="265" width="29" height="185" fill="var(--sky-far)" />
-              <rect x="621" y="259" width="16" height="9" fill="var(--sky-far)" />
-              <rect x="648" y="277" width="25" height="173" fill="var(--sky-far)" />
-              <rect x="652" y="271" width="12" height="9" fill="var(--sky-far)" />
-              <rect x="-6" y="326" width="31" height="124" fill="var(--sky-mid)" />
-              <rect x="-2" y="320" width="18" height="9" fill="var(--sky-mid)" />
-              <rect x="-2" y="330" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="-2" y="339" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="-2" y="357" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="-2" y="366" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="-2" y="375" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="32" y="274" width="31" height="176" fill="var(--sky-mid)" />
-              <rect x="36" y="268" width="18" height="9" fill="var(--sky-mid)" />
-              <rect x="36" y="287" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="296" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="305" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="314" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="323" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="332" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="341" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="350" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="359" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="368" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="377" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="36" y="386" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="71" y="283" width="37" height="167" fill="var(--sky-mid)" />
-              <rect x="75" y="277" width="24" height="9" fill="var(--sky-mid)" />
-              <rect x="75" y="287" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="296" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="314" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="323" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="332" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="350" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="359" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="368" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="377" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="75" y="386" width="29" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="110" y="264" width="40" height="186" fill="var(--sky-mid)" />
-              <rect x="114" y="258" width="27" height="9" fill="var(--sky-mid)" />
-              <rect x="114" y="268" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="277" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="295" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="304" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="313" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="340" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="349" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="358" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="367" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="376" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="114" y="385" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="155" y="324" width="19" height="126" fill="var(--sky-mid)" />
-              <rect x="159" y="318" width="6" height="9" fill="var(--sky-mid)" />
-              <rect x="159" y="328" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="159" y="337" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="159" y="346" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="159" y="355" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="159" y="364" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="179" y="322" width="40" height="128" fill="var(--sky-mid)" />
-              <rect x="183" y="316" width="27" height="9" fill="var(--sky-mid)" />
-              <rect x="183" y="326" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="183" y="344" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="183" y="353" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="183" y="362" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="183" y="371" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="183" y="380" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="183" y="389" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="224" y="285" width="42" height="165" fill="var(--sky-mid)" />
-              <rect x="228" y="279" width="29" height="9" fill="var(--sky-mid)" />
-              <rect x="228" y="298" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="307" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="316" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="325" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="352" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="361" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="370" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="228" y="388" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="270" y="292" width="23" height="158" fill="var(--sky-mid)" />
-              <rect x="274" y="286" width="10" height="9" fill="var(--sky-mid)" />
-              <rect x="274" y="305" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="314" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="323" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="332" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="341" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="350" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="368" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="377" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="274" y="386" width="15" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="297" y="278" width="29" height="172" fill="var(--sky-mid)" />
-              <rect x="301" y="272" width="16" height="9" fill="var(--sky-mid)" />
-              <rect x="301" y="291" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="309" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="318" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="327" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="336" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="354" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="363" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="372" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="301" y="381" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="333" y="296" width="19" height="154" fill="var(--sky-mid)" />
-              <rect x="337" y="290" width="6" height="9" fill="var(--sky-mid)" />
-              <rect x="337" y="318" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="337" y="327" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="337" y="363" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="337" y="372" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="337" y="381" width="11" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="356" y="275" width="39" height="175" fill="var(--sky-mid)" />
-              <rect x="360" y="269" width="26" height="9" fill="var(--sky-mid)" />
-              <rect x="360" y="279" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="297" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="306" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="315" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="333" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="342" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="351" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="360" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="369" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="360" y="387" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="403" y="279" width="29" height="171" fill="var(--sky-mid)" />
-              <rect x="407" y="273" width="16" height="9" fill="var(--sky-mid)" />
-              <rect x="407" y="283" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="319" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="328" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="337" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="346" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="364" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="373" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="407" y="382" width="21" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="437" y="263" width="31" height="187" fill="var(--sky-mid)" />
-              <rect x="441" y="257" width="18" height="9" fill="var(--sky-mid)" />
-              <rect x="441" y="276" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="285" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="303" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="312" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="321" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="330" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="339" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="357" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="366" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="441" y="375" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="472" y="320" width="24" height="130" fill="var(--sky-mid)" />
-              <rect x="476" y="314" width="11" height="9" fill="var(--sky-mid)" />
-              <rect x="476" y="333" width="16" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="476" y="342" width="16" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="476" y="369" width="16" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="476" y="378" width="16" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="476" y="387" width="16" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="504" y="270" width="45" height="180" fill="var(--sky-mid)" />
-              <rect x="508" y="264" width="32" height="9" fill="var(--sky-mid)" />
-              <rect x="508" y="301" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="508" y="310" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="508" y="319" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="508" y="328" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="508" y="337" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="508" y="373" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="508" y="382" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="556" y="320" width="39" height="130" fill="var(--sky-mid)" />
-              <rect x="560" y="314" width="26" height="9" fill="var(--sky-mid)" />
-              <rect x="560" y="324" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="333" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="342" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="351" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="360" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="369" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="378" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="560" y="387" width="31" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="600" y="274" width="31" height="176" fill="var(--sky-mid)" />
-              <rect x="604" y="268" width="18" height="9" fill="var(--sky-mid)" />
-              <rect x="604" y="278" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="305" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="323" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="332" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="341" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="350" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="377" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="604" y="386" width="23" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="635" y="273" width="40" height="177" fill="var(--sky-mid)" />
-              <rect x="639" y="267" width="27" height="9" fill="var(--sky-mid)" />
-              <rect x="639" y="313" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="639" y="322" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="639" y="331" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="639" y="340" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="639" y="349" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="639" y="367" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="482.02" y="149" width="39.96" height="198" fill="var(--sky-deep)" />
-              <rect x="479.3" y="336.5" width="42.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="508.98" y="336.5" width="12.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="477.3" y="336.5" width="46.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="477.9" y="332.0" width="44.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="508.13" y="332.0" width="14.0" height="5.0" fill="var(--sky-deep)" />
-              <rect x="475.9" y="332.0" width="48.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="481.9" y="334.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="476.2" y="327.5" width="46.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="507.16" y="327.5" width="15.5" height="5.0" fill="var(--sky-deep)" />
-              <rect x="474.2" y="327.5" width="50.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="474.4" y="323.0" width="49.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="506.09" y="323.0" width="17.4" height="5.0" fill="var(--sky-deep)" />
-              <rect x="472.4" y="323.0" width="53.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="472.5" y="318.5" width="52.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="504.93" y="318.5" width="19.7" height="5.0" fill="var(--sky-deep)" />
-              <rect x="470.5" y="318.5" width="56.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="476.5" y="320.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="470.6" y="314.0" width="55.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="503.71" y="314.0" width="22.1" height="5.0" fill="var(--sky-deep)" />
-              <rect x="468.6" y="314.0" width="59.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="468.7" y="309.5" width="58.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="502.46" y="309.5" width="24.5" height="5.0" fill="var(--sky-deep)" />
-              <rect x="466.7" y="309.5" width="62.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="467.1" y="305.0" width="61.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="501.2" y="305.0" width="27.1" height="5.0" fill="var(--sky-deep)" />
-              <rect x="465.1" y="305.0" width="65.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="465.7" y="300.5" width="63.8" height="5.1" fill="var(--sky-side)" />
-              <rect x="499.96" y="300.5" width="29.5" height="5.0" fill="var(--sky-deep)" />
-              <rect x="463.7" y="300.5" width="67.8" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="469.7" y="302.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="464.6" y="296.0" width="66.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="498.75" y="296.0" width="31.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="462.6" y="296.0" width="70.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="463.9" y="291.5" width="67.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="497.62" y="291.5" width="33.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="461.9" y="291.5" width="71.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="463.5" y="287.0" width="68.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="496.57" y="287.0" width="35.5" height="5.0" fill="var(--sky-deep)" />
-              <rect x="461.5" y="287.0" width="72.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="463.6" y="282.5" width="68.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="495.63" y="282.5" width="36.9" height="5.0" fill="var(--sky-deep)" />
-              <rect x="461.6" y="282.5" width="72.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="467.6" y="284.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="464.1" y="278.0" width="68.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="494.83" y="278.0" width="37.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="462.1" y="278.0" width="72.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="465.0" y="273.5" width="67.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="494.16" y="273.5" width="38.3" height="5.0" fill="var(--sky-deep)" />
-              <rect x="463.0" y="273.5" width="71.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="466.3" y="269.0" width="65.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="493.66" y="269.0" width="38.5" height="5.0" fill="var(--sky-deep)" />
-              <rect x="464.3" y="269.0" width="69.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="470.3" y="271.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="467.9" y="264.5" width="63.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="493.33" y="264.5" width="38.3" height="5.0" fill="var(--sky-deep)" />
-              <rect x="465.9" y="264.5" width="67.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="471.9" y="266.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="469.8" y="260.0" width="61.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="493.17" y="260.0" width="37.7" height="5.0" fill="var(--sky-deep)" />
-              <rect x="467.8" y="260.0" width="65.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="473.8" y="262.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="471.9" y="255.5" width="58.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="493.2" y="255.5" width="36.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="469.9" y="255.5" width="62.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="474.0" y="251.0" width="55.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="493.4" y="251.0" width="35.7" height="5.0" fill="var(--sky-deep)" />
-              <rect x="472.0" y="251.0" width="59.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="476.2" y="246.5" width="52.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="493.78" y="246.5" width="34.4" height="5.0" fill="var(--sky-deep)" />
-              <rect x="474.2" y="246.5" width="56.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="478.3" y="242.0" width="49.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="494.32" y="242.0" width="33.0" height="5.0" fill="var(--sky-deep)" />
-              <rect x="476.3" y="242.0" width="53.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="480.3" y="237.5" width="46.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="495.02" y="237.5" width="31.6" height="5.0" fill="var(--sky-deep)" />
-              <rect x="478.3" y="237.5" width="50.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="482.0" y="233.0" width="44.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="495.87" y="233.0" width="30.2" height="5.0" fill="var(--sky-deep)" />
-              <rect x="480.0" y="233.0" width="48.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="483.4" y="228.5" width="42.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="496.83" y="228.5" width="28.9" height="5.0" fill="var(--sky-deep)" />
-              <rect x="481.4" y="228.5" width="46.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="487.4" y="230.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="484.4" y="224.0" width="41.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="497.9" y="224.0" width="27.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="482.4" y="224.0" width="45.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="485.1" y="219.5" width="40.8" height="5.1" fill="var(--sky-side)" />
-              <rect x="499.06" y="219.5" width="26.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="483.1" y="219.5" width="44.8" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="485.3" y="215.0" width="41.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="500.28" y="215.0" width="26.0" height="5.0" fill="var(--sky-deep)" />
-              <rect x="483.3" y="215.0" width="45.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="485.2" y="210.5" width="41.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="501.53" y="210.5" width="25.6" height="5.0" fill="var(--sky-deep)" />
-              <rect x="483.2" y="210.5" width="45.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="484.6" y="206.0" width="43.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="502.79" y="206.0" width="25.2" height="5.0" fill="var(--sky-deep)" />
-              <rect x="482.6" y="206.0" width="47.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="488.6" y="208.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="483.7" y="201.5" width="45.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="504.03" y="201.5" width="25.2" height="5.0" fill="var(--sky-deep)" />
-              <rect x="481.7" y="201.5" width="49.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="482.4" y="197.0" width="48.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="505.23" y="197.0" width="25.3" height="5.0" fill="var(--sky-deep)" />
-              <rect x="480.4" y="197.0" width="52.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="486.4" y="199.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="480.9" y="192.5" width="50.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="506.37" y="192.5" width="25.4" height="5.0" fill="var(--sky-deep)" />
-              <rect x="478.9" y="192.5" width="54.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="484.9" y="194.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="479.2" y="188.0" width="54.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="507.42" y="188.0" width="25.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="477.2" y="188.0" width="58.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="477.4" y="183.5" width="57.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="508.35" y="183.5" width="26.1" height="5.0" fill="var(--sky-deep)" />
-              <rect x="475.4" y="183.5" width="61.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="481.4" y="185.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="475.6" y="179.0" width="60.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="509.16" y="179.0" width="26.5" height="5.0" fill="var(--sky-deep)" />
-              <rect x="473.6" y="179.0" width="64.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="479.6" y="181.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="473.8" y="174.5" width="62.8" height="5.1" fill="var(--sky-side)" />
-              <rect x="509.82" y="174.5" width="26.8" height="5.0" fill="var(--sky-deep)" />
-              <rect x="471.8" y="174.5" width="66.8" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="472.2" y="170.0" width="65.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="510.33" y="170.0" width="27.0" height="5.0" fill="var(--sky-deep)" />
-              <rect x="470.2" y="170.0" width="69.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="470.7" y="165.5" width="67.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="510.66" y="165.5" width="27.0" height="5.0" fill="var(--sky-deep)" />
-              <rect x="468.7" y="165.5" width="71.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="474.7" y="167.5" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="469.5" y="161.0" width="68.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="510.82" y="161.0" width="27.0" height="5.0" fill="var(--sky-deep)" />
-              <rect x="467.5" y="161.0" width="72.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="468.6" y="156.5" width="68.8" height="5.1" fill="var(--sky-side)" />
-              <rect x="510.8" y="156.5" width="26.7" height="5.0" fill="var(--sky-deep)" />
-              <rect x="466.6" y="156.5" width="72.8" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="468.1" y="152.0" width="68.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="510.6" y="152.0" width="26.2" height="5.0" fill="var(--sky-deep)" />
-              <rect x="466.1" y="152.0" width="72.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="472.1" y="154.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="467.8" y="147.5" width="68.0" height="5.1" fill="var(--sky-side)" />
-              <rect x="510.22" y="147.5" width="25.6" height="5.0" fill="var(--sky-deep)" />
-              <rect x="465.8" y="147.5" width="72.0" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="467.9" y="143.0" width="66.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="509.68" y="143.0" width="24.7" height="5.0" fill="var(--sky-deep)" />
-              <rect x="465.9" y="143.0" width="70.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="414.32" y="117" width="45.36" height="231" fill="var(--sky-deep)" />
-              <rect x="411.2" y="337.47" width="48.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="445.04" y="337.47" width="14.7" height="5.1" fill="var(--sky-deep)" />
-              <rect x="409.2" y="337.47" width="52.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="409.8" y="332.94" width="50.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="444.24" y="332.94" width="15.7" height="5.1" fill="var(--sky-deep)" />
-              <rect x="407.8" y="332.94" width="54.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="408.2" y="328.41" width="52.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="443.33" y="328.41" width="17.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="406.2" y="328.41" width="56.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="406.5" y="323.88" width="54.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="442.32" y="323.88" width="18.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="404.5" y="323.88" width="58.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="404.7" y="319.35" width="57.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="441.24" y="319.35" width="20.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="402.7" y="319.35" width="61.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="408.7" y="321.35" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="402.8" y="314.82" width="60.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="440.09" y="314.82" width="23.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="400.8" y="314.82" width="64.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="400.9" y="310.29" width="63.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="438.89" y="310.29" width="25.4" height="5.1" fill="var(--sky-deep)" />
-              <rect x="398.9" y="310.29" width="67.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="399.2" y="305.76" width="66.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="437.67" y="305.76" width="27.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="397.2" y="305.76" width="70.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="397.5" y="301.24" width="69.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="436.43" y="301.24" width="30.4" height="5.1" fill="var(--sky-deep)" />
-              <rect x="395.5" y="301.24" width="73.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="396.1" y="296.71" width="71.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="435.2" y="296.71" width="32.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="394.1" y="296.71" width="75.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="394.8" y="292.18" width="74.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="434.0" y="292.18" width="35.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="392.8" y="292.18" width="78.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="398.8" y="294.18" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="393.9" y="287.65" width="76.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="432.85" y="287.65" width="37.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="391.9" y="287.65" width="80.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="393.3" y="283.12" width="77.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="431.76" y="283.12" width="39.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="391.3" y="283.12" width="81.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="397.3" y="285.12" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="393.0" y="278.59" width="78.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="430.75" y="278.59" width="40.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="391.0" y="278.59" width="82.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="393.1" y="274.06" width="78.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="429.83" y="274.06" width="42.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="391.1" y="274.06" width="82.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="393.6" y="269.53" width="78.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="429.02" y="269.53" width="43.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="391.6" y="269.53" width="82.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="397.6" y="271.53" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="394.4" y="265.0" width="77.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="428.34" y="265.0" width="43.7" height="5.1" fill="var(--sky-deep)" />
-              <rect x="392.4" y="265.0" width="81.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="395.5" y="260.47" width="76.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="427.78" y="260.47" width="43.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="393.5" y="260.47" width="80.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="396.9" y="255.94" width="74.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="427.36" y="255.94" width="43.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="394.9" y="255.94" width="78.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="398.6" y="251.41" width="72.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="427.09" y="251.41" width="43.6" height="5.1" fill="var(--sky-deep)" />
-              <rect x="396.6" y="251.41" width="76.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="402.6" y="253.41" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="400.5" y="246.88" width="69.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="426.97" y="246.88" width="42.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="398.5" y="246.88" width="73.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="402.5" y="242.35" width="66.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="427.01" y="242.35" width="42.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="400.5" y="242.35" width="70.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="404.6" y="237.82" width="63.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="427.19" y="237.82" width="41.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="402.6" y="237.82" width="67.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="406.7" y="233.29" width="60.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="427.52" y="233.29" width="39.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="404.7" y="233.29" width="64.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="408.8" y="228.76" width="57.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="428.0" y="228.76" width="38.4" height="5.1" fill="var(--sky-deep)" />
-              <rect x="406.8" y="228.76" width="61.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="410.8" y="224.24" width="54.8" height="5.1" fill="var(--sky-side)" />
-              <rect x="428.61" y="224.24" width="37.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="408.8" y="224.24" width="58.8" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="412.7" y="219.71" width="52.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="429.35" y="219.71" width="35.6" height="5.1" fill="var(--sky-deep)" />
-              <rect x="410.7" y="219.71" width="56.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="414.3" y="215.18" width="50.2" height="5.1" fill="var(--sky-side)" />
-              <rect x="430.2" y="215.18" width="34.3" height="5.1" fill="var(--sky-deep)" />
-              <rect x="412.3" y="215.18" width="54.2" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="415.6" y="210.65" width="48.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="431.16" y="210.65" width="33.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="413.6" y="210.65" width="52.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="419.6" y="212.65" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="416.7" y="206.12" width="47.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="432.2" y="206.12" width="31.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="414.7" y="206.12" width="51.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="420.7" y="208.12" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="417.4" y="201.59" width="46.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="433.32" y="201.59" width="31.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="415.4" y="201.59" width="50.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="417.8" y="197.06" width="46.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="434.5" y="197.06" width="30.2" height="5.1" fill="var(--sky-deep)" />
-              <rect x="415.8" y="197.06" width="50.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="421.8" y="199.06" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="417.8" y="192.53" width="47.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="435.71" y="192.53" width="29.6" height="5.1" fill="var(--sky-deep)" />
-              <rect x="415.8" y="192.53" width="51.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="421.8" y="194.53" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="417.4" y="188.0" width="48.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="436.94" y="188.0" width="29.2" height="5.1" fill="var(--sky-deep)" />
-              <rect x="415.4" y="188.0" width="52.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="421.4" y="190.0" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="416.8" y="183.47" width="50.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="438.17" y="183.47" width="28.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="414.8" y="183.47" width="54.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="415.8" y="178.94" width="52.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="439.39" y="178.94" width="28.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="413.8" y="178.94" width="56.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="419.8" y="180.94" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="414.6" y="174.41" width="54.9" height="5.1" fill="var(--sky-side)" />
-              <rect x="440.56" y="174.41" width="28.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="412.6" y="174.41" width="58.9" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="413.2" y="169.88" width="57.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="441.69" y="169.88" width="29.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="411.2" y="169.88" width="61.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="417.2" y="171.88" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="411.5" y="165.35" width="60.6" height="5.1" fill="var(--sky-side)" />
-              <rect x="442.74" y="165.35" width="29.4" height="5.1" fill="var(--sky-deep)" />
-              <rect x="409.5" y="165.35" width="64.6" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="409.8" y="160.82" width="63.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="443.71" y="160.82" width="29.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="407.8" y="160.82" width="67.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="413.8" y="162.82" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="408.0" y="156.29" width="66.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="444.57" y="156.29" width="30.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="406.0" y="156.29" width="70.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="406.2" y="151.76" width="69.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="445.32" y="151.76" width="30.5" height="5.1" fill="var(--sky-deep)" />
-              <rect x="404.2" y="151.76" width="73.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="410.2" y="153.76" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="404.5" y="147.24" width="72.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="445.95" y="147.24" width="30.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="402.5" y="147.24" width="76.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="402.9" y="142.71" width="74.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="446.43" y="142.71" width="31.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="400.9" y="142.71" width="78.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="401.5" y="138.18" width="76.3" height="5.1" fill="var(--sky-side)" />
-              <rect x="446.78" y="138.18" width="31.0" height="5.1" fill="var(--sky-deep)" />
-              <rect x="399.5" y="138.18" width="80.3" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="400.3" y="133.65" width="77.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="446.98" y="133.65" width="30.9" height="5.1" fill="var(--sky-deep)" />
-              <rect x="398.3" y="133.65" width="81.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="399.3" y="129.12" width="78.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="447.02" y="129.12" width="30.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="397.3" y="129.12" width="82.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="398.5" y="124.59" width="78.7" height="5.1" fill="var(--sky-side)" />
-              <rect x="446.92" y="124.59" width="30.4" height="5.1" fill="var(--sky-deep)" />
-              <rect x="396.5" y="124.59" width="82.7" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="398.1" y="120.06" width="78.4" height="5.1" fill="var(--sky-side)" />
-              <rect x="446.66" y="120.06" width="29.8" height="5.1" fill="var(--sky-deep)" />
-              <rect x="396.1" y="120.06" width="82.4" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="402.1" y="122.06" width="5" height="1.8" fill="var(--windows)" />
-              <rect x="397.9" y="115.53" width="77.5" height="5.1" fill="var(--sky-side)" />
-              <rect x="446.26" y="115.53" width="29.1" height="5.1" fill="var(--sky-deep)" />
-              <rect x="395.9" y="115.53" width="81.5" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="398.0" y="111.0" width="76.1" height="5.1" fill="var(--sky-side)" />
-              <rect x="445.72" y="111.0" width="28.4" height="5.1" fill="var(--sky-deep)" />
-              <rect x="396.0" y="111.0" width="80.1" height="1.85" fill="var(--sky-light)" rx=".7" />
-              <rect x="402.0" y="113.0" width="5" height="1.8" fill="var(--windows)" />
-              <path d="M47 334v-21h40v-53l65-46 54 47v47h61v38z" fill="var(--sky-deep)" />
-              <path d="M87 260h119v7H87Z" fill="var(--sky-light)" />
-              <path d="M144 237l-31 19h63zM208 261l-56-47 28-21 61 46z" fill="var(--sky-side)" />
-              <rect x="206" y="261" width="58" height="60" fill="var(--sky-side)" />
-              <rect x="219" y="192" width="37" height="132" fill="var(--sky-deep)" />
-              <path d="m213 193 24-41 25 41z" fill="var(--sky-deep)" />
-              <rect x="222" y="196" width="31" height="30" fill="var(--sky-side)" />
-              <circle cx="237.5" cy="211" r="11.8" fill="var(--sky-light)" />
-              <path
-                d="M238 203v9l6 3"
-                fill="none"
-                stroke="var(--sky-deep)"
-                stroke-width="2.2"
-                stroke-linecap="round"
-              />
-              <rect x="95" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="109" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="123" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="137" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="151" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="165" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="179" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="193" y="272" width="6" height="29" fill="var(--sky-side)" />
-              <rect x="222" y="228" width="31" height="5" fill="var(--sky-light)" />
-              <path d="M209 261h58l-29-18z" fill="var(--sky-light)" />
-              <rect x="225" y="267" width="4" height="41" fill="var(--sky-side)" />
-              <rect x="232" y="267" width="4" height="41" fill="var(--sky-side)" />
-              <rect x="239" y="267" width="4" height="41" fill="var(--sky-side)" />
-              <rect x="246" y="267" width="4" height="41" fill="var(--sky-side)" />
-              <rect x="253" y="267" width="4" height="41" fill="var(--sky-side)" />
-              <rect x="-6" y="337" width="27" height="113" fill="var(--sky-deep)" />
-              <rect x="-2" y="331" width="14" height="9" fill="var(--sky-deep)" />
-              <rect x="-2" y="350" width="19" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="-2" y="359" width="19" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="27" y="373" width="25" height="77" fill="var(--sky-deep)" />
-              <rect x="31" y="367" width="12" height="9" fill="var(--sky-deep)" />
-              <rect x="31" y="377" width="17" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="31" y="386" width="17" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="55" y="351" width="45" height="99" fill="var(--sky-deep)" />
-              <rect x="59" y="345" width="32" height="9" fill="var(--sky-deep)" />
-              <rect x="59" y="355" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="59" y="364" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="59" y="373" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="59" y="382" width="37" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="102" y="336" width="40" height="114" fill="var(--sky-deep)" />
-              <rect x="106" y="330" width="27" height="9" fill="var(--sky-deep)" />
-              <rect x="106" y="340" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="106" y="349" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="106" y="358" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="106" y="367" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="106" y="376" width="32" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="149" y="352" width="46" height="98" fill="var(--sky-deep)" />
-              <rect x="153" y="346" width="33" height="9" fill="var(--sky-deep)" />
-              <rect x="153" y="356" width="38" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="153" y="365" width="38" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="153" y="374" width="38" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="198" y="332" width="35" height="118" fill="var(--sky-deep)" />
-              <rect x="202" y="326" width="22" height="9" fill="var(--sky-deep)" />
-              <rect x="202" y="345" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="202" y="354" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="202" y="372" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="202" y="381" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="238" y="320" width="15" height="130" fill="var(--sky-deep)" />
-              <rect x="242" y="314" width="2" height="9" fill="var(--sky-deep)" />
-              <rect x="242" y="324" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="242" y="333" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="242" y="342" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="242" y="351" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="242" y="360" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="242" y="378" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="242" y="387" width="7" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="260" y="366" width="22" height="84" fill="var(--sky-deep)" />
-              <rect x="264" y="360" width="9" height="9" fill="var(--sky-deep)" />
-              <rect x="264" y="370" width="14" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="264" y="388" width="14" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="284" y="321" width="28" height="129" fill="var(--sky-deep)" />
-              <rect x="288" y="315" width="15" height="9" fill="var(--sky-deep)" />
-              <rect x="288" y="325" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="288" y="334" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="288" y="352" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="288" y="361" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="288" y="379" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="314" y="324" width="42" height="126" fill="var(--sky-deep)" />
-              <rect x="318" y="318" width="29" height="9" fill="var(--sky-deep)" />
-              <rect x="318" y="328" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="318" y="337" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="318" y="355" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="318" y="364" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="318" y="382" width="34" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="359" y="355" width="48" height="95" fill="var(--sky-deep)" />
-              <rect x="363" y="349" width="35" height="9" fill="var(--sky-deep)" />
-              <rect x="363" y="359" width="40" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="363" y="377" width="40" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="413" y="336" width="35" height="114" fill="var(--sky-deep)" />
-              <rect x="417" y="330" width="22" height="9" fill="var(--sky-deep)" />
-              <rect x="417" y="340" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="417" y="358" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="417" y="367" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="417" y="376" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="452" y="340" width="28" height="110" fill="var(--sky-deep)" />
-              <rect x="456" y="334" width="15" height="9" fill="var(--sky-deep)" />
-              <rect x="456" y="344" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="456" y="353" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="456" y="362" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="456" y="371" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="456" y="380" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="456" y="389" width="20" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="486" y="374" width="20" height="76" fill="var(--sky-deep)" />
-              <rect x="490" y="368" width="7" height="9" fill="var(--sky-deep)" />
-              <rect x="490" y="378" width="12" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="490" y="387" width="12" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="512" y="319" width="32" height="131" fill="var(--sky-deep)" />
-              <rect x="516" y="313" width="19" height="9" fill="var(--sky-deep)" />
-              <rect x="516" y="341" width="24" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="516" y="350" width="24" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="516" y="359" width="24" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="516" y="368" width="24" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="516" y="377" width="24" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="516" y="386" width="24" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="551" y="338" width="26" height="112" fill="var(--sky-deep)" />
-              <rect x="555" y="332" width="13" height="9" fill="var(--sky-deep)" />
-              <rect x="555" y="342" width="18" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="555" y="351" width="18" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="555" y="360" width="18" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="555" y="369" width="18" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="555" y="378" width="18" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="583" y="358" width="22" height="92" fill="var(--sky-deep)" />
-              <rect x="587" y="352" width="9" height="9" fill="var(--sky-deep)" />
-              <rect x="587" y="362" width="14" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="587" y="380" width="14" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="587" y="389" width="14" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="613" y="333" width="35" height="117" fill="var(--sky-deep)" />
-              <rect x="617" y="327" width="22" height="9" fill="var(--sky-deep)" />
-              <rect x="617" y="337" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="617" y="355" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="617" y="364" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="617" y="373" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="617" y="382" width="27" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="655" y="350" width="20" height="100" fill="var(--sky-deep)" />
-              <rect x="659" y="344" width="7" height="9" fill="var(--sky-deep)" />
-              <rect x="659" y="354" width="12" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="659" y="363" width="12" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="659" y="372" width="12" height="2" fill="var(--sky-light)" opacity=".24" />
-              <rect x="659" y="381" width="12" height="2" fill="var(--sky-light)" opacity=".24" />
-              <circle cx="312" cy="345" r="20" fill="var(--sky-near)" />
-              <circle cx="358" cy="345" r="8" fill="var(--sky-near)" />
-              <circle cx="641" cy="363" r="19" fill="var(--sky-near)" />
-              <circle cx="464" cy="360" r="15" fill="var(--sky-near)" />
-              <circle cx="464" cy="355" r="13" fill="var(--sky-near)" />
-              <circle cx="194" cy="359" r="16" fill="var(--sky-near)" />
-              <circle cx="132" cy="348" r="10" fill="var(--sky-near)" />
-              <circle cx="479" cy="373" r="12" fill="var(--sky-near)" />
-              <circle cx="249" cy="362" r="18" fill="var(--sky-near)" />
-              <circle cx="47" cy="361" r="15" fill="var(--sky-near)" />
-              <circle cx="671" cy="346" r="12" fill="var(--sky-near)" />
-              <circle cx="375" cy="370" r="20" fill="var(--sky-near)" />
-              <circle cx="568" cy="355" r="15" fill="var(--sky-near)" />
-              <circle cx="333" cy="345" r="8" fill="var(--sky-near)" />
-              <circle cx="245" cy="362" r="17" fill="var(--sky-near)" />
-              <circle cx="187" cy="355" r="14" fill="var(--sky-near)" />
-              <circle cx="545" cy="347" r="12" fill="var(--sky-near)" />
-              <circle cx="629" cy="367" r="11" fill="var(--sky-near)" />
-              <circle cx="442" cy="366" r="9" fill="var(--sky-near)" />
-              <circle cx="534" cy="348" r="22" fill="var(--sky-near)" />
-              <circle cx="265" cy="362" r="20" fill="var(--sky-near)" />
-              <circle cx="503" cy="367" r="14" fill="var(--sky-near)" />
-              <circle cx="169" cy="351" r="15" fill="var(--sky-near)" />
-              <circle cx="568" cy="357" r="11" fill="var(--sky-near)" />
-              <circle cx="441" cy="358" r="11" fill="var(--sky-near)" />
-              <circle cx="140" cy="347" r="21" fill="var(--sky-near)" />
-              <circle cx="626" cy="365" r="15" fill="var(--sky-near)" />
-              <circle cx="199" cy="368" r="13" fill="var(--sky-near)" />
-              <circle cx="439" cy="373" r="21" fill="var(--sky-near)" />
-              <circle cx="18" cy="348" r="20" fill="var(--sky-near)" />
-              <circle cx="253" cy="349" r="8" fill="var(--sky-near)" />
-              <circle cx="229" cy="354" r="9" fill="var(--sky-near)" />
-              <circle cx="636" cy="352" r="22" fill="var(--sky-near)" />
-              <circle cx="516" cy="354" r="12" fill="var(--sky-near)" />
-              <circle cx="31" cy="372" r="9" fill="var(--sky-near)" />
-              <circle cx="461" cy="346" r="12" fill="var(--sky-near)" />
-              <circle cx="645" cy="371" r="17" fill="var(--sky-near)" />
-              <circle cx="436" cy="361" r="11" fill="var(--sky-near)" />
-              <circle cx="646" cy="354" r="15" fill="var(--sky-near)" />
-              <circle cx="169" cy="349" r="22" fill="var(--sky-near)" />
-              <circle cx="390" cy="369" r="18" fill="var(--sky-near)" />
-              <circle cx="670" cy="357" r="22" fill="var(--sky-near)" />
-              <circle cx="340" cy="359" r="22" fill="var(--sky-near)" />
-              <circle cx="428" cy="368" r="17" fill="var(--sky-near)" />
-              <circle cx="70" cy="362" r="9" fill="var(--sky-near)" />
-              <circle cx="466" cy="371" r="18" fill="var(--sky-near)" />
-              <circle cx="54" cy="363" r="9" fill="var(--sky-near)" />
-              <circle cx="409" cy="373" r="9" fill="var(--sky-near)" />
-              <circle cx="563" cy="351" r="22" fill="var(--sky-near)" />
-              <circle cx="232" cy="368" r="18" fill="var(--sky-near)" />
-              <circle cx="530" cy="372" r="12" fill="var(--sky-near)" />
-              <circle cx="445" cy="349" r="9" fill="var(--sky-near)" />
-              <circle cx="639" cy="357" r="15" fill="var(--sky-near)" />
-              <circle cx="579" cy="368" r="8" fill="var(--sky-near)" />
-              <circle cx="130" cy="357" r="15" fill="var(--sky-near)" />
-              <circle cx="362" cy="345" r="14" fill="var(--sky-near)" />
-              <circle cx="75" cy="351" r="10" fill="var(--sky-near)" />
-              <rect x="0" y="357" width="670" height="32" fill="var(--sky-near)" />
-              <rect x="0" y="378" width="660" height="52" fill="var(--sky-side)" />
-              <rect x="80" y="395" width="63" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="-17" y="412" width="63" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="618" y="422" width="77" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="545" y="408" width="79" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="431" y="387" width="54" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="549" y="403" width="19" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="513" y="424" width="75" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="259" y="405" width="84" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="613" y="414" width="68" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="574" y="425" width="82" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="104" y="390" width="66" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="504" y="425" width="38" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="309" y="415" width="44" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="168" y="386" width="39" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="315" y="387" width="42" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="175" y="404" width="75" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="176" y="411" width="67" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="631" y="409" width="17" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="326" y="412" width="13" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="120" y="425" width="40" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="145" y="400" width="18" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="452" y="396" width="32" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="575" y="412" width="52" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="455" y="403" width="58" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="168" y="411" width="26" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="176" y="392" width="14" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="105" y="415" width="35" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="430" y="410" width="19" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="531" y="419" width="57" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="15" y="419" width="15" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="539" y="386" width="78" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="346" y="404" width="47" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="169" y="404" width="19" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="331" y="394" width="84" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="464" y="393" width="42" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="622" y="389" width="44" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="34" y="391" width="28" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="163" y="408" width="29" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="94" y="392" width="35" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="619" y="410" width="73" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="290" y="414" width="35" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="140" y="391" width="69" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="241" y="402" width="52" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="199" y="415" width="60" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="374" y="413" width="56" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="289" y="409" width="58" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="384" y="395" width="60" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="86" y="407" width="85" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="389" y="411" width="29" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="31" y="398" width="37" height="2" fill="var(--sky-light)" opacity=".6" />
-              <rect x="149" y="393" width="77" height="2" fill="var(--sky-light)" opacity=".6" />
-              <g
-                class="postmark"
-                transform="translate(576 65) rotate(14)"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <circle r="40" />
-                <circle r="34" stroke-dasharray="3 4" />
-                <path
-                  fill="currentColor"
-                  stroke="none"
-                  d="m0-25 5 10 5-3-2 15 10-9 1 5 7-1-3 8 4 2-14 10 2 5-14-2v9h-2v-9l-14 2 2-5-14-10 4-2-3-8 7 1 1-5 10 9-2-15 5 3Z"
-                />
-                <path
-                  d="M38-14C60-29 68 2 91-12m-51 8c23-14 30 17 54 3M40 6c21-14 30 17 55 3M37 16c23-14 31 17 59 3"
-                />
-              </g>
-            </svg>
+            <img
+              alt="A red cardinal carries an envelope over the river in Mississauga."
+              data-timed
+              height="1024"
+              src="assets/arcade/post-day.webp"
+              width="1536"
+            />
             <figcaption><span>Mississauga, Ontario</span><time data-time></time></figcaption>
           </figure>
         </section>
@@ -1061,118 +186,118 @@
           <div class="addresses">
             <a class="line" href="https://www.linkedin.com/in/daniel-sultan" id="linkedin"
               ><span class="emblem"
-                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+                ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                   <path
-                    fill-rule="evenodd"
                     d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
-                  /></svg
+                    fill-rule="evenodd"
+                  ></path></svg
               ></span>
               <div>
                 <h3>LinkedIn</h3>
                 <p>Work and updates</p>
               </div>
               <svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
             ></a>
             <a class="line" href="https://github.com/itsdanielsultan" id="github"
               ><span class="emblem"
-                ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                   <path
                     d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                  /></svg
+                  ></path></svg
               ></span>
               <div>
                 <h3>GitHub</h3>
                 <p>Code and contributions</p>
               </div>
               <svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
             ></a>
             <a class="line" href="https://medium.com/@itsdanielsultan" id="writing"
               ><span class="emblem"
-                ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                   <path
                     d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
-                  /></svg
+                  ></path></svg
               ></span>
               <div>
                 <h3>Medium</h3>
                 <p>Writing and project stories</p>
               </div>
               <svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
             ></a>
             <a class="line" href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213f" id="resume"
               ><span class="emblem"
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
                   <path
                     d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
-                  />
-                  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
-                  <path d="M10 9H8" />
-                  <path d="M16 13H8" />
-                  <path d="M16 17H8" /></svg
+                  ></path>
+                  <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                  <path d="M10 9H8"></path>
+                  <path d="M16 13H8"></path>
+                  <path d="M16 17H8"></path></svg
               ></span>
               <div>
                 <h3>Résumé</h3>
                 <p>One-page PDF</p>
               </div>
               <svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
             ></a>
           </div>
         </section>
@@ -1185,113 +310,114 @@
           <nav aria-label="More links">
             <a href="portfolio.html"
               ><svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <rect width="18" height="18" x="3" y="3" rx="2" />
-                <path d="M3 9h18" />
-                <path d="M9 21V9" /></svg
+                <rect height="18" rx="2" width="18" x="3" y="3"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path></svg
               >Projects</a
             ><a href="history.html"
               ><svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="M12 12h.01" />
-                <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                <path d="M22 13a18.15 18.15 0 0 1-20 0" />
-                <rect width="20" height="14" x="2" y="6" rx="2" /></svg
+                <path d="M12 12h.01"></path>
+                <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                <path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+                <rect height="14" rx="2" width="20" x="2" y="6"></rect></svg
               >Experience</a
             ><a href="about.html"
               ><svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <circle cx="12" cy="8" r="5" />
-                <path d="M20 21a8 8 0 0 0-16 0" /></svg
+                <circle cx="12" cy="8" r="5"></circle>
+                <path d="M20 21a8 8 0 0 0-16 0"></path></svg
               >About</a
             >
           </nav>
         </div>
         <div class="tail">
-          <span>© 2026 Daniel Sultan</span><a href="proof.html">Credits</a
+          <span>© 2026 Daniel Sultan</span><a href="about.html">About</a><a href="album.html">Album</a
+          ><a href="proof.html">Credits</a
           ><a class="up" href="#top"
             >Back to top
             <svg
-              class="icon"
               aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
+              class="icon"
               fill="none"
+              focusable="false"
               stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
               stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
             >
-              <path d="m5 12 7-7 7 7" />
-              <path d="M12 19V5" /></svg
+              <path d="m5 12 7-7 7 7"></path>
+              <path d="M12 19V5"></path></svg
           ></a>
         </div>
       </div>
     </footer>
-    <dialog class="finder" aria-label="Site search">
+    <dialog aria-label="Site search" class="finder">
       <div class="find-line">
         <svg
-          class="icon"
           aria-hidden="true"
-          focusable="false"
-          viewBox="0 0 24 24"
+          class="icon"
           fill="none"
+          focusable="false"
           stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linejoin="round"
           stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewBox="0 0 24 24"
         >
-          <path d="m21 21-4.34-4.34" />
-          <circle cx="11" cy="11" r="8" /></svg
+          <path d="m21 21-4.34-4.34"></path>
+          <circle cx="11" cy="11" r="8"></circle></svg
         ><input
-          type="search"
-          autocomplete="off"
-          spellcheck="false"
           aria-label="Search this site"
-          placeholder="Search projects, work and more"
+          autocomplete="off"
           autofocus
+          placeholder="Search projects, work and more"
+          spellcheck="false"
+          type="search"
         />
-        <button type="button" class="tool close" aria-label="Close search">
+        <button aria-label="Close search" class="tool close" type="button">
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
           </svg>
         </button>
       </div>

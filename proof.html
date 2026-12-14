@@ -1,150 +1,133 @@
 <!doctype html>
-<html lang="en-CA" id="top">
+
+<html id="top" lang="en-CA">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <title>Credits | Daniel Sultan</title>
     <meta
+      content="Attribution and licences for Future Mississauga, the 3D desk, typography, study guides and software."
       name="description"
-      content="Attribution and licences for Future Mississauga, the 3D desk, typography, study guides and software."
     />
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="canonical" href="https://danielsultan.ca/proof.html" />
-    <link rel="icon" href="assets/studio/d.svg?v=20261213n" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png?v=20261213n" />
-    <meta property="og:url" content="https://danielsultan.ca/proof.html" />
-    <meta property="og:title" content="Credits | Daniel Sultan" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Daniel Sultan" />
+    <meta content="#0a1739" name="theme-color" />
+    <link href="https://danielsultan.ca/proof.html" rel="canonical" />
+    <link href="assets/arcade/icon.png" rel="icon" type="image/png" />
+    <link href="assets/arcade/apple.png" rel="apple-touch-icon" />
+    <meta content="https://danielsultan.ca/proof.html" property="og:url" />
+    <meta content="Credits | Daniel Sultan" property="og:title" />
+    <meta content="website" property="og:type" />
+    <meta content="Daniel Sultan" property="og:site_name" />
     <meta
-      property="og:description"
       content="Attribution and licences for Future Mississauga, the 3D desk, typography, study guides and software."
+      property="og:description"
     />
-    <meta property="og:image" content="https://danielsultan.ca/assets/studio/cover-proof.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Daniel’s miniature city model." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/cover-proof.jpg" />
-    <meta name="twitter:image:alt" content="Daniel’s miniature city model." />
-    <link rel="preload" href="assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <meta content="https://danielsultan.ca/assets/arcade/share-proof.jpg" property="og:image" />
+    <meta content="image/jpeg" property="og:image:type" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta content="Daniel Sultan. Credits. An open notebook with a pencil drawing." property="og:image:alt" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="https://danielsultan.ca/assets/arcade/share-proof.jpg" name="twitter:image" />
+    <meta content="Daniel Sultan. Credits. An open notebook with a pencil drawing." name="twitter:image:alt" />
+    <link as="font" crossorigin href="assets/arcade/cardinal.woff2" rel="preload" type="font/woff2" />
+    <link as="font" crossorigin href="assets/studio/source-serif.woff2" rel="preload" type="font/woff2" />
     <script>
       document.documentElement.classList.add("js");
       try {
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213n" />
-    <script src="desk.js?v=20261213n" defer></script>
+    <link href="desk.css?v=a261213" rel="stylesheet" />
+    <link href="arcade.css?v=a261213" rel="stylesheet" />
+    <script defer src="desk.js?v=a261213"></script>
   </head>
-  <body class="interior">
+  <body class="interior route-proof">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
-      <a href="./" class="brand" aria-label="DS Daniel Sultan, home"
-        ><span class="monogram" aria-hidden="true">D<i>S</i></span> <span class="wordmark">Daniel Sultan</span></a
+    <header class="game-nav">
+      <a aria-label="Daniel Sultan, home" class="bird" href="./"
+        ><img alt="" class="sprite" decoding="async" src="assets/arcade/cardinal.svg" /><span
+          >Daniel Sultan</span
+        ></a
       >
-      <nav id="navigation" aria-label="Main">
-        <a href="portfolio.html">Projects</a><a href="history.html">Experience</a><a href="about.html">About</a
-        ><a href="contact.html">Contact</a>
+      <nav aria-label="Main" id="journey-menu">
+        <a href="./#beginning">Story</a><a href="portfolio.html">Projects</a><a href="history.html">Experience</a
+        ><a href="about.html">About</a><a href="contact.html">Contact</a
+        ><a class="drawer" href="album.html">Album</a>
       </nav>
-      <div class="tools">
+      <div class="nav-tools">
         <button
-          type="button"
+          aria-haspopup="dialog"
+          aria-label="Search this site"
           class="tool search"
           hidden
-          aria-label="Search this site"
-          aria-haspopup="dialog"
           title="Search"
+          type="button"
         >
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="m21 21-4.34-4.34" />
-            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.34-4.34"></path>
+            <circle cx="11" cy="11" r="8"></circle>
           </svg>
         </button>
-        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
+        <button aria-label="Switch to night" class="tool lighting" hidden title="Switch to night" type="button">
+          <svg aria-hidden="true" class="icon luna" fill="currentColor" viewBox="0 0 24 24">
             <path
-              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
-            /></svg
-          ><svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2" />
-            <path d="M12 20v2" />
-            <path d="m4.93 4.93 1.41 1.41" />
-            <path d="m17.66 17.66 1.41 1.41" />
-            <path d="M2 12h2" />
-            <path d="M20 12h2" />
-            <path d="m6.34 17.66-1.41 1.41" />
-            <path d="m19.07 4.93-1.41 1.41" />
-          </svg>
-        </button>
-        <button
-          type="button"
+              d="M9 1h7v3h-3v4h1v3h2v2h3v1h3v-1h2v4h-2v2h-2v2h-3v2H9v-1H6v-2H4v-2H2v-3H1V9h1V6h2V4h2V2h3Z"
+              fill="#091331"
+            ></path>
+            <path
+              d="M8 4h3v6h2v3h2v2h3v1h3v1h-2v2h-3v2h-6v-1H7v-2H5v-2H4v-2H3v-4h1V7h2V5h2Z"
+              fill="#fff8d8"
+            ></path></svg
+          ><svg aria-hidden="true" class="icon sol" fill="#ffdf5a" viewBox="0 0 24 24">
+            <path
+              d="M11 0h2v4h-2zM11 20h2v4h-2zM0 11h4v2H0zM20 11h4v2h-4zM3 3h3v3H3zM18 3h3v3h-3zM3 18h3v3H3zM18 18h3v3h-3zM9 6h6v1h2v2h1v6h-1v2h-2v1H9v-1H7v-2H6V9h1V7h2Z"
+            ></path>
+          </svg></button
+        ><button
+          aria-controls="journey-menu"
+          aria-expanded="false"
+          aria-label="Open menu"
           class="tool menu"
           hidden
-          aria-label="Open menu"
-          aria-controls="navigation"
-          aria-expanded="false"
+          type="button"
         >
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M4 5h16" />
-            <path d="M4 12h16" />
-            <path d="M4 19h16" /></svg
+            <path d="M4 5h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 19h16"></path></svg
           ><svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
           </svg>
         </button>
       </div>
@@ -153,9 +136,9 @@
       <div class="frame narrow">
         <header class="intro"><h1>Credits</h1></header>
         <div class="credits">
-          <span class="anchor" aria-hidden="true" id="project-sources"></span
-          ><span class="anchor" aria-hidden="true" id="future-proof"></span
-          ><span class="anchor" aria-hidden="true" id="future-proof-title"></span>
+          <span aria-hidden="true" class="anchor" id="project-sources"></span
+          ><span aria-hidden="true" class="anchor" id="future-proof"></span
+          ><span aria-hidden="true" class="anchor" id="future-proof-title"></span>
           <section id="city-sources">
             <h2>Future Mississauga</h2>
             <p>
@@ -184,59 +167,65 @@
               <a class="ln" href="https://futuremississauga.com/sources.html"
                 ><span>Atlas sources</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M7 7h10v10" />
-                  <path d="M7 17 17 7" /></svg></a
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg></a
               ><a class="ln" href="https://futuremississauga.com/licenses/CREDITS.md"
                 ><span>Full model credits</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M7 7h10v10" />
-                  <path d="M7 17 17 7" /></svg
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
               ></a>
             </div>
           </section>
-          <span class="anchor" aria-hidden="true" id="905hub"></span
-          ><span class="anchor" aria-hidden="true" id="recognition"></span
-          ><span class="anchor" aria-hidden="true" id="media-title"></span
-          ><span class="anchor" aria-hidden="true" id="media"></span>
+          <span aria-hidden="true" class="anchor" id="905hub"></span
+          ><span aria-hidden="true" class="anchor" id="recognition"></span
+          ><span aria-hidden="true" class="anchor" id="media-title"></span
+          ><span aria-hidden="true" class="anchor" id="media"></span>
           <section id="studio">
-            <h2>The desk and typography</h2>
+            <h2>Illustrations, desk and type</h2>
             <p>
-              The desk and the miniature city were built in Blender with Python. The laptop displays Future
-              Mississauga and my app icons.
+              The images started as AI-assisted illustrations based on my memories, photographs, sketches and 3D
+              work. The first chapters are reconstructions. The character, lettering and cardinal are pixel
+              drawings made with code.
             </p>
             <p>
-              Type set in <a href="assets/studio/newsreader-LICENSE.txt">Newsreader</a> and
+              The original desk and rotating city miniature were built in Blender with Python. The arcade desk is
+              an illustration based on that model.
+            </p>
+            <p>
+              Type set in <a href="assets/arcade/cardinal-license.txt">Cardinal Steps</a>,
+              <a href="assets/studio/newsreader-LICENSE.txt">Newsreader</a> and
               <a href="assets/studio/source-serif-license.txt">Source Serif 4</a>. Interface symbols from
               <a href="assets/studio/lucide-static-LICENSE.txt">Lucide</a>,
               <a href="assets/studio/simple-icons-LICENSE.txt">Simple Icons</a> and
               <a href="assets/studio/flag-icons-LICENSE.txt">flag-icons</a>. Product, school and employer marks
-              belong to their owners.
+              belong to their owners. Cardinal Steps is a pixel version of Source Serif 4 made for this site.
             </p>
           </section>
-          <span class="anchor" aria-hidden="true" id="learning-proof"></span
-          ><span class="anchor" aria-hidden="true" id="cire-proof"></span
-          ><span class="anchor" aria-hidden="true" id="ifc-proof"></span
-          ><span class="anchor" aria-hidden="true" id="open-source"></span>
+          <span aria-hidden="true" class="anchor" id="learning-proof"></span
+          ><span aria-hidden="true" class="anchor" id="cire-proof"></span
+          ><span aria-hidden="true" class="anchor" id="ifc-proof"></span
+          ><span aria-hidden="true" class="anchor" id="open-source"></span>
           <section id="learning-sources">
             <h2>Study materials</h2>
             <p>
@@ -247,38 +236,38 @@
               <a class="ln" href="https://github.com/itsdanielsultan/Daniel-CIRE"
                 ><span>CIRE source code</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M7 7h10v10" />
-                  <path d="M7 17 17 7" /></svg></a
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg></a
               ><a class="ln" href="https://github.com/itsdanielsultan/IFC-Prep"
                 ><span>IFC Prep source code</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M7 7h10v10" />
-                  <path d="M7 17 17 7" /></svg
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
               ></a>
             </div>
           </section>
-          <span class="anchor" aria-hidden="true" id="testing"></span
-          ><span class="anchor" aria-hidden="true" id="feedback"></span>
+          <span aria-hidden="true" class="anchor" id="testing"></span
+          ><span aria-hidden="true" class="anchor" id="feedback"></span>
           <section id="raycast">
             <h2>Mac software</h2>
             <p>
@@ -291,35 +280,35 @@
               <a class="ln" href="software.html#raycast"
                 ><span>Store links</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" /></svg></a
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path></svg></a
               ><a
                 class="ln"
                 href="https://github.com/raycast/extensions/pulls?q=is%3Apr+is%3Amerged+author%3Aitsdanielsultan"
                 ><span>Merged contributions</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M7 7h10v10" />
-                  <path d="M7 17 17 7" /></svg
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
               ></a>
             </div>
           </section>
@@ -349,116 +338,117 @@
           <nav aria-label="More links">
             <a class="direct-mail" href="mailto:thedanielsultan@gmail.com"
               ><svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-                <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                <rect height="16" rx="2" width="20" x="2" y="4"></rect></svg
               >Email</a
             ><noscript
               ><a href="contact.html#contact"
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-                  <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                  <rect height="16" rx="2" width="20" x="2" y="4"></rect></svg
                 >Email</a
               ></noscript
             ><a href="https://www.linkedin.com/in/daniel-sultan"
-              ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                 <path
-                  fill-rule="evenodd"
                   d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
-                /></svg
+                  fill-rule="evenodd"
+                ></path></svg
               >LinkedIn</a
             ><a href="https://github.com/itsdanielsultan"
-              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                 <path
                   d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                /></svg
+                ></path></svg
               >GitHub</a
             ><a href="https://medium.com/@itsdanielsultan"
-              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                 <path
                   d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
-                /></svg
+                ></path></svg
               >Medium</a
             >
           </nav>
         </div>
         <div class="tail">
-          <span>© 2026 Daniel Sultan</span><a href="proof.html">Credits</a
+          <span>© 2026 Daniel Sultan</span><a href="about.html">About</a><a href="album.html">Album</a
+          ><a href="proof.html">Credits</a
           ><a class="up" href="#top"
             >Back to top
             <svg
-              class="icon"
               aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
+              class="icon"
               fill="none"
+              focusable="false"
               stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
               stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
             >
-              <path d="m5 12 7-7 7 7" />
-              <path d="M12 19V5" /></svg
+              <path d="m5 12 7-7 7 7"></path>
+              <path d="M12 19V5"></path></svg
           ></a>
         </div>
       </div>
     </footer>
-    <dialog class="finder" aria-label="Site search">
+    <dialog aria-label="Site search" class="finder">
       <div class="find-line">
         <svg
-          class="icon"
           aria-hidden="true"
-          focusable="false"
-          viewBox="0 0 24 24"
+          class="icon"
           fill="none"
+          focusable="false"
           stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linejoin="round"
           stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewBox="0 0 24 24"
         >
-          <path d="m21 21-4.34-4.34" />
-          <circle cx="11" cy="11" r="8" /></svg
+          <path d="m21 21-4.34-4.34"></path>
+          <circle cx="11" cy="11" r="8"></circle></svg
         ><input
-          type="search"
-          autocomplete="off"
-          spellcheck="false"
           aria-label="Search this site"
-          placeholder="Search projects, work and more"
+          autocomplete="off"
           autofocus
+          placeholder="Search projects, work and more"
+          spellcheck="false"
+          type="search"
         />
-        <button type="button" class="tool close" aria-label="Close search">
+        <button aria-label="Close search" class="tool close" type="button">
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
           </svg>
         </button>
       </div>

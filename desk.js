@@ -11,7 +11,7 @@ function applyLight(value) {
   const label = dark ? "Switch to day" : "Switch to night";
   lighting.title = label;
   lighting.setAttribute("aria-label", label);
-  color.content = dark ? "#091427" : "#ffffff";
+  color.content = home && !root.classList.contains("in-story") && !dark ? "#1395fb" : "#0b1637";
   updatePictures(value, all("[data-timed]"));
   document.dispatchEvent(new CustomEvent("sitecolor", { detail: value }));
 }
@@ -20,7 +20,7 @@ function updatePictures(value, nodes) {
     for (const key of ["srcset", "src"]) {
       const attr = asset.getAttribute(key);
       if (attr) {
-        const next = attr.replace(/-(day|night)(?=-sm\.webp|\.webp)/g, "-" + value);
+        const next = attr.replace(/-(day|night)(?=-sm\.webp|\.webp|\.svg)/g, "-" + value);
         if (attr !== next) asset.setAttribute(key, next);
       }
     }
@@ -42,8 +42,8 @@ window.addEventListener("pageshow", (e) => {
     } catch {}
 });
 const menu = $(".menu"),
-  nav = $("#navigation");
-const small = matchMedia("(max-width:680px)");
+  nav = $("#journey-menu");
+const small = matchMedia("(max-width:840px)");
 function showMenu(open = false) {
   menu.hidden = false;
   menu.setAttribute("aria-expanded", String(open));
@@ -61,7 +61,7 @@ document.addEventListener("click", (ev) => {
   if (nav.classList.contains("open") && !ev.target.closest(".menu")) showMenu();
 });
 document.addEventListener("focusin", (ev) => {
-  if (nav.classList.contains("open") && !ev.target.closest("#navigation,.menu")) showMenu();
+  if (nav.classList.contains("open") && !ev.target.closest("#journey-menu,.menu")) showMenu();
 });
 document.addEventListener("keydown", (ev) => {
   if (ev.key === "Escape" && nav.classList.contains("open")) {
@@ -82,6 +82,8 @@ const search = $(".search"),
   results = $("nav", finder),
   input = $("input", finder);
 const pages = [
+  ["My story", "./#beginning", "arcade life school soccer creator childhood"],
+  ["Album", "album.html", "photographs memories illustrations photos pictures"],
   ["Projects", "portfolio.html", "all gallery"],
   ["Explore my desk", "./#desk", "objects blender 3d illustrated table"],
   [
@@ -101,6 +103,7 @@ const pages = [
   ["Contact", "contact.html", "email linkedin github message"],
   ["Résumé", "assets/Daniel-Sultan-Public-Resume.pdf?v=20261213f", "pdf resume cv"],
   ["Raycast extensions", "software.html#raycast", "mac developer launcher desktop commands"],
+  ["Electromagnetic crane", "portfolio.html#crane", "electromagnet coil washers physics"],
   ["Synapse", "synapse.html", "physical game memory play board tiles"],
   ["Erindale Community Centre", "portfolio.html#erindale", "model fusion floor design centre"],
   ["Regulation Change Desk", "portfolio.html#regulation-change-desk", "study software prototype changes finance"],
@@ -220,6 +223,16 @@ if (cup) {
 }
 if (home) {
   const legacy = {
+    "#td": "history.html#td",
+    "#bmo": "history.html#bmo",
+    "#neo-financial": "history.html#neo-financial",
+    "#experience": "history.html",
+    "#work": "portfolio.html",
+    "#story": "./#beginning",
+    "#album": "album.html",
+    "#select-city": "./#desk",
+    "#select-software": "./#desk",
+    "#select-learning": "./#desk",
     "#project-city": "future-mississauga.html",
     "#project-learning": "cire.html",
     "#project-software": "software.html",
@@ -288,9 +301,9 @@ if (viewer && typeof viewer.showModal === "function") {
     };
     photo.onerror = () => {
       photo.classList.remove("pending");
-      caption.textContent = "The photo could not be loaded. Try the link again.";
+      caption.textContent = "This image could not be loaded. Try the link again.";
     };
-    photo.alt = desc;
+    photo.alt = items[current][2] || desc;
     photo.src = src;
     caption.textContent = desc;
     counter.textContent = items.length > 1 ? current + 1 + " of " + items.length : "";
@@ -301,12 +314,14 @@ if (viewer && typeof viewer.showModal === "function") {
       i.src = following[0];
     }
   };
-  for (const el of all("[data-gallery]")) {
+  for (const el of all("[data-gallery], [data-album]")) {
     el.setAttribute("aria-haspopup", "dialog");
     el.addEventListener("click", (event) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       event.preventDefault();
-      items = JSON.parse(el.dataset.gallery);
+      items = el.hasAttribute("data-album")
+        ? all("[data-album]").map((a) => [a.href, a.dataset.album, a.querySelector("img").alt])
+        : JSON.parse(el.dataset.gallery);
       $("#viewer-title", viewer).textContent = el.dataset.title;
       move(Number(el.dataset.initial) || 0);
       viewer.showModal();
@@ -789,25 +804,6 @@ if (localTime) {
   showTime();
   setInterval(showTime, 30000);
 }
-const prints = $(".portraits");
-if (prints) {
-  const items = all("figure", prints),
-    button = $(".swap-photo", prints);
-  let n = 0;
-  function flip() {
-    items[n].setAttribute("aria-hidden", "true");
-    items[n].classList.remove("current");
-    n = (n + 1) % items.length;
-    items[n].removeAttribute("aria-hidden");
-    items[n].classList.add("current");
-    $("[role=status]", prints).textContent = n + 1 + " of " + items.length + ". " + $("img", items[n]).alt;
-  }
-  items[0].classList.add("current");
-  items[1].setAttribute("aria-hidden", "true");
-  items[1].hidden = false;
-  button.hidden = false;
-  button.onclick = flip;
-}
 const panorama = $(".panorama");
 if (panorama) {
   const eras = all("[data-era]", panorama);
@@ -820,18 +816,4 @@ if (panorama) {
   };
   for (const b of eras) b.onclick = () => choose(b.dataset.era);
   $(".era-switch", panorama).hidden = false;
-}
-if (home) {
-  function navigateDesk() {
-    if (/^#select-(city|learning|software)$/.test(location.hash)) history.replaceState(null, "", "#desk");
-    const exact = location.hash === "#desk";
-    if (!exact && location.hash !== "#main") return;
-    const tgt = exact ? $("#desk") : $("#main");
-    requestAnimationFrame(() => {
-      tgt.focus({ preventScroll: true });
-      if (exact || location.hash === "#main") window.scrollTo(0, 0);
-    });
-  }
-  addEventListener("hashchange", navigateDesk);
-  if (location.hash !== "#main") navigateDesk();
 }

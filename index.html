@@ -1,52 +1,63 @@
 <!doctype html>
-<html lang="en-CA" id="top">
+
+<html id="top" lang="en-CA">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <title>Daniel Sultan | Mississauga, Ontario</title>
     <meta
+      content="I’m Daniel Sultan. Follow my story from learning at home to personal banking at TD, building Mac apps and modelling Mississauga in 3D."
       name="description"
-      content="Personal banking at TD, Future Mississauga, Mac apps and two free finance study guides. See my work, read my writing or get in touch."
     />
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="canonical" href="https://danielsultan.ca/" />
-    <link rel="icon" href="assets/studio/d.svg?v=20261213n" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/studio/apple-touch.png?v=20261213n" />
-    <meta property="og:url" content="https://danielsultan.ca/" />
-    <meta property="og:title" content="Daniel Sultan | Mississauga, Ontario" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Daniel Sultan" />
+    <meta content="#1595fa" name="theme-color" />
+    <link href="https://danielsultan.ca/" rel="canonical" />
+    <link href="assets/arcade/icon.png" rel="icon" type="image/png" />
+    <link href="assets/arcade/apple.png" rel="apple-touch-icon" />
+    <meta content="https://danielsultan.ca/" property="og:url" />
+    <meta content="Daniel Sultan | Mississauga, Ontario" property="og:title" />
+    <meta content="website" property="og:type" />
+    <meta content="Daniel Sultan" property="og:site_name" />
     <meta
+      content="I’m Daniel Sultan. Follow my story from learning at home to personal banking at TD, building Mac apps and modelling Mississauga in 3D."
       property="og:description"
-      content="Personal banking at TD, Future Mississauga, Mac apps and two free finance study guides. See my work, read my writing or get in touch."
     />
-    <meta property="og:image" content="https://danielsultan.ca/assets/studio/pixel-card-index.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Pixel portrait of Daniel Sultan." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://danielsultan.ca/assets/studio/pixel-card-index.jpg" />
-    <meta name="twitter:image:alt" content="Pixel portrait of Daniel Sultan." />
-    <link rel="preload" href="assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/studio/source-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <meta content="https://danielsultan.ca/assets/arcade/share-index.jpg" property="og:image" />
+    <meta content="image/jpeg" property="og:image:type" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta
+      content="Daniel Sultan. Daniel with a red cardinal above the Credit River and the Mississauga skyline."
+      property="og:image:alt"
+    />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="https://danielsultan.ca/assets/arcade/share-index.jpg" name="twitter:image" />
+    <meta
+      content="Daniel Sultan. Daniel with a red cardinal above the Credit River and the Mississauga skyline."
+      name="twitter:image:alt"
+    />
+    <link as="font" crossorigin href="assets/arcade/cardinal.woff2" rel="preload" type="font/woff2" />
+    <link as="font" crossorigin href="assets/studio/source-serif.woff2" rel="preload" type="font/woff2" />
     <script>
       document.documentElement.classList.add("js");
       try {
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link rel="stylesheet" href="desk.css?v=20261213n" />
-    <script src="desk.js?v=20261213n" defer></script>
+    <link href="desk.css?v=a261213" rel="stylesheet" />
+    <link href="arcade.css?v=a261213" rel="stylesheet" />
+    <script defer src="desk.js?v=a261213"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Daniel Sultan",
         "url": "https://danielsultan.ca/",
-        "image": "https://danielsultan.ca/assets/studio/pixel-maple.png",
+        "image": "https://danielsultan.ca/assets/arcade/share-index.jpg",
         "jobTitle": "Personal Banking Associate",
-        "worksFor": { "@type": "Organization", "name": "TD" },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "TD"
+        },
         "sameAs": [
           "https://www.linkedin.com/in/daniel-sultan",
           "https://github.com/itsdanielsultan",
@@ -54,1003 +65,1138 @@
         ]
       }
     </script>
+    <script defer src="journey.js?v=a261213"></script>
   </head>
-  <body class="home">
+  <body class="home route-index">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
-      <div class="signature">
-        <a href="./" class="brand" aria-label="DS Daniel Sultan, home"
-          ><span class="monogram" aria-hidden="true">D<i>S</i></span></a
-        ><span class="where"><span>Mississauga, ON</span><time data-time></time></span>
-      </div>
-      <nav id="navigation" aria-label="Main">
-        <a href="portfolio.html">Projects</a><a href="history.html">Experience</a><a href="about.html">About</a
-        ><a href="contact.html">Contact</a>
+    <header class="game-nav">
+      <a aria-label="Daniel Sultan, home" class="bird" href="#top"
+        ><img alt="" class="sprite" decoding="async" src="assets/arcade/cardinal.svg" /><span
+          >Daniel Sultan</span
+        ></a
+      >
+      <nav aria-label="Main" id="journey-menu">
+        <a href="#beginning">Story</a><a href="portfolio.html">Projects</a><a href="history.html">Experience</a
+        ><a href="contact.html">Contact</a><a class="drawer" href="#desk">Desk</a
+        ><a class="drawer" href="about.html">About</a><a class="drawer" href="album.html">Album</a>
       </nav>
-      <div class="tools">
-        <button
-          type="button"
-          class="tool search"
-          hidden
-          aria-label="Search this site"
-          aria-haspopup="dialog"
-          title="Search"
-        >
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <path d="m21 21-4.34-4.34" />
-            <circle cx="11" cy="11" r="8" />
-          </svg>
-        </button>
-        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
-          <svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
+      <div class="nav-tools">
+        <button aria-label="Switch to night" class="tool lighting" hidden title="Switch to night" type="button">
+          <svg aria-hidden="true" class="icon luna" fill="currentColor" viewBox="0 0 24 24">
             <path
-              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
-            /></svg
-          ><svg
-            class="icon"
-            aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-          >
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2" />
-            <path d="M12 20v2" />
-            <path d="m4.93 4.93 1.41 1.41" />
-            <path d="m17.66 17.66 1.41 1.41" />
-            <path d="M2 12h2" />
-            <path d="M20 12h2" />
-            <path d="m6.34 17.66-1.41 1.41" />
-            <path d="m19.07 4.93-1.41 1.41" />
-          </svg>
-        </button>
-        <button
+              d="M9 1h7v3h-3v4h1v3h2v2h3v1h3v-1h2v4h-2v2h-2v2h-3v2H9v-1H6v-2H4v-2H2v-3H1V9h1V6h2V4h2V2h3Z"
+              fill="#091331"
+            ></path>
+            <path
+              d="M8 4h3v6h2v3h2v2h3v1h3v1h-2v2h-3v2h-6v-1H7v-2H5v-2H4v-2H3v-4h1V7h2V5h2Z"
+              fill="#fff8d8"
+            ></path></svg
+          ><svg aria-hidden="true" class="icon sol" fill="#ffdf5a" viewBox="0 0 24 24">
+            <path
+              d="M11 0h2v4h-2zM11 20h2v4h-2zM0 11h4v2H0zM20 11h4v2h-4zM3 3h3v3H3zM18 3h3v3h-3zM3 18h3v3H3zM18 18h3v3h-3zM9 6h6v1h2v2h1v6h-1v2h-2v1H9v-1H7v-2H6V9h1V7h2Z"
+            ></path>
+          </svg></button
+        ><button
+          aria-haspopup="dialog"
+          aria-label="View full illustration"
+          class="tool expand-art"
+          hidden
+          title="View full illustration"
           type="button"
+        >
+          <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
+            <path d="M2 2H10V5H5V10H2ZM14 2H22V10H19V5H14ZM2 14H5V19H10V22H2ZM14 19H19V14H22V22H14Z"></path>
+          </svg></button
+        ><button
+          aria-controls="journey-menu"
+          aria-expanded="false"
+          aria-label="Open menu"
           class="tool menu"
           hidden
-          aria-label="Open menu"
-          aria-controls="navigation"
-          aria-expanded="false"
+          type="button"
         >
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M4 5h16" />
-            <path d="M4 12h16" />
-            <path d="M4 19h16" /></svg
+            <path d="M4 5h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 19h16"></path></svg
           ><svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
           </svg>
         </button>
       </div>
     </header>
     <main id="main" tabindex="-1">
-      <div class="home-lead frame">
-        <section class="identity">
-          <div class="intro-copy">
-            <h1>Daniel <i>Sultan</i></h1>
+      <div class="journey">
+        <section aria-labelledby="your-name" class="title-screen">
+          <div class="opening">
+            <h1 id="your-name">
+              <span class="visually-hidden">Daniel Sultan</span
+              ><img alt="" fetchpriority="high" height="642" src="assets/arcade/title.svg" width="1152" />
+            </h1>
             <p>
-              I work in personal banking at <a class="ink-link" href="history.html#td">TD</a>. I build
-              <a class="ink-link" href="software.html">Mac apps</a>,
-              <a class="ink-link" href="cire.html">finance study tools</a> and a
-              <a class="ink-link" href="future-mississauga.html">3D model of Mississauga</a>.
+              Personal banking at <a href="history.html#td">TD</a>.<br />Creator of
+              <a href="future-mississauga.html">Future Mississauga</a>.
             </p>
-            <div class="person-links">
-              <a href="contact.html" class="inline-action primary"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-                  <rect x="2" y="4" width="20" height="16" rx="2" /></svg
-                ><span>Get in touch</span></a
-              ><a href="https://www.linkedin.com/in/daniel-sultan" class="inline-action"
-                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
-                  <path
-                    fill-rule="evenodd"
-                    d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
-                  /></svg
-                ><span>LinkedIn</span></a
-              ><a href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213f" class="inline-action"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path
-                    d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
-                  />
-                  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
-                  <path d="M10 9H8" />
-                  <path d="M16 13H8" />
-                  <path d="M16 17H8" /></svg
-                ><span>Résumé</span></a
-              >
-            </div>
-          </div>
-          <div class="portraits">
-            <div class="prints">
-              <figure class="portrait-print">
-                <div>
-                  <img
-                    class="print"
-                    src="assets/studio/pixel-maple.png"
-                    width="476" height="629"
-                    alt="Pixel art of Daniel Sultan in front of a Canadian flag."
-                    decoding="async"
-                  />
-                </div>
-              </figure>
-              <figure class="portrait-print" hidden>
-                <div>
-                  <img
-                    class="print"
-                    src="assets/studio/pixel-timber.png"
-                    width="476" height="629"
-                    alt="Pixel art of Daniel smiling in a grey and white shirt."
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-              </figure>
-            </div>
-            <button
-              type="button"
-              class="swap-photo"
-              aria-label="Next portrait of Daniel"
-              hidden
-              title="Next portrait"
+            <a class="arc-btn play-story" href="#beginning"
+              ><span class="inset"
+                ><span class="face"
+                  ><svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
+                    <path d="M6 3h3v2h3v2h3v2h3v2h3v2h-3v2h-3v2h-3v2H9v2H6Z"></path></svg
+                  ><span>Start story</span></span
+                ></span
+              ></a
             >
-              <svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-                <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
-                <circle cx="13" cy="7" r="1" fill="currentColor" />
-                <rect x="8" y="2" width="14" height="14" rx="2" />
-              </svg></button
-            ><span role="status" class="visually-hidden"></span>
+          </div>
+          <div class="vista-frame">
+            <div class="world">
+              <picture class="backdrop">
+                <source data-timed media="(max-aspect-ratio: 7/10)" srcset="assets/arcade/portrait-day.webp" />
+                <source data-timed media="(max-aspect-ratio: 5/4)" srcset="assets/arcade/square-day.webp" />
+                <source
+                  data-timed
+                  media="(min-aspect-ratio: 15/8), (max-height: 480px) and (min-aspect-ratio: 3/2)"
+                  srcset="assets/arcade/panorama-day.webp"
+                />
+                <img
+                  alt="Daniel and a cardinal look across the river and railway bridge towards the Mississauga skyline."
+                  data-timed
+                  fetchpriority="high"
+                  height="496"
+                  src="assets/arcade/valley-day.webp"
+                  width="792"
+                />
+              </picture>
+              <div class="lookout">
+                <img
+                  alt=""
+                  class="daniel"
+                  data-timed
+                  fetchpriority="high"
+                  height="416"
+                  src="assets/arcade/daniel-day.svg"
+                  width="288"
+                />
+                <button
+                  aria-describedby="outfit-note"
+                  aria-label="Change Daniel’s jacket"
+                  class="outfit"
+                  hidden
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="coat day-cloth"
+                    focusable="false"
+                    shape-rendering="crispEdges"
+                    viewBox="0 0 72 104"
+                  >
+                    <path
+                      d="M39 35h6v1h-6ZM38 36h2v1h-2ZM36 37h2v1h-2ZM35 38h1v1h-1ZM34 39h1v1h-1ZM26 40h2v1h-2ZM27 41h1v1h-1ZM33 41h1v1h-1ZM46 41h4v1h-4ZM44 42h2v1h-2ZM48 42h3v1h-3ZM34 43h1v1h-1ZM43 43h2v1h-2ZM50 43h2v1h-2ZM42 44h2v1h-2ZM51 44h2v1h-2ZM31 45h1v1h-1ZM42 45h1v1h-1ZM51 45h3v1h-3ZM31 46h1v1h-1ZM41 46h2v1h-2ZM52 46h2v1h-2ZM26 47h1v1h-1ZM41 47h1v1h-1ZM46 47h2v1h-2ZM52 47h3v1h-3ZM31 48h1v1h-1ZM41 48h1v1h-1ZM44 48h2v1h-2ZM48 48h2v1h-2ZM53 48h2v1h-2ZM31 49h1v1h-1ZM50 49h2v1h-2ZM53 49h2v1h-2ZM31 50h1v1h-1ZM52 50h3v1h-3ZM25 51h1v1h-1ZM53 51h2v1h-2ZM18 52h1v1h-1ZM25 52h1v1h-1ZM41 52h1v1h-1ZM53 52h1v1h-1ZM19 53h1v1h-1ZM25 53h1v1h-1ZM32 53h1v1h-1ZM39 53h1v1h-1ZM41 53h1v1h-1ZM53 53h1v1h-1ZM19 54h3v1h-3ZM32 54h1v1h-1ZM39 54h2v1h-2ZM52 54h2v1h-2ZM20 55h2v1h-2ZM24 55h1v1h-1ZM32 55h1v1h-1ZM40 55h1v1h-1ZM42 55h1v1h-1ZM51 55h2v1h-2ZM21 56h1v1h-1ZM24 56h1v1h-1ZM32 56h1v1h-1ZM41 56h2v1h-2ZM44 56h8v1h-8ZM24 57h1v1h-1ZM32 57h1v1h-1ZM42 57h9v1h-9ZM24 58h1v1h-1ZM32 58h1v1h-1ZM37 58h1v1h-1ZM44 58h4v1h-4ZM38 59h2v1h-2ZM42 59h2v1h-2ZM40 60h2v1h-2ZM43 60h3v1h-3ZM43 61h3v1h-3ZM33 62h1v1h-1ZM44 62h3v1h-3ZM40 63h2v1h-2ZM45 63h2v1h-2ZM46 64h1v1h-1Z"
+                      style="fill: var(--thread-m)"
+                    ></path>
+                    <path
+                      d="M40 36h4v1h-4ZM26 37h1v1h-1ZM29 37h1v1h-1ZM38 37h1v1h-1ZM25 38h1v1h-1ZM27 38h3v1h-3ZM36 38h1v1h-1ZM26 39h4v1h-4ZM35 39h1v1h-1ZM28 40h2v1h-2ZM34 40h1v1h-1ZM36 40h1v1h-1ZM28 41h2v1h-2ZM35 41h1v1h-1ZM28 42h2v1h-2ZM33 42h3v1h-3ZM47 42h1v1h-1ZM29 43h1v1h-1ZM33 43h1v1h-1ZM45 43h2v1h-2ZM48 43h2v1h-2ZM44 44h1v1h-1ZM47 44h1v1h-1ZM50 44h1v1h-1ZM28 45h1v1h-1ZM45 45h6v1h-6ZM28 46h1v1h-1ZM43 46h9v1h-9ZM28 47h1v1h-1ZM43 47h3v1h-3ZM48 47h4v1h-4ZM27 48h1v1h-1ZM42 48h2v1h-2ZM46 48h2v1h-2ZM51 48h2v1h-2ZM27 49h1v1h-1ZM26 50h2v1h-2ZM45 50h2v1h-2ZM26 51h2v1h-2ZM44 51h1v1h-1ZM47 51h2v1h-2ZM26 52h1v1h-1ZM44 52h1v1h-1ZM49 52h1v1h-1ZM24 53h1v1h-1ZM26 53h1v1h-1ZM44 53h1v1h-1ZM50 53h1v1h-1ZM22 54h5v1h-5ZM43 54h1v1h-1ZM22 55h2v1h-2ZM25 55h2v1h-2ZM34 55h1v1h-1ZM22 56h2v1h-2ZM25 56h1v1h-1ZM34 56h1v1h-1ZM21 57h3v1h-3ZM25 57h1v1h-1ZM34 57h1v1h-1ZM21 58h3v1h-3ZM25 58h1v1h-1ZM35 58h1v1h-1ZM35 60h1v1h-1ZM37 61h4v1h-4ZM41 62h2v1h-2Z"
+                      style="fill: var(--thread-r)"
+                    ></path>
+                    <path
+                      d="M44 36h3v1h-3ZM46 42h1v1h-1ZM32 43h1v1h-1ZM33 44h2v1h-2ZM32 45h1v1h-1ZM43 45h1v1h-1ZM34 46h1v1h-1ZM42 47h1v1h-1ZM50 48h1v1h-1ZM41 49h1v1h-1ZM49 49h1v1h-1ZM52 49h1v1h-1ZM43 50h2v1h-2ZM47 50h2v1h-2ZM51 50h1v1h-1ZM43 51h1v1h-1ZM45 51h2v1h-2ZM49 51h2v1h-2ZM52 51h1v1h-1ZM32 52h1v1h-1ZM43 52h1v1h-1ZM45 52h4v1h-4ZM50 52h3v1h-3ZM43 53h1v1h-1ZM45 53h5v1h-5ZM51 53h2v1h-2ZM34 54h1v1h-1ZM42 54h1v1h-1ZM44 54h8v1h-8ZM35 55h4v1h-4ZM43 55h8v1h-8ZM35 56h4v1h-4ZM43 56h1v1h-1ZM35 57h5v1h-5ZM34 58h1v1h-1ZM36 58h1v1h-1ZM38 58h4v1h-4ZM36 59h2v1h-2ZM40 59h2v1h-2ZM34 60h1v1h-1ZM38 60h2v1h-2ZM42 60h1v1h-1ZM33 61h1v1h-1ZM36 61h1v1h-1ZM41 61h2v1h-2ZM36 62h5v1h-5ZM43 62h1v1h-1ZM42 63h3v1h-3Z"
+                      style="fill: var(--thread-d)"
+                    ></path>
+                    <path
+                      d="M27 37h2v1h-2ZM36 39h2v1h-2ZM35 40h1v1h-1ZM34 41h1v1h-1ZM47 43h1v1h-1ZM45 44h2v1h-2ZM48 44h2v1h-2ZM44 45h1v1h-1ZM41 50h1v1h-1ZM41 51h1v1h-1ZM40 52h1v1h-1ZM40 53h1v1h-1ZM34 59h2v1h-2ZM36 60h2v1h-2Z"
+                      style="fill: var(--thread-t)"
+                    ></path>
+                    <path
+                      d="M39 37h2v1h-2ZM26 38h1v1h-1ZM37 38h1v1h-1ZM25 39h1v1h-1Z"
+                      style="fill: var(--thread-p)"
+                    ></path>
+                    <path
+                      d="M42 49h7v1h-7ZM42 50h1v1h-1ZM49 50h2v1h-2ZM42 51h1v1h-1ZM51 51h1v1h-1ZM42 52h1v1h-1ZM42 53h1v1h-1ZM41 54h1v1h-1ZM41 55h1v1h-1ZM40 56h1v1h-1ZM34 62h2v1h-2ZM36 63h4v1h-4ZM40 64h6v1h-6Z"
+                      style="fill: var(--thread-v)"
+                    ></path></svg
+                  ><svg
+                    aria-hidden="true"
+                    class="coat night-cloth"
+                    focusable="false"
+                    shape-rendering="crispEdges"
+                    viewBox="0 0 72 104"
+                  >
+                    <path
+                      d="M39 35h6v1h-6ZM38 36h2v1h-2ZM36 37h2v1h-2ZM35 38h1v1h-1ZM34 39h1v1h-1ZM26 40h2v1h-2ZM27 41h1v1h-1ZM33 41h1v1h-1ZM46 41h4v1h-4ZM44 42h2v1h-2ZM48 42h3v1h-3ZM34 43h1v1h-1ZM43 43h2v1h-2ZM50 43h2v1h-2ZM42 44h2v1h-2ZM51 44h2v1h-2ZM31 45h1v1h-1ZM42 45h1v1h-1ZM51 45h3v1h-3ZM31 46h1v1h-1ZM41 46h1v1h-1ZM52 46h2v1h-2ZM26 47h1v1h-1ZM41 47h1v1h-1ZM46 47h2v1h-2ZM52 47h3v1h-3ZM31 48h1v1h-1ZM44 48h2v1h-2ZM48 48h2v1h-2ZM53 48h2v1h-2ZM31 49h1v1h-1ZM50 49h2v1h-2ZM53 49h2v1h-2ZM31 50h1v1h-1ZM52 50h3v1h-3ZM25 51h1v1h-1ZM53 51h2v1h-2ZM18 52h1v1h-1ZM25 52h1v1h-1ZM41 52h1v1h-1ZM53 52h1v1h-1ZM19 53h1v1h-1ZM25 53h1v1h-1ZM32 53h1v1h-1ZM39 53h1v1h-1ZM41 53h1v1h-1ZM53 53h1v1h-1ZM19 54h3v1h-3ZM32 54h1v1h-1ZM39 54h2v1h-2ZM52 54h2v1h-2ZM20 55h2v1h-2ZM24 55h1v1h-1ZM32 55h1v1h-1ZM40 55h1v1h-1ZM42 55h1v1h-1ZM51 55h2v1h-2ZM21 56h1v1h-1ZM24 56h1v1h-1ZM32 56h1v1h-1ZM41 56h2v1h-2ZM44 56h8v1h-8ZM24 57h1v1h-1ZM32 57h1v1h-1ZM42 57h9v1h-9ZM24 58h1v1h-1ZM32 58h1v1h-1ZM37 58h1v1h-1ZM44 58h4v1h-4ZM38 59h2v1h-2ZM42 59h2v1h-2ZM40 60h2v1h-2ZM43 60h3v1h-3ZM43 61h3v1h-3ZM33 62h1v1h-1ZM44 62h3v1h-3ZM40 63h2v1h-2ZM45 63h2v1h-2ZM46 64h1v1h-1Z"
+                      style="fill: var(--thread-m)"
+                    ></path>
+                    <path
+                      d="M40 36h4v1h-4ZM26 37h1v1h-1ZM29 37h1v1h-1ZM38 37h1v1h-1ZM25 38h1v1h-1ZM27 38h3v1h-3ZM36 38h1v1h-1ZM27 39h3v1h-3ZM35 39h1v1h-1ZM28 40h2v1h-2ZM34 40h1v1h-1ZM36 40h1v1h-1ZM28 41h2v1h-2ZM35 41h1v1h-1ZM28 42h2v1h-2ZM33 42h3v1h-3ZM47 42h1v1h-1ZM29 43h1v1h-1ZM33 43h1v1h-1ZM46 43h1v1h-1ZM48 43h2v1h-2ZM47 44h1v1h-1ZM50 44h1v1h-1ZM28 45h1v1h-1ZM45 45h6v1h-6ZM28 46h1v1h-1ZM43 46h9v1h-9ZM28 47h1v1h-1ZM43 47h3v1h-3ZM48 47h4v1h-4ZM27 48h1v1h-1ZM42 48h2v1h-2ZM46 48h2v1h-2ZM51 48h2v1h-2ZM27 49h1v1h-1ZM26 50h2v1h-2ZM45 50h2v1h-2ZM26 51h2v1h-2ZM44 51h1v1h-1ZM47 51h2v1h-2ZM26 52h1v1h-1ZM44 52h1v1h-1ZM49 52h1v1h-1ZM24 53h1v1h-1ZM26 53h1v1h-1ZM44 53h1v1h-1ZM50 53h1v1h-1ZM22 54h5v1h-5ZM43 54h1v1h-1ZM22 55h2v1h-2ZM25 55h2v1h-2ZM34 55h1v1h-1ZM22 56h2v1h-2ZM25 56h1v1h-1ZM34 56h1v1h-1ZM21 57h3v1h-3ZM25 57h1v1h-1ZM34 57h1v1h-1ZM21 58h3v1h-3ZM25 58h1v1h-1ZM35 58h1v1h-1ZM35 60h1v1h-1ZM37 61h4v1h-4ZM41 62h2v1h-2Z"
+                      style="fill: var(--thread-r)"
+                    ></path>
+                    <path
+                      d="M44 36h3v1h-3ZM46 42h1v1h-1ZM32 43h1v1h-1ZM33 44h2v1h-2ZM32 45h1v1h-1ZM34 46h1v1h-1ZM50 48h1v1h-1ZM41 49h1v1h-1ZM49 49h1v1h-1ZM52 49h1v1h-1ZM43 50h2v1h-2ZM47 50h2v1h-2ZM51 50h1v1h-1ZM43 51h1v1h-1ZM45 51h2v1h-2ZM49 51h2v1h-2ZM52 51h1v1h-1ZM32 52h1v1h-1ZM43 52h1v1h-1ZM45 52h4v1h-4ZM50 52h3v1h-3ZM43 53h1v1h-1ZM45 53h5v1h-5ZM51 53h2v1h-2ZM34 54h1v1h-1ZM42 54h1v1h-1ZM44 54h8v1h-8ZM35 55h4v1h-4ZM43 55h8v1h-8ZM35 56h4v1h-4ZM43 56h1v1h-1ZM35 57h5v1h-5ZM34 58h1v1h-1ZM36 58h1v1h-1ZM38 58h4v1h-4ZM36 59h2v1h-2ZM40 59h2v1h-2ZM34 60h1v1h-1ZM38 60h2v1h-2ZM42 60h1v1h-1ZM33 61h1v1h-1ZM36 61h1v1h-1ZM41 61h2v1h-2ZM36 62h5v1h-5ZM43 62h1v1h-1ZM42 63h3v1h-3Z"
+                      style="fill: var(--thread-d)"
+                    ></path>
+                    <path
+                      d="M27 37h2v1h-2ZM37 39h1v1h-1ZM47 43h1v1h-1ZM45 44h2v1h-2ZM48 44h2v1h-2ZM44 45h1v1h-1ZM41 50h1v1h-1ZM41 51h1v1h-1ZM40 52h1v1h-1ZM40 53h1v1h-1ZM34 59h2v1h-2ZM36 60h2v1h-2Z"
+                      style="fill: var(--thread-t)"
+                    ></path>
+                    <path d="M26 38h1v1h-1ZM25 39h1v1h-1Z" style="fill: var(--thread-p)"></path>
+                    <path
+                      d="M42 49h7v1h-7ZM42 50h1v1h-1ZM49 50h2v1h-2ZM42 51h1v1h-1ZM51 51h1v1h-1ZM42 52h1v1h-1ZM42 53h1v1h-1ZM41 54h1v1h-1ZM41 55h1v1h-1ZM40 56h1v1h-1ZM34 62h2v1h-2ZM36 63h4v1h-4ZM40 64h6v1h-6Z"
+                      style="fill: var(--thread-v)"
+                    ></path>
+                  </svg>
+                  <span aria-hidden="true" class="outfit-tip">Change jacket</span>
+                </button>
+                <span aria-live="polite" class="visually-hidden" id="outfit-note"></span>
+              </div>
+            </div>
           </div>
         </section>
+        <section aria-labelledby="title-0" class="episode" id="beginning" tabindex="-1">
+          <a
+            aria-label="View full illustration for The kitchen table"
+            class="vista"
+            data-album="Grades 1 to 8 · The kitchen table"
+            data-initial="0"
+            data-title="My story"
+            href="assets/arcade/kitchen.webp"
+            style="--focal: 50%"
+            ><img
+              alt="A small Daniel in a red sweater reads an illustrated book at the kitchen table. His shoes don’t reach the floor."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/kitchen.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/books.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">Grades 1 to 8</span>
+                  <h2 id="title-0">The kitchen table</h2>
+                  <p>
+                    I spent most of elementary school learning at home. By fourteen, I was on the other side of the
+                    table, helping students with homework.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, After the bell" class="arc-btn forward" href="#creators-club"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-1" class="episode" id="creators-club" tabindex="-1">
+          <a
+            aria-label="View full illustration for After the bell"
+            class="vista"
+            data-album="Grade 9 · After the bell"
+            data-initial="1"
+            data-title="My story"
+            href="assets/arcade/club.webp"
+            style="--focal: 51%"
+            ><img
+              alt="Daniel holds a classroom door open. His brother and a few classmates gather around a board game."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/club.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/dice.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">Grade 9</span>
+                  <h2 id="title-1">After the bell</h2>
+                  <p>
+                    My brother and I wanted somewhere to hang out after school. We spoke to our guidance counsellor
+                    and started the Creators Club.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, A bag of cones" class="arc-btn forward" href="#coaching"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-2" class="episode" id="coaching" tabindex="-1">
+          <a
+            aria-label="View full illustration for A bag of cones"
+            class="vista"
+            data-album="2024 to 2025 · A bag of cones"
+            data-initial="2"
+            data-title="My story"
+            href="assets/arcade/pitch.webp"
+            style="--focal: 51%"
+            ><img
+              alt="On a sunlit field, Daniel kneels to roll a ball to a young player. Another child weaves between yellow cones."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/pitch.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/soccer.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">2024 to 2025</span>
+                  <h2 id="title-2">A bag of cones</h2>
+                  <p>
+                    I coached youth soccer. The same drill could work beautifully with one group and fall apart
+                    with the next. I learned to improvise.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, From a parking lot" class="arc-btn forward" href="#parking-lot"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-3" class="episode" id="parking-lot" tabindex="-1">
+          <a
+            aria-label="View full illustration for From a parking lot"
+            class="vista"
+            data-album="June 2025 · From a parking lot"
+            data-initial="3"
+            data-title="My story"
+            href="assets/arcade/skyline.webp"
+            style="--focal: 51%"
+            ><img
+              alt="Daniel holds up his phone to photograph a row of towers, one still under construction beyond a low brick building."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/skyline.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/camera.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">June 2025</span>
+                  <h2 id="title-3">From a parking lot</h2>
+                  <p>
+                    I took a picture of Mississauga from a parking lot. There’s a crane on top of M City. The next
+                    year I’d be looking up floor plans for those towers.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, Closed without merging" class="arc-btn forward" href="#first-command"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-4" class="episode" id="first-command" tabindex="-1">
+          <a
+            aria-label="View full illustration for Closed without merging"
+            class="vista"
+            data-album="February 2026 · Closed without merging"
+            data-initial="4"
+            data-title="My story"
+            href="assets/arcade/coding.webp"
+            style="--focal: 45%"
+            ><img
+              alt="Daniel at a grey and yellow keyboard on a snowy night, headphones on and a hand under his chin."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/coding.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/laptop.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">February 2026</span>
+                  <h2 id="title-4">Closed without merging</h2>
+                  <p>
+                    I submitted a way to add tasks to Craft from Raycast. It never made it in. I kept building, and
+                    now I have <a href="software.html#raycast">16 extensions</a> in the store.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, Cap and gown" class="arc-btn forward" href="#graduation"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-5" class="episode" id="graduation" tabindex="-1">
+          <a
+            aria-label="View full illustration for Cap and gown"
+            class="vista"
+            data-album="June 2026 · Cap and gown"
+            data-initial="5"
+            data-title="My story"
+            href="assets/arcade/graduation.webp"
+            style="--focal: 50%"
+            ><img
+              alt="In a black cap, red tie and gold and red stole, Daniel steps through the school doors with a diploma."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/graduation.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/cap.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">June 2026</span>
+                  <h2 id="title-5">Cap and gown</h2>
+                  <p>
+                    I graduated from The Woodlands as an Ontario Scholar. A month later I started my first job in
+                    finance, helping shoppers compare accounts at <a href="history.html#neo-financial">Neo</a>.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, Back at the table" class="arc-btn forward" href="#study-notes"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-6" class="episode" id="study-notes" tabindex="-1">
+          <a
+            aria-label="View full illustration for Back at the table"
+            class="vista"
+            data-album="Summer 2026 · Back at the table"
+            data-initial="6"
+            data-title="My story"
+            href="assets/arcade/studying.webp"
+            style="--focal: 50%"
+            ><img
+              alt="At the same kitchen table years later, Daniel writes in a notebook beside finance books. The plants have grown."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/studying.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/notes.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">Summer 2026</span>
+                  <h2 id="title-6">Back at the table</h2>
+                  <p>
+                    When I studied finance, I wrote my notes as if I were explaining each answer to a student.
+                    Those notes became <a href="cire.html">two free study guides</a> with 424 practice questions.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, A skyline of my own" class="arc-btn forward" href="#building-a-city"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-7" class="episode" id="building-a-city" tabindex="-1">
+          <a
+            aria-label="View full illustration for A skyline of my own"
+            class="vista"
+            data-album="September 2026 · A skyline of my own"
+            data-initial="7"
+            data-title="My story"
+            href="assets/arcade/model.webp"
+            style="--focal: 53%"
+            ><img
+              alt="Daniel places a miniature tower beside the illuminated streets of a model city. A red cardinal watches from a rooftop."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/model.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/towers.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">September 2026</span>
+                  <h2 id="title-7">A skyline of my own</h2>
+                  <p>
+                    In March, I used a photo I found online for my banner. By September I’d built my own skyline in
+                    Blender for <a href="future-mississauga.html">Future Mississauga</a>.
+                  </p>
+                </div>
+                <a aria-label="Next chapter, Friday to Monday" class="arc-btn forward" href="#today"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="title-8" class="episode" id="today" tabindex="-1">
+          <a
+            aria-label="View full illustration for Friday to Monday"
+            class="vista"
+            data-album="December 2026 · Friday to Monday"
+            data-initial="8"
+            data-title="My story"
+            href="assets/arcade/arrival.webp"
+            style="--focal: 49%"
+            ><img
+              alt="Daniel in a dark coat and bright red scarf walks past the twisting towers on a snowy morning."
+              class="scene-art"
+              decoding="async"
+              height="459"
+              loading="lazy"
+              src="assets/arcade/arrival.webp"
+              width="816"
+          /></a>
+          <div class="talkbox">
+            <div class="rpg-frame">
+              <div class="dialogue">
+                <div class="treasure">
+                  <img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/case.webp" />
+                </div>
+                <div class="caption">
+                  <span class="period">December 2026</span>
+                  <h2 id="title-8">Friday to Monday</h2>
+                  <p>
+                    I finished at <a href="history.html#bmo">BMO</a> on Friday and started at
+                    <a href="history.html#td">TD</a> on Monday. I work in personal banking now. After work, I’m
+                    still building that city.
+                  </p>
+                </div>
+                <a class="arc-btn forward finish" href="#desk"
+                  ><span class="inset"
+                    ><span class="face"
+                      ><svg
+                        aria-hidden="true"
+                        class="pix"
+                        fill="currentColor"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
+                      ><span>My desk</span></span
+                    ></span
+                  ></a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="travel">
+          <nav aria-label="Chapters" class="trail">
+            <a aria-label="Grades 1 to 8, The kitchen table" class="stop" href="#beginning"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">Grades 1 to 8<br />The kitchen table</span></a
+            ><a aria-label="Grade 9, After the bell" class="stop" href="#creators-club"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">Grade 9<br />After the bell</span></a
+            ><a aria-label="2024 to 2025, A bag of cones" class="stop" href="#coaching"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">2024 to 2025<br />A bag of cones</span></a
+            ><a aria-label="June 2025, From a parking lot" class="stop" href="#parking-lot"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">June 2025<br />From a parking lot</span></a
+            ><a aria-label="February 2026, Closed without merging" class="stop" href="#first-command"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">February 2026<br />Closed without merging</span></a
+            ><a aria-label="June 2026, Cap and gown" class="stop" href="#graduation"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">June 2026<br />Cap and gown</span></a
+            ><a aria-label="Summer 2026, Back at the table" class="stop" href="#study-notes"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">Summer 2026<br />Back at the table</span></a
+            ><a aria-label="September 2026, A skyline of my own" class="stop" href="#building-a-city"
+              ><span class="bead"></span
+              ><span aria-hidden="true" class="hint">September 2026<br />A skyline of my own</span></a
+            ><a aria-label="December 2026, Friday to Monday" class="stop" href="#today"
+              ><span class="bead"></span
+              ><img alt="" class="sprite pennant" decoding="async" src="assets/arcade/flag.svg" /><span
+                aria-hidden="true"
+                class="hint"
+                >December 2026<br />Friday to Monday</span
+              ></a
+            ><span class="traveller"
+              ><img alt="" class="sprite" decoding="async" src="assets/arcade/hero.svg" /><svg
+                aria-hidden="true"
+                class="coat tiny-cloth"
+                focusable="false"
+                shape-rendering="crispEdges"
+                viewBox="0 0 29 39"
+              >
+                <path
+                  d="M11 20h1v1h-1ZM10 21h2v1h-2ZM14 21h2v1h-2ZM21 21h1v1h-1ZM10 22h1v1h-1ZM12 22h2v1h-2ZM20 22h2v1h-2ZM10 23h4v1h-4ZM20 23h2v1h-2ZM10 24h3v1h-3ZM20 24h2v1h-2ZM9 25h4v1h-4ZM20 25h2v1h-2ZM9 26h1v1h-1ZM20 26h5v1h-5ZM9 27h1v1h-1ZM15 27h2v1h-2ZM20 27h4v1h-4ZM15 28h7v1h-7Z"
+                  style="fill: var(--thread-r)"
+                ></path>
+                <path d="M12 21h2v1h-2ZM11 22h1v1h-1Z" style="fill: var(--thread-t)"></path>
+                <path d="M10 26h3v1h-3ZM10 27h5v1h-5ZM10 28h5v1h-5Z" style="fill: var(--thread-d)"></path></svg
+            ></span>
+          </nav>
+          <a aria-label="Album of illustrated memories" class="to-album" href="album.html"
+            ><svg aria-hidden="true" class="pix cam" fill="currentColor" focusable="false" viewBox="0 0 24 24">
+              <path
+                d="M8 3H16V5H21V6H23V20H21V21H3V20H1V6H3V5H8ZM9 7H3V19H21V7H15V5H9ZM10 8H14V9H16V11H17V15H16V17H14V18H10V17H8V15H7V11H8V9H10ZM10 11V12H9V14H10V15H11V16H13V15H14V14H15V12H14V11H13V10H11V11ZM18 8H20V10H18Z"
+                fill-rule="evenodd"
+              ></path></svg
+            ><span>Album</span></a
+          >
+        </div>
       </div>
       <div id="desk" tabindex="-1">
-        <div class="desk-nav">
-          <a class="ln back" href="#main"
-            ><span>Back to the homepage</span
-            ><svg
-              class="icon"
-              aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
-              stroke-linecap="round"
-            >
-              <path d="m12 19-7-7 7-7" />
-              <path d="M19 12H5" /></svg
-          ></a>
-        </div>
         <div class="desk">
           <picture class="room">
-            <source
-              media="(max-width:600px)"
-              srcset="assets/studio/phone-day-sm.webp 840w, assets/studio/phone-day.webp 1440w"
-              sizes="100vw"
-              data-timed
-            />
-            <source
-              media="(max-width:1000px)"
-              srcset="assets/studio/tablet-day-sm.webp 1184w, assets/studio/tablet-day.webp 1984w"
-              sizes="100vw"
-              data-timed
-            />
+            <source data-timed media="(max-width:680px)" srcset="assets/arcade/mobile-room-day.webp" />
             <img
-              srcset="assets/studio/desktop-day-sm.webp 1664w, assets/studio/desktop-day.webp 3000w"
-              sizes="100vw"
-              data-timed
-              src="assets/studio/desktop-day.webp"
-              width="3000"
-              height="1688"
-              loading="lazy"
               alt=""
+              data-timed
+              decoding="async"
+              height="941"
+              loading="lazy"
+              src="assets/arcade/room-day.webp"
+              width="1672"
             />
           </picture>
           <div class="hello">
-            <h2 class="desk-title">My <i>desk</i></h2>
+            <h2 class="desk-title">My desk</h2>
             <p>Pick an object to explore a project.</p>
+            <button class="desk-mode" hidden type="button">View 3D render</button>
           </div>
-          <nav class="objects" aria-label="Explore the projects on my desk">
-            <a class="object city" id="select-city" href="future-mississauga.html"
+          <nav aria-label="Explore the projects on my desk" class="objects">
+            <a class="object city" href="future-mississauga.html" id="select-city"
               ><span class="name"
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M10 12h4" />
-                  <path d="M10 8h4" />
-                  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
-                  <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
-                  <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
+                  <path d="M10 12h4"></path>
+                  <path d="M10 8h4"></path>
+                  <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+                  <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+                  <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg
                 ><span>Future Mississauga</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" /></svg></span></a
-            ><a class="object learning" id="select-learning" href="cire.html"
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path></svg></span></a
+            ><a class="object learning" href="cire.html" id="select-learning"
               ><span class="name"
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M12 5v16" />
+                  <path d="M12 5v16"></path>
                   <path
                     d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
-                  /></svg
+                  ></path></svg
                 ><span>Finance study tools</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" /></svg></span></a
-            ><a class="object software" id="select-software" href="software.html"
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path></svg></span></a
+            ><a class="object software" href="software.html" id="select-software"
               ><span class="name"
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
                   <path
                     d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"
-                  />
-                  <path d="M20.054 15.987H3.946" /></svg
+                  ></path>
+                  <path d="M20.054 15.987H3.946"></path></svg
                 ><span>Mac apps</span
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" /></svg></span
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path></svg></span
             ></a>
           </nav>
           <button
-            type="button"
-            hidden
-            class="coffee"
             aria-expanded="false"
             aria-label="What time is it in Mississauga?"
+            class="coffee"
+            hidden
+            type="button"
           >
             <span hidden role="status"></span>
           </button>
         </div>
+        <template id="render-room"
+          ><picture class="room">
+            <source
+              data-timed
+              media="(max-width:600px)"
+              sizes="100vw"
+              srcset="assets/studio/phone-day-sm.webp 840w, assets/studio/phone-day.webp 1440w"
+            />
+            <source
+              data-timed
+              media="(max-width:1000px)"
+              sizes="100vw"
+              srcset="assets/studio/tablet-day-sm.webp 1184w, assets/studio/tablet-day.webp 1984w"
+            />
+            <img
+              alt=""
+              data-timed
+              height="1688"
+              loading="lazy"
+              sizes="100vw"
+              src="assets/studio/desktop-day.webp"
+              srcset="assets/studio/desktop-day-sm.webp 1664w, assets/studio/desktop-day.webp 3000w"
+              width="3000"
+            /> </picture></template
+        ><template id="drawn-room"
+          ><picture class="room">
+            <source data-timed media="(max-width:680px)" srcset="assets/arcade/mobile-room-day.webp" />
+            <img
+              alt=""
+              data-timed
+              decoding="async"
+              height="941"
+              loading="lazy"
+              src="assets/arcade/room-day.webp"
+              width="1672"
+            /> </picture
+        ></template>
       </div>
-      <div class="frame">
-        <section id="work">
-          <div class="chapter">
-            <h2><span class="long-work">Selected work</span><span class="short-work">Work</span></h2>
-            <div class="catalog-links">
-              <a href="#desk" class="inline-action desk-choice"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
+      <section aria-label="More to explore" class="endlinks">
+        <div class="frame">
+          <div class="album-promo">
+            <a aria-label="Open the album" class="snapshots" href="album.html">
+              <img alt="" height="336" loading="lazy" src="assets/arcade/snap-03.webp" width="336" /><img
+                alt=""
+                height="336"
+                loading="lazy"
+                src="assets/arcade/snap-06.webp"
+                width="336"
+              /><img alt="" height="336" loading="lazy" src="assets/arcade/snap-01.webp" width="336" />
+            </a>
+            <div>
+              <h2>Between chapters</h2>
+              <p>Two trips to Niagara. A keyboard with yellow keys. The view from behind my sunglasses.</p>
+              <a class="ln" href="album.html"
+                ><svg aria-hidden="true" class="pix cam" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                   <path
-                    d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"
-                  />
-                  <path d="m3.3 7 8.7 5 8.7-5" />
-                  <path d="M12 22V12" /></svg
-                ><span>Desk view</span></a
-              ><a class="ln" href="portfolio.html"
-                ><span>All projects</span
-                ><svg
-                  class="icon"
+                    d="M8 3H16V5H21V6H23V20H21V21H3V20H1V6H3V5H8ZM9 7H3V19H21V7H15V5H9ZM10 8H14V9H16V11H17V15H16V17H14V18H10V17H8V15H7V11H8V9H10ZM10 11V12H9V14H10V15H11V16H13V15H14V14H15V12H14V11H13V10H11V11ZM18 8H20V10H18Z"
+                    fill-rule="evenodd"
+                  ></path></svg
+                >Open the album<svg
                   aria-hidden="true"
+                  class="pix"
+                  fill="currentColor"
                   focusable="false"
                   viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
                 >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" /></svg
+                  <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
               ></a>
             </div>
           </div>
-          <section class="panorama" aria-label="Future Mississauga skyline">
-            <div class="panorama-pair">
-              <img
-                class="future-sky"
-                src="assets/studio/future-day.webp"
-                width="1920"
-                height="980"
-                alt="Proposed towers around Square One in my 3D model of Mississauga."
+          <nav aria-label="Daniel’s work" class="exits">
+            <a href="portfolio.html"
+              ><img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/laptop.webp" />All
+              projects<svg
+                aria-hidden="true"
+                class="pix"
+                fill="currentColor"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
+            ></a>
+            <a href="about.html#writing"
+              ><img alt="" class="sprite" decoding="async" loading="lazy" src="assets/arcade/books.webp" />Writing
+              and art<svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
+                <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
+            ></a>
+            <a href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213f"
+              ><img
+                alt=""
+                class="sprite"
                 decoding="async"
-                data-timed
-                srcset="assets/studio/future-day-sm.webp 1000w, assets/studio/future-day.webp 1920w"
-                sizes="(max-width:720px) 100vw, (max-width:1320px) 89vw, 1152px"
-                fetchpriority="high"
-              />
-              <img
-                class="today-sky"
-                src="assets/studio/existing-day.webp"
-                width="1920"
-                height="980"
-                alt="The same view with the existing buildings."
                 loading="lazy"
-                decoding="async"
-                data-timed
-                srcset="assets/studio/existing-day-sm.webp 1000w, assets/studio/existing-day.webp 1920w"
-                sizes="(max-width:720px) 100vw, (max-width:1320px) 89vw, 1152px"
+                src="assets/arcade/case.webp" />Résumé<svg
                 aria-hidden="true"
-              />
-            </div>
-            <div class="era-switch" role="group" aria-label="Choose the skyline" hidden>
-              <button type="button" data-era="existing" aria-pressed="false">Today</button>
-              <button type="button" data-era="future" aria-pressed="true">With proposals</button>
-            </div>
-            <div class="panorama-text">
-              <h3>
-                <a href="future-mississauga.html"
-                  >Future Mississauga
-                  <svg
-                    class="icon"
-                    aria-hidden="true"
-                    focusable="false"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linejoin="round"
-                    stroke-linecap="round"
-                  >
-                    <path d="M7 7h10v10" />
-                    <path d="M7 17 17 7" /></svg
-                ></a>
-              </h3>
-              <p>My 3D atlas spans 20 neighbourhoods, from the Port Credit waterfront to Square One.</p>
-            </div>
-            <a
-              class="mapnote"
-              href="proof.html#city-sources"
-              aria-label="© OpenStreetMap contributors and model credits"
-              >© OpenStreetMap contributors</a
-            >
-          </section>
-          <div class="workpair">
-            <a class="subfeature" href="cire.html"
-              ><div class="books-art">
-                <img
-                  src="assets/studio/books.webp"
-                  width="1250"
-                  height="880"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <h3>
-                Finance study tools
-                <svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg>
-              </h3>
-              <p>Two free study guides with 424 practice questions, built from my finance notes.</p></a
-            >
-            <a class="subfeature" href="software.html#raycast"
-              ><div class="icon-art ray-art" aria-hidden="true">
-                <div>
-                  <img
-                    src="assets/studio/ray-pocket-scratchpad.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-affinity.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-brain-fm.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-motion-cues.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-downie.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-cleft-notes.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-microsoft-word.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-caps-lock.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-plasticity.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-sunflower.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-alter-actions.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-cluely.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-launchos-layout-search.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-highlight.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-cotypist.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  /><img
-                    src="assets/studio/ray-wikihow.webp"
-                    width="152"
-                    height="152"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-              </div>
-              <h3>
-                Raycast extensions
-                <svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg>
-              </h3>
-              <p>16 extensions for tasks like finding a note or turning on Track Changes in Word.</p></a
-            >
-          </div>
-        </section>
-        <section class="block banking" id="experience">
-          <div class="chapter">
-            <h2>Experience</h2>
-            <a class="ln" href="history.html"
-              ><span>Full experience</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
+                class="pix"
+                fill="currentColor"
                 focusable="false"
                 viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
               >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
+                <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
             ></a>
-          </div>
-          <div class="jobs">
-            <a class="job compact" id="td" href="history.html#td"
-              ><span aria-hidden="true" class="logo td-logo"
-                ><img
-                  src="assets/studio/td.webp"
-                  width="256"
-                  height="256"
-                  alt=""
-                  loading="lazy"
-                  decoding="async" /></span
-              ><span class="employer">TD</span><span class="job-title">Personal Banking Associate</span
-              ><span class="dates">Dec 2026 – Present</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg></a
-            ><a class="job compact" id="bmo" href="history.html#bmo"
-              ><span aria-hidden="true" class="logo bmo-logo"
-                ><img
-                  src="assets/studio/bmo.webp"
-                  width="256"
-                  height="256"
-                  alt=""
-                  loading="lazy"
-                  decoding="async" /></span
-              ><span class="employer">BMO</span><span class="job-title">Customer Service Representative</span
-              ><span class="dates">Nov – Dec 2026</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg></a
-            ><a class="job compact" id="neo-financial" href="history.html#neo-financial"
-              ><span aria-hidden="true" class="logo neo-financial-logo"
-                ><img
-                  src="assets/identity/neo-financial.png"
-                  alt=""
-                  width="160"
-                  height="160"
-                  loading="lazy" /></span
-              ><span class="employer">Neo Financial</span><span class="job-title">Financial Sales Specialist</span
-              ><span class="dates">Jul – Nov 2026</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" /></svg
-            ></a>
-          </div>
-          <a class="award-link" href="history.html#awards"
-            ><svg
-              class="icon"
-              aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
-              stroke-linecap="round"
-            >
-              <path
-                d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
-              />
-              <circle cx="12" cy="8" r="6" /></svg
-            ><span>2026 RBC Ignite Scholarship recipient</span
-            ><svg
-              class="icon"
-              aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
-              stroke-linecap="round"
-            >
-              <path d="M5 12h14" />
-              <path d="m12 5 7 7-7 7" /></svg
-          ></a>
-        </section>
-        <section class="block notes">
-          <div class="chapter">
-            <h2>Writing</h2>
-            <a class="ln" href="https://medium.com/@itsdanielsultan"
-              ><span>More on Medium</span
-              ><svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </div>
-          <div class="lines">
-            <a
-              class="line"
-              href="https://medium.com/@itsdanielsultan/a-subway-to-square-one-i-collected-the-old-studies-and-made-a-3d-visualisation-fb2beb4d70a3"
-              ><span class="emblem"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
-                  <path d="m9 15-1-1" />
-                  <path d="m15 15 1-1" />
-                  <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
-                  <path d="m8 19-2 3" />
-                  <path d="m16 19 2 3" /></svg
-              ></span>
-              <div>
-                <h3>A subway to Square One?</h3>
-                <p>I asked the City for its old transit studies, then mapped the routes that never got built.</p>
-              </div>
-              <svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-            <a
-              class="line"
-              href="https://medium.com/@itsdanielsultan/future-mississauga-needed-a-little-more-room-fcfb93a6b653"
-              ><span class="emblem"
-                ><svg
-                  class="icon"
-                  aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                >
-                  <path d="M10 12h4" />
-                  <path d="M10 8h4" />
-                  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
-                  <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
-                  <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
-              ></span>
-              <div>
-                <h3>How the city model grew</h3>
-                <p>The drawings, photographs and 3D files people sent me after I shared the first skyline.</p>
-              </div>
-              <svg
-                class="icon"
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></a>
-          </div>
-        </section>
-      </div>
+          </nav>
+        </div>
+      </section>
     </main>
+    <dialog aria-labelledby="viewer-title" id="lightbox">
+      <div class="photo-header">
+        <h2 id="viewer-title">Gallery</h2>
+        <button aria-label="Close gallery" autofocus class="tool close" type="button">
+          <svg
+            aria-hidden="true"
+            class="icon"
+            fill="none"
+            focusable="false"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
+          >
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="stage"></div>
+      <div class="photo-footer">
+        <button aria-label="Previous image" class="tool previous" type="button">
+          <svg
+            aria-hidden="true"
+            class="icon"
+            fill="none"
+            focusable="false"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
+          >
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
+        </button>
+        <div aria-atomic="true" aria-live="polite">
+          <p id="photo-caption"></p>
+          <span id="counter"></span>
+        </div>
+        <button aria-label="Next image" class="tool next" type="button">
+          <svg
+            aria-hidden="true"
+            class="icon"
+            fill="none"
+            focusable="false"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
+          >
+            <path d="m9 18 6-6-6-6"></path>
+          </svg>
+        </button>
+      </div>
+    </dialog>
     <footer class="footer">
       <div class="frame">
         <div class="get">
-          <h2>Get in touch</h2>
+          <a href="contact.html"><h2>Get in touch</h2></a>
           <nav aria-label="More links">
             <a class="direct-mail" href="mailto:thedanielsultan@gmail.com"
               ><svg
-                class="icon"
                 aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
+                class="icon"
                 fill="none"
+                focusable="false"
                 stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
               >
-                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-                <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                <rect height="16" rx="2" width="20" x="2" y="4"></rect></svg
               >Email</a
             ><noscript
               ><a href="contact.html#contact"
                 ><svg
-                  class="icon"
                   aria-hidden="true"
-                  focusable="false"
-                  viewBox="0 0 24 24"
+                  class="icon"
                   fill="none"
+                  focusable="false"
                   stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
                   stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  viewBox="0 0 24 24"
                 >
-                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-                  <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                  <rect height="16" rx="2" width="20" x="2" y="4"></rect></svg
                 >Email</a
               ></noscript
             ><a href="https://www.linkedin.com/in/daniel-sultan"
-              ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                 <path
-                  fill-rule="evenodd"
                   d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
-                /></svg
+                  fill-rule="evenodd"
+                ></path></svg
               >LinkedIn</a
             ><a href="https://github.com/itsdanielsultan"
-              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                 <path
                   d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                /></svg
+                ></path></svg
               >GitHub</a
             ><a href="https://medium.com/@itsdanielsultan"
-              ><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
                 <path
                   d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
-                /></svg
+                ></path></svg
               >Medium</a
             >
           </nav>
         </div>
         <div class="tail">
-          <span>© 2026 Daniel Sultan</span><a href="proof.html">Credits</a
+          <span>© 2026 Daniel Sultan</span><a href="about.html">About</a><a href="album.html">Album</a
+          ><a href="proof.html">Credits</a
+          ><button
+            aria-haspopup="dialog"
+            aria-label="Search this site"
+            class="search footer-find"
+            hidden
+            title="Search"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              focusable="false"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+            >
+              <path d="m21 21-4.34-4.34"></path>
+              <circle cx="11" cy="11" r="8"></circle>
+            </svg>
+            Search</button
           ><a class="up" href="#top"
             >Back to top
             <svg
-              class="icon"
               aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
+              class="icon"
               fill="none"
+              focusable="false"
               stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
               stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
             >
-              <path d="m5 12 7-7 7 7" />
-              <path d="M12 19V5" /></svg
+              <path d="m5 12 7-7 7 7"></path>
+              <path d="M12 19V5"></path></svg
           ></a>
         </div>
       </div>
     </footer>
-    <dialog class="finder" aria-label="Site search">
+    <dialog aria-label="Site search" class="finder">
       <div class="find-line">
         <svg
-          class="icon"
           aria-hidden="true"
-          focusable="false"
-          viewBox="0 0 24 24"
+          class="icon"
           fill="none"
+          focusable="false"
           stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linejoin="round"
           stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewBox="0 0 24 24"
         >
-          <path d="m21 21-4.34-4.34" />
-          <circle cx="11" cy="11" r="8" /></svg
+          <path d="m21 21-4.34-4.34"></path>
+          <circle cx="11" cy="11" r="8"></circle></svg
         ><input
-          type="search"
-          autocomplete="off"
-          spellcheck="false"
           aria-label="Search this site"
-          placeholder="Search projects, work and more"
+          autocomplete="off"
           autofocus
+          placeholder="Search projects, work and more"
+          spellcheck="false"
+          type="search"
         />
-        <button type="button" class="tool close" aria-label="Close search">
+        <button aria-label="Close search" class="tool close" type="button">
           <svg
-            class="icon"
             aria-hidden="true"
-            focusable="false"
-            viewBox="0 0 24 24"
+            class="icon"
             fill="none"
+            focusable="false"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
             stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            viewBox="0 0 24 24"
           >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
           </svg>
         </button>
       </div>

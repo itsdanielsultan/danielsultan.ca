@@ -15,12 +15,15 @@ function applyLight(value) {
   updatePictures(value, all("[data-timed]"));
   document.dispatchEvent(new CustomEvent("sitecolor", { detail: value }));
 }
+function timedURL(url, value) {
+  return url.replace(/-(day|night)(?=-sm\.webp|\.webp|\.svg)/g, "-" + value);
+}
 function updatePictures(value, nodes) {
   for (const asset of nodes) {
     for (const key of ["srcset", "src"]) {
       const attr = asset.getAttribute(key);
       if (attr) {
-        const next = attr.replace(/-(day|night)(?=-sm\.webp|\.webp|\.svg)/g, "-" + value);
+        const next = timedURL(attr, value);
         if (attr !== next) asset.setAttribute(key, next);
       }
     }
@@ -28,13 +31,50 @@ function updatePictures(value, nodes) {
 }
 lighting.hidden = false;
 applyLight(root.dataset.light || "day");
-lighting.addEventListener("click", () => {
+// Hold the current colours until the visible panorama and character are ready.
+// Prepare just the crop and density already selected by the browser.
+let preparing;
+function finishLighting() {
+  preparing = null;
+  lighting.removeAttribute("aria-busy");
+  lighting.style.removeProperty("cursor");
+}
+async function prepareLight(value) {
+  const token = {};
+  preparing = token;
+  lighting.setAttribute("aria-busy", "true");
+  lighting.style.cursor = "progress";
+  const swaps = all(".backdrop img, .daniel, .room img")
+    .filter((node) => {
+      const box = node.getBoundingClientRect();
+      return box.bottom > 0 && box.top < innerHeight;
+    })
+    .map((node) => {
+      const image = new Image();
+      image.src = timedURL(node.currentSrc || node.src, value);
+      return image;
+    });
+  try {
+    await Promise.all(swaps.map((image) => image.decode()));
+    return token === preparing;
+  } catch {
+    if (token === preparing) lighting.title = "Couldn’t load the illustration. Try again.";
+    return false;
+  } finally {
+    if (token === preparing) finishLighting();
+  }
+}
+lighting.addEventListener("click", async () => {
+  // A second click cancels a pending change on a slow connection.
+  if (preparing) return finishLighting();
   const next = root.dataset.light === "night" ? "day" : "night";
+  if (home && "decode" in HTMLImageElement.prototype && !(await prepareLight(next))) return;
   applyLight(next);
   try {
     localStorage.setItem("ds-light", next);
   } catch {}
 });
+window.addEventListener("pagehide", finishLighting);
 window.addEventListener("pageshow", (e) => {
   if (e.persisted)
     try {

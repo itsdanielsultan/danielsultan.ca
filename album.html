@@ -1,812 +1,608 @@
 <!doctype html>
-
 <html id="top" lang="en-CA">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Album | Daniel Sultan</title>
     <meta
-      content="Twenty illustrations from my photos and projects, from Niagara Falls in 2024 to my model of Mississauga in 2026."
       name="description"
+      content="Six pixel drawings from my camera roll, from a winter trip to Niagara Falls to graduation."
     />
-    <meta content="#0a1739" name="theme-color" />
-    <link href="https://danielsultan.ca/album.html" rel="canonical" />
-    <link href="assets/arcade/icon.png" rel="icon" type="image/png" />
-    <link href="assets/arcade/apple.png" rel="apple-touch-icon" />
-    <meta content="https://danielsultan.ca/album.html" property="og:url" />
-    <meta content="Album | Daniel Sultan" property="og:title" />
-    <meta content="website" property="og:type" />
-    <meta content="Daniel Sultan" property="og:site_name" />
+    <meta name="theme-color" content="#0b1637" />
+    <link rel="canonical" href="https://danielsultan.ca/album.html" />
+    <link rel="icon" href="assets/arcade/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/arcade/apple.png" />
+    <meta property="og:url" content="https://danielsultan.ca/album.html" />
+    <meta property="og:title" content="Album | Daniel Sultan" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Daniel Sultan" />
     <meta
-      content="Twenty illustrations from my photos and projects, from Niagara Falls in 2024 to my model of Mississauga in 2026."
       property="og:description"
+      content="Six pixel drawings from my camera roll, from a winter trip to Niagara Falls to graduation."
     />
-    <meta content="https://danielsultan.ca/assets/arcade/share-album.jpg?v=curl1" property="og:image" />
-    <meta content="image/jpeg" property="og:image:type" />
-    <meta content="1200" property="og:image:width" />
-    <meta content="630" property="og:image:height" />
+    <meta property="og:image" content="https://danielsultan.ca/assets/arcade/share-album.png?v=ds261213g" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
     <meta
-      content="Daniel Sultan. Album. Four arcade illustrations of Niagara Falls, fireworks, Daniel and Mississauga."
       property="og:image:alt"
+      content="Winter at Niagara Falls, fireworks, spring sunshine and a graduation cap."
     />
-    <meta content="summary_large_image" name="twitter:card" />
-    <meta content="https://danielsultan.ca/assets/arcade/share-album.jpg?v=curl1" name="twitter:image" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://danielsultan.ca/assets/arcade/share-album.png?v=ds261213g" />
     <meta
-      content="Daniel Sultan. Album. Four arcade illustrations of Niagara Falls, fireworks, Daniel and Mississauga."
       name="twitter:image:alt"
+      content="Winter at Niagara Falls, fireworks, spring sunshine and a graduation cap."
     />
-    <link as="font" crossorigin href="assets/arcade/cardinal.woff2" rel="preload" type="font/woff2" />
-    <link as="font" crossorigin href="assets/studio/source-serif.woff2" rel="preload" type="font/woff2" />
+    <link rel="preload" href="assets/arcade/cardinal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/arcade/cardinal-text.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add("js");
       try {
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
-    <link href="desk.css?v=a261213" rel="stylesheet" />
-    <link href="arcade.css?v=a261213c" rel="stylesheet" />
-    <script defer src="desk.js?v=a261213b"></script>
+    <link rel="stylesheet" href="screen.css?v=ds261213g" />
+    <script defer src="desk.js?v=ds261213g"></script>
+    <script defer src="album.js?v=ds261213g"></script>
+    <script defer src="pixels.js?v=ds261213g"></script>
+    <script defer src="viewer.js?v=ds261213g"></script>
   </head>
-  <body class="interior route-album">
+  <body class="p-album">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="game-nav">
-      <a aria-label="Daniel Sultan, home" class="bird" href="./"
-        ><img alt="" class="sprite" decoding="async" src="assets/arcade/cardinal.svg" /><span
-          >Daniel Sultan</span
-        ></a
-      >
-      <nav aria-label="Main" id="journey-menu">
-        <a href="./#beginning">Story</a><a href="portfolio.html">Projects</a><a href="history.html">Experience</a
-        ><a href="about.html">About</a><a href="contact.html">Contact</a
-        ><a class="drawer" href="album.html">Album</a>
-      </nav>
-      <div class="nav-tools">
-        <button
-          aria-haspopup="dialog"
-          aria-label="Search this site"
-          class="tool search"
-          hidden
-          title="Search"
-          type="button"
+    <header class="mast">
+      <div class="bar">
+        <a class="brand" aria-label="Daniel Sultan, home" href="./"
+          ><img src="assets/arcade/cardinal.svg" width="44" height="34" alt="" /><span>Daniel Sultan</span></a
         >
+        <details class="compact">
+          <summary aria-controls="nav">
+            <span>Menu</span
+            ><svg
+              aria-hidden="true"
+              class="px open"
+              viewBox="0 0 20 20"
+              focusable="false"
+              fill="currentColor"
+              fill-rule="evenodd"
+              shape-rendering="crispEdges"
+            >
+              <path d="M1 3h18v3H1ZM1 9h18v3H1ZM1 15h18v3H1Z" /></svg
+            ><svg
+              aria-hidden="true"
+              class="px closed"
+              viewBox="0 0 20 20"
+              focusable="false"
+              fill="currentColor"
+              fill-rule="evenodd"
+              shape-rendering="crispEdges"
+            >
+              <path d="M2 2h4v3h3v3h2V5h3V2h4v4h-3v3h-3v2h3v3h3v4h-4v-3h-3v-3H9v3H6v3H2v-4h3v-3h3V9H5V6H2Z" />
+            </svg>
+          </summary>
+        </details>
+        <nav id="nav" aria-label="Main">
+          <div class="tab group">
+            <div class="tab-head">
+              <a href="portfolio.html">Projects</a>
+              <button
+                hidden
+                type="button"
+                class="sub"
+                aria-label="Projects menu"
+                aria-controls="nav-portfolio"
+                aria-expanded="false"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M2 6h4v3h3v3h2V9h3V6h4v4h-3v3h-3v3H8v-3H5v-3H2Z" />
+                </svg>
+              </button>
+            </div>
+            <div id="nav-portfolio" class="drops">
+              <a href="portfolio.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/flag.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Project desk</a
+              ><a href="future-mississauga.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/towers.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Future Mississauga</a
+              ><a href="software.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/laptop.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Mac apps</a
+              ><a href="raycast.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/shortcut.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Raycast extensions</a
+              ><a href="cire.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/books.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Finance study guides</a
+              ><a href="synapse.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/item-synapse.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Play Synapse</a
+              >
+            </div>
+          </div>
+          <div class="tab"><a href="history.html">Experience</a></div>
+          <div class="tab"><a href="writing.html">Writing</a></div>
+          <div class="tab"><a href="story.html">Story</a></div>
+          <div class="tab"><a href="album.html" aria-current="page">Album</a></div>
+          <div class="tab group">
+            <div class="tab-head">
+              <a href="about.html">About &amp; contact</a>
+              <button
+                hidden
+                type="button"
+                class="sub"
+                aria-label="About &amp; contact menu"
+                aria-controls="nav-about"
+                aria-expanded="false"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M2 6h4v3h3v3h2V9h3V6h4v4h-3v3h-3v3H8v-3H5v-3H2Z" />
+                </svg>
+              </button>
+            </div>
+            <div id="nav-about" class="drops">
+              <a href="about.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/cardinal.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />About me</a
+              ><a href="about.html#contact"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/post.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Contact</a
+              ><a href="assets/Daniel-Sultan-Public-Resume.pdf?v=20261213f"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/page.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Résumé</a
+              ><a href="proof.html"
+                ><img
+                  class="sprite"
+                  src="assets/arcade/notes.svg"
+                  width="40"
+                  height="40"
+                  alt=""
+                  decoding="async"
+                />Credits</a
+              >
+            </div>
+          </div>
+        </nav>
+        <button type="button" class="tool lighting" hidden aria-label="Switch to night" title="Switch to night">
           <svg
             aria-hidden="true"
-            class="icon"
-            fill="none"
+            class="px moon"
+            viewBox="0 0 20 20"
             focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
+            fill="currentColor"
+            fill-rule="evenodd"
+            shape-rendering="crispEdges"
           >
-            <path d="m21 21-4.34-4.34"></path>
-            <circle cx="11" cy="11" r="8"></circle>
-          </svg>
-        </button>
-        <button aria-label="Switch to night" class="tool lighting" hidden title="Switch to night" type="button">
-          <svg aria-hidden="true" class="icon luna" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M9 1h7v3h-3v4h1v3h2v2h3v1h3v-1h2v4h-2v2h-2v2h-3v2H9v-1H6v-2H4v-2H2v-3H1V9h1V6h2V4h2V2h3Z"
-              fill="#091331"
-            ></path>
-            <path
-              d="M8 4h3v6h2v3h2v2h3v1h3v1h-2v2h-3v2h-6v-1H7v-2H5v-2H4v-2H3v-4h1V7h2V5h2Z"
-              fill="#fff8d8"
-            ></path></svg
-          ><svg aria-hidden="true" class="icon sol" fill="#ffdf5a" viewBox="0 0 24 24">
-            <path
-              d="M11 0h2v4h-2zM11 20h2v4h-2zM0 11h4v2H0zM20 11h4v2h-4zM3 3h3v3H3zM18 3h3v3h-3zM3 18h3v3H3zM18 18h3v3h-3zM9 6h6v1h2v2h1v6h-1v2h-2v1H9v-1H7v-2H6V9h1V7h2Z"
-            ></path>
-          </svg></button
-        ><button
-          aria-controls="journey-menu"
-          aria-expanded="false"
-          aria-label="Open menu"
-          class="tool menu"
-          hidden
-          type="button"
-        >
-          <svg
-            aria-hidden="true"
-            class="icon"
-            fill="none"
-            focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
-          >
-            <path d="M4 5h16"></path>
-            <path d="M4 12h16"></path>
-            <path d="M4 19h16"></path></svg
+            <path d="M7 1h5v3h-2v5h2v2h2v1h5v3h-2v2h-3v2H7v-2H4v-2H2v-3H1V7h2V4h2V3h2Z" /></svg
           ><svg
             aria-hidden="true"
-            class="icon"
-            fill="none"
+            class="px sun"
+            viewBox="0 0 20 20"
             focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
+            fill="currentColor"
+            fill-rule="evenodd"
+            shape-rendering="crispEdges"
           >
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
+            <path
+              d="M9 0h2v4H9ZM9 16h2v4H9ZM0 9h4v2H0ZM16 9h4v2h-4ZM2 2h3v3H2ZM15 2h3v3h-3ZM2 15h3v3H2ZM15 15h3v3h-3ZM7 5h6v2h2v6h-2v2H7v-2H5V7h2Z"
+            />
           </svg>
         </button>
       </div>
     </header>
     <main id="main" tabindex="-1">
-      <div class="frame">
-        <header class="album-title">
-          <h1>Album <img alt="" class="sprite title-icon" decoding="async" src="assets/arcade/camera.webp" /></h1>
-          <nav aria-label="Album years">
-            <a href="#year-2024">2024</a><a href="#year-2025">2025</a><a href="#year-2026">2026</a>
-          </nav>
-        </header>
-        <p class="album-lede">
-          Twenty drawings from my photos, sketches and projects. <a href="./#beginning">Read my story</a>
-        </p>
-        <section aria-labelledby="year-2024" class="album-year">
-          <h2 id="year-2024">2024</h2>
-          <div class="album-wall">
-            <figure class="memory" id="memory-01">
-              <a
-                aria-label="Enlarge Winter at Niagara"
-                class="photo-slot"
-                data-album="2024 · Winter at Niagara. A rainbow in the spray above the ice."
-                data-initial="0"
-                data-title="Album"
-                href="assets/arcade/snap-01.webp"
-              >
-                <img
-                  alt="A rainbow in the spray above the ice."
-                  decoding="async"
-                  height="336"
-                  src="assets/arcade/snap-01.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>Winter at Niagara</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-02">
-              <a
-                aria-label="Enlarge Back in June"
-                class="photo-slot"
-                data-album="2024 · Back in June. The falls from the water this time."
-                data-initial="1"
-                data-title="Album"
-                href="assets/arcade/snap-02.webp"
-              >
-                <img
-                  alt="The falls from the water this time."
-                  decoding="async"
-                  height="336"
-                  src="assets/arcade/snap-02.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>Back in June</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-03">
-              <a
-                aria-label="Enlarge Canada Day"
-                class="photo-slot"
-                data-album="2024 · Canada Day. Fireworks behind the clock tower at Celebration Square."
-                data-initial="2"
-                data-title="Album"
-                href="assets/arcade/snap-03.webp"
-              >
-                <img
-                  alt="Fireworks behind the clock tower at Celebration Square."
-                  decoding="async"
-                  height="336"
-                  src="assets/arcade/snap-03.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>Canada Day</h3></figcaption>
-            </figure>
-          </div>
-        </section>
-        <section aria-labelledby="year-2025" class="album-year">
-          <h2 id="year-2025">2025</h2>
-          <div class="album-wall">
-            <figure class="memory" id="memory-04">
-              <a
-                aria-label="Enlarge February"
-                class="photo-slot"
-                data-album="2025 · February. A selfie in front of a wall of little dots."
-                data-initial="3"
-                data-title="Album"
-                href="assets/arcade/snap-04.webp?v=curl1"
-              >
-                <img
-                  alt="A selfie in front of a wall of little dots."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-04.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>February</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-05">
-              <a
-                aria-label="Enlarge My bookshelf"
-                class="photo-slot"
-                data-album="2025 · My bookshelf. Calculus, electronics and a stack of paper cups."
-                data-initial="4"
-                data-title="Album"
-                href="assets/arcade/snap-05.webp"
-              >
-                <img
-                  alt="Calculus, electronics and a stack of paper cups."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-05.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>My bookshelf</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-06">
-              <a
-                aria-label="Enlarge March sunshine"
-                class="photo-slot"
-                data-album="2025 · March sunshine. A whole street reflected in my sunglasses."
-                data-initial="5"
-                data-title="Album"
-                href="assets/arcade/snap-06.webp?v=curl1"
-              >
-                <img
-                  alt="A whole street reflected in my sunglasses."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-06.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>March sunshine</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-07">
-              <a
-                aria-label="Enlarge Timber beams"
-                class="photo-slot"
-                data-album="2025 · Timber beams. The wooden beams behind me made the picture."
-                data-initial="6"
-                data-title="Album"
-                href="assets/arcade/snap-07.webp?v=curl1"
-              >
-                <img
-                  alt="The wooden beams behind me made the picture."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-07.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>Timber beams</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-08">
-              <a
-                aria-label="Enlarge Red on red"
-                class="photo-slot"
-                data-album="2025 · Red on red. My shirt and the Canadian flag almost match."
-                data-initial="7"
-                data-title="Album"
-                href="assets/arcade/snap-08.webp?v=curl1"
-              >
-                <img
-                  alt="My shirt and the Canadian flag almost match."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-08.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>Red on red</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-09">
-              <a
-                aria-label="Enlarge The poster wall"
-                class="photo-slot"
-                data-album="2025 · The poster wall. A black T-shirt in front of a very colourful bulletin board."
-                data-initial="8"
-                data-title="Album"
-                href="assets/arcade/snap-09.webp?v=curl1"
-              >
-                <img
-                  alt="A black T-shirt in front of a very colourful bulletin board."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-09.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>The poster wall</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-10">
-              <a
-                aria-label="Enlarge M City, June 26"
-                class="photo-slot"
-                data-album="2025 · M City, June 26. The crane above the parking lot."
-                data-initial="9"
-                data-title="Album"
-                href="assets/arcade/snap-10.webp"
-              >
-                <img
-                  alt="The crane above the parking lot."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-10.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>M City, June 26</h3>
-                <a class="related" href="./#parking-lot"
-                  >Follow the story
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-11">
-              <a
-                aria-label="Enlarge The yellow keys"
-                class="photo-slot"
-                data-album="2025 · The yellow keys. I can pick this keyboard out of a crowd."
-                data-initial="10"
-                data-title="Album"
-                href="assets/arcade/snap-11.webp"
-              >
-                <img
-                  alt="I can pick this keyboard out of a crowd."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-11.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>The yellow keys</h3>
-                <a class="related" href="software.html"
-                  >My Mac apps
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-12">
-              <a
-                aria-label="Enlarge November"
-                class="photo-slot"
-                data-album="2025 · November. Back in a classroom, with paper flowers on the pinboard."
-                data-initial="11"
-                data-title="Album"
-                href="assets/arcade/snap-12.webp?v=curl1"
-              >
-                <img
-                  alt="Back in a classroom, with paper flowers on the pinboard."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-12.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>November</h3></figcaption>
-            </figure>
-          </div>
-        </section>
-        <section aria-labelledby="year-2026" class="album-year">
-          <h2 id="year-2026">2026</h2>
-          <div class="album-wall">
-            <figure class="memory" id="memory-13">
-              <a
-                aria-label="Enlarge Side view, top view"
-                class="photo-slot"
-                data-album="2026 · Side view, top view. An exercise in drawing a computer mouse."
-                data-initial="12"
-                data-title="Album"
-                href="assets/arcade/snap-13.webp"
-              >
-                <img
-                  alt="An exercise in drawing a computer mouse."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-13.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption><h3>Side view, top view</h3></figcaption>
-            </figure>
-            <figure class="memory" id="memory-17">
-              <a
-                aria-label="Enlarge Eighteen"
-                class="photo-slot"
-                data-album="2026 · Eighteen. I made a GitHub repository for the occasion. It’s a number and a cake."
-                data-initial="13"
-                data-title="Album"
-                href="assets/arcade/snap-17.webp"
-              >
-                <img
-                  alt="I made a GitHub repository for the occasion. It’s a number and a cake."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-17.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Eighteen</h3>
-                <a class="related" href="https://github.com/itsdanielsultan/18.-"
-                  >The birthday post
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-14">
-              <a
-                aria-label="Enlarge Synapse"
-                class="photo-slot"
-                data-album="2026 · Synapse. I made the original memory game with grey felt tiles."
-                data-initial="14"
-                data-title="Album"
-                href="assets/arcade/snap-14.webp"
-              >
-                <img
-                  alt="I made the original memory game with grey felt tiles."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-14.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Synapse</h3>
-                <a class="related" href="synapse.html"
-                  >Play Synapse
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-15">
-              <a
-                aria-label="Enlarge Lifting washers"
-                class="photo-slot"
-                data-album="2026 · Lifting washers. A coil, a battery and a bowl of washers for my electromagnetic crane."
-                data-initial="15"
-                data-title="Album"
-                href="assets/arcade/snap-15.webp"
-              >
-                <img
-                  alt="A coil, a battery and a bowl of washers for my electromagnetic crane."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-15.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Lifting washers</h3>
-                <a class="related" href="portfolio.html#crane"
-                  >The physics project
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-16">
-              <a
-                aria-label="Enlarge Erindale"
-                class="photo-slot"
-                data-album="2026 · Erindale. The scale model Abdullah and I made for our community centre proposal."
-                data-initial="16"
-                data-title="Album"
-                href="assets/arcade/snap-16.webp"
-              >
-                <img
-                  alt="The scale model Abdullah and I made for our community centre proposal."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-16.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Erindale</h3>
-                <a class="related" href="portfolio.html#erindale"
-                  >See the proposal
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-18">
-              <a
-                aria-label="Enlarge Graduation"
-                class="photo-slot"
-                data-album="2026 · Graduation. One last photo in a cap and gown at The Woodlands."
-                data-initial="17"
-                data-title="Album"
-                href="assets/arcade/snap-18.webp?v=curl1"
-              >
-                <img
-                  alt="One last photo in a cap and gown at The Woodlands."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-18.webp?v=curl1"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Graduation</h3>
-                <a class="related" href="history.html#education"
-                  >Education and awards
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-19">
-              <a
-                aria-label="Enlarge Above Square One"
-                class="photo-slot"
-                data-album="2026 · Above Square One. Mississauga from a viewpoint I could only get in my model."
-                data-initial="18"
-                data-title="Album"
-                href="assets/arcade/snap-19.webp"
-              >
-                <img
-                  alt="Mississauga from a viewpoint I could only get in my model."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-19.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Above Square One</h3>
-                <a class="related" href="future-mississauga.html"
-                  >Explore the city
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-            <figure class="memory" id="memory-20">
-              <a
-                aria-label="Enlarge Three things on my desk"
-                class="photo-slot"
-                data-album="2026 · Three things on my desk. The skyline, my study guides and the laptop that connects them."
-                data-initial="19"
-                data-title="Album"
-                href="assets/arcade/snap-20.webp"
-              >
-                <img
-                  alt="The skyline, my study guides and the laptop that connects them."
-                  decoding="async"
-                  height="336"
-                  loading="lazy"
-                  src="assets/arcade/snap-20.webp"
-                  width="336"
-                />
-              </a>
-              <figcaption>
-                <h3>Three things on my desk</h3>
-                <a class="related" href="./#desk"
-                  >Visit the desk
-                  <svg aria-hidden="true" class="pix" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                    <path d="M13 4h2v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-2v-6H2v-4h11Z"></path></svg
-                ></a>
-              </figcaption>
-            </figure>
-          </div>
-        </section>
-      </div>
-    </main>
-    <dialog aria-labelledby="viewer-title" id="lightbox">
-      <div class="photo-header">
-        <h2 id="viewer-title">Gallery</h2>
-        <button aria-label="Close gallery" autofocus class="tool close" type="button">
-          <svg
-            aria-hidden="true"
-            class="icon"
-            fill="none"
-            focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
-          >
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
-          </svg>
-        </button>
-      </div>
-      <div class="stage"></div>
-      <div class="photo-footer">
-        <button aria-label="Previous image" class="tool previous" type="button">
-          <svg
-            aria-hidden="true"
-            class="icon"
-            fill="none"
-            focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
-          >
-            <path d="m15 18-6-6 6-6"></path>
-          </svg>
-        </button>
-        <div aria-atomic="true" aria-live="polite">
-          <p id="photo-caption"></p>
-          <span id="counter"></span>
-        </div>
-        <button aria-label="Next image" class="tool next" type="button">
-          <svg
-            aria-hidden="true"
-            class="icon"
-            fill="none"
-            focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
-          >
-            <path d="m9 18 6-6-6-6"></path>
-          </svg>
-        </button>
-      </div>
-    </dialog>
-    <footer class="footer">
-      <div class="frame">
-        <div class="get">
-          <h2>Get in touch</h2>
-          <nav aria-label="More links">
-            <a class="direct-mail" href="mailto:thedanielsultan@gmail.com"
-              ><svg
-                aria-hidden="true"
-                class="icon"
-                fill="none"
-                focusable="false"
-                stroke="currentColor"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="1.8"
-                viewBox="0 0 24 24"
-              >
-                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
-                <rect height="16" rx="2" width="20" x="2" y="4"></rect></svg
-              >Email</a
-            ><noscript
-              ><a href="contact.html#contact"
+      <div class="container album">
+        <h1>
+          <img class="sprite" src="assets/arcade/camera.svg" width="40" height="40" alt="" decoding="async" />Album
+        </h1>
+        <div class="photos" aria-live="polite" aria-atomic="true">
+          <figure class="memory" id="memory-01">
+            <span id="year-2024"></span>
+            <a
+              class="photograph"
+              data-title="Album"
+              data-album="Winter at Niagara · 2024"
+              data-caption="A rainbow in the mist above the ice at Niagara Falls."
+              aria-label="Enlarge Winter at Niagara"
+              href="assets/arcade/snap-01.webp"
+              ><img
+                src="assets/arcade/snap-01.webp"
+                alt="The falls in winter, with a rainbow in the spray."
+                width="336"
+                height="336" /><span class="tool"
                 ><svg
                   aria-hidden="true"
-                  class="icon"
-                  fill="none"
+                  class="px"
+                  viewBox="0 0 20 20"
                   focusable="false"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.8"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
-                  <rect height="16" rx="2" width="20" x="2" y="4"></rect></svg
-                >Email</a
-              ></noscript
-            ><a href="https://www.linkedin.com/in/daniel-sultan"
-              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                <path
-                  d="M3 1h18a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3a2 2 0 012-2ZM4.2 9.2v10.4h3.3V9.2ZM5.84 4a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8ZM9.5 9.2v10.4h3.2v-5.3c0-1.5.4-2.55 1.97-2.55 1.52 0 1.72 1.25 1.72 2.64v5.21h3.22v-5.9c0-2.81-.68-4.75-3.77-4.75a3.44 3.44 0 00-3.21 1.79V9.2Z"
+                  fill="currentColor"
                   fill-rule="evenodd"
-                ></path></svg
-              >LinkedIn</a
-            ><a href="https://github.com/itsdanielsultan"
-              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                <path
-                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                ></path></svg
-              >GitHub</a
-            ><a href="https://medium.com/@itsdanielsultan"
-              ><svg aria-hidden="true" class="icon" fill="currentColor" focusable="false" viewBox="0 0 24 24">
-                <path
-                  d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"
-                ></path></svg
-              >Medium</a
-            >
-          </nav>
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M1 1h7v3H4v4H1ZM12 1h7v7h-3V4h-4ZM1 12h3v4h4v3H1ZM16 12h3v7h-7v-3h4Z" /></svg></span
+            ></a>
+            <figcaption>
+              <span>2024</span>
+              <h2>Winter at Niagara</h2>
+              <p>A rainbow in the mist above the ice at Niagara Falls.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory" id="memory-03">
+            <a
+              class="photograph"
+              data-title="Album"
+              data-album="Canada Day · 2024"
+              data-caption="The fireworks went off right behind the clock tower at Celebration Square."
+              aria-label="Enlarge Canada Day"
+              href="assets/arcade/snap-03.webp"
+              ><img
+                src="assets/arcade/snap-03.webp"
+                alt="Golden fireworks over Mississauga City Hall."
+                width="336"
+                height="336" /><span class="tool"
+                ><svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M1 1h7v3H4v4H1ZM12 1h7v7h-3V4h-4ZM1 12h3v4h4v3H1ZM16 12h3v7h-7v-3h4Z" /></svg></span
+            ></a>
+            <figcaption>
+              <span>2024</span>
+              <h2>Canada Day</h2>
+              <p>The fireworks went off right behind the clock tower at Celebration Square.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory" id="memory-06">
+            <span id="year-2025"></span>
+            <a
+              class="photograph"
+              data-title="Album"
+              data-album="March sunshine · 2025"
+              data-caption="You can see the street reflected in my sunglasses."
+              aria-label="Enlarge March sunshine"
+              href="assets/arcade/snap-06.webp?v=curl1"
+              ><img
+                src="assets/arcade/snap-06.webp?v=curl1"
+                alt="Daniel outside on a sunny day, in a red shirt and sunglasses."
+                width="336"
+                height="336" /><span class="tool"
+                ><svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M1 1h7v3H4v4H1ZM12 1h7v7h-3V4h-4ZM1 12h3v4h4v3H1ZM16 12h3v7h-7v-3h4Z" /></svg></span
+            ></a>
+            <figcaption>
+              <span>2025</span>
+              <h2>March sunshine</h2>
+              <p>You can see the street reflected in my sunglasses.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory" id="memory-10">
+            <a
+              class="photograph"
+              data-title="Album"
+              data-album="M City · June 2025"
+              data-caption="A view of the towers from the other side of a rain-soaked parking lot."
+              aria-label="Enlarge M City"
+              href="assets/arcade/snap-10.webp"
+              ><img
+                src="assets/arcade/snap-10.webp"
+                alt="A crane above the M City towers."
+                width="336"
+                height="336" /><span class="tool"
+                ><svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M1 1h7v3H4v4H1ZM12 1h7v7h-3V4h-4ZM1 12h3v4h4v3H1ZM16 12h3v7h-7v-3h4Z" /></svg></span
+            ></a>
+            <figcaption>
+              <span>June 2025</span>
+              <h2>M City</h2>
+              <p>A view of the towers from the other side of a rain-soaked parking lot.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory" id="memory-15">
+            <span id="year-2026"></span>
+            <a
+              class="photograph"
+              data-title="Album"
+              data-album="My electromagnetic crane · 2026"
+              data-caption="I wound a coil, connected a battery and used the magnet to pick up washers."
+              aria-label="Enlarge My electromagnetic crane"
+              href="assets/arcade/snap-15.webp"
+              ><img
+                src="assets/arcade/snap-15.webp"
+                alt="A small crane lifting metal washers from a bowl on a desk."
+                width="336"
+                height="336" /><span class="tool"
+                ><svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M1 1h7v3H4v4H1ZM12 1h7v7h-3V4h-4ZM1 12h3v4h4v3H1ZM16 12h3v7h-7v-3h4Z" /></svg></span
+            ></a>
+            <figcaption>
+              <span>2026</span>
+              <h2>My electromagnetic crane</h2>
+              <p>I wound a coil, connected a battery and used the magnet to pick up washers.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory" id="memory-18">
+            <a
+              class="photograph"
+              data-title="Album"
+              data-album="Graduation · June 2026"
+              data-caption="One last photo in my cap and gown at The Woodlands."
+              aria-label="Enlarge Graduation"
+              href="assets/arcade/snap-18.webp?v=curl1"
+              ><img
+                src="assets/arcade/snap-18.webp?v=curl1"
+                alt="Daniel in a graduation cap and a red and gold stole."
+                width="336"
+                height="336" /><span class="tool"
+                ><svg
+                  aria-hidden="true"
+                  class="px"
+                  viewBox="0 0 20 20"
+                  focusable="false"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  shape-rendering="crispEdges"
+                >
+                  <path d="M1 1h7v3H4v4H1ZM12 1h7v7h-3V4h-4ZM1 12h3v4h4v3H1ZM16 12h3v7h-7v-3h4Z" /></svg></span
+            ></a>
+            <figcaption>
+              <span>June 2026</span>
+              <h2>Graduation</h2>
+              <p>One last photo in my cap and gown at The Woodlands.</p>
+            </figcaption>
+          </figure>
         </div>
-        <div class="tail">
-          <span>© 2026 Daniel Sultan</span><a href="about.html">About</a><a href="album.html">Album</a
-          ><a href="proof.html">Credits</a
-          ><a class="up" href="#top"
-            >Back to top
-            <svg
-              aria-hidden="true"
-              class="icon"
-              fill="none"
-              focusable="false"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-              viewBox="0 0 24 24"
-            >
-              <path d="m5 12 7-7 7 7"></path>
-              <path d="M12 19V5"></path></svg
-          ></a>
+        <div class="selector" hidden>
+          <div class="picks" role="group" aria-label="Choose a picture">
+            <button type="button" aria-label="Show Winter at Niagara, 2024" aria-controls="memory-01">
+              <img src="assets/arcade/snap-01.webp" alt="" width="100" height="100" /></button
+            ><button type="button" aria-label="Show Canada Day, 2024" aria-controls="memory-03">
+              <img src="assets/arcade/snap-03.webp" alt="" width="100" height="100" /></button
+            ><button type="button" aria-label="Show March sunshine, 2025" aria-controls="memory-06">
+              <img src="assets/arcade/snap-06.webp?v=curl1" alt="" width="100" height="100" /></button
+            ><button type="button" aria-label="Show M City, June 2025" aria-controls="memory-10">
+              <img src="assets/arcade/snap-10.webp" alt="" width="100" height="100" /></button
+            ><button type="button" aria-label="Show My electromagnetic crane, 2026" aria-controls="memory-15">
+              <img src="assets/arcade/snap-15.webp" alt="" width="100" height="100" /></button
+            ><button type="button" aria-label="Show Graduation, June 2026" aria-controls="memory-18">
+              <img src="assets/arcade/snap-18.webp?v=curl1" alt="" width="100" height="100" />
+            </button>
+          </div>
+          <div class="turns">
+            <button type="button" class="tool left" aria-label="Previous picture" title="Previous picture">
+              <svg
+                aria-hidden="true"
+                class="px"
+                viewBox="0 0 20 20"
+                focusable="false"
+                fill="currentColor"
+                fill-rule="evenodd"
+                shape-rendering="crispEdges"
+              >
+                <path d="M11 2H8v2H6v2H4v2H2v4h2v2h2v2h2v2h3v-3H9v-2H7v-1h12V8H7V7h2V5h2Z" />
+              </svg></button
+            ><span id="position"></span
+            ><button type="button" class="tool right" aria-label="Next picture" title="Next picture">
+              <svg
+                aria-hidden="true"
+                class="px"
+                viewBox="0 0 20 20"
+                focusable="false"
+                fill="currentColor"
+                fill-rule="evenodd"
+                shape-rendering="crispEdges"
+              >
+                <path d="M9 2h3v2h2v2h2v2h2v4h-2v2h-2v2h-2v2H9v-3h2v-2h2v-1H1V8h12V7h-2V5H9Z" />
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
-    </footer>
-    <dialog aria-label="Site search" class="finder">
-      <div class="find-line">
-        <svg
-          aria-hidden="true"
-          class="icon"
-          fill="none"
-          focusable="false"
-          stroke="currentColor"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="1.8"
-          viewBox="0 0 24 24"
-        >
-          <path d="m21 21-4.34-4.34"></path>
-          <circle cx="11" cy="11" r="8"></circle></svg
-        ><input
-          aria-label="Search this site"
-          autocomplete="off"
-          autofocus
-          placeholder="Search projects, work and more"
-          spellcheck="false"
-          type="search"
-        />
-        <button aria-label="Close search" class="tool close" type="button">
+    </main>
+    <footer class="tail">
+      <div class="container">
+        <span>© Daniel Sultan</span><a href="proof.html">Credits</a
+        ><a href="#top"
+          >Back to top
           <svg
             aria-hidden="true"
-            class="icon"
-            fill="none"
+            class="px"
+            viewBox="0 0 20 20"
             focusable="false"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.8"
-            viewBox="0 0 24 24"
+            fill="currentColor"
+            fill-rule="evenodd"
+            shape-rendering="crispEdges"
           >
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
-          </svg>
-        </button>
+            <path d="M9 2h2v2h3v3h3v3h-4V8h-2v10H8V8H6v2H2V7h3V4h4Z" /></svg
+        ></a>
       </div>
-      <nav aria-label="Search results"></nav>
-      <p role="status"></p>
+    </footer>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <div class="viewer-frame">
+        <div class="viewer-bar">
+          <h2 id="viewer-title">Illustration</h2>
+          <div class="zoom-tools">
+            <button type="button" class="tool minus" aria-label="Zoom out" title="Zoom out">
+              <svg
+                aria-hidden="true"
+                class="px"
+                viewBox="0 0 20 20"
+                focusable="false"
+                fill="currentColor"
+                fill-rule="evenodd"
+                shape-rendering="crispEdges"
+              >
+                <path d="M2 8h16v4H2Z" />
+              </svg></button
+            ><button type="button" id="fit" title="Fit artwork to screen" aria-label="Fit artwork to screen">
+              <span>1×</span></button
+            ><button type="button" class="tool plus" aria-label="Zoom in" title="Zoom in">
+              <svg
+                aria-hidden="true"
+                class="px"
+                viewBox="0 0 20 20"
+                focusable="false"
+                fill="currentColor"
+                fill-rule="evenodd"
+                shape-rendering="crispEdges"
+              >
+                <path d="M8 2h4v6h6v4h-6v6H8v-6H2V8h6Z" />
+              </svg>
+            </button>
+          </div>
+          <button type="button" class="tool close" aria-label="Close viewer" title="Close viewer">
+            <svg
+              aria-hidden="true"
+              class="px"
+              viewBox="0 0 20 20"
+              focusable="false"
+              fill="currentColor"
+              fill-rule="evenodd"
+              shape-rendering="crispEdges"
+            >
+              <path d="M2 2h4v3h3v3h2V5h3V2h4v4h-3v3h-3v2h3v3h3v4h-4v-3h-3v-3H9v3H6v3H2v-4h3v-3h3V9H5V6H2Z" />
+            </svg>
+          </button>
+        </div>
+        <div
+          class="stage"
+          tabindex="0"
+          role="group"
+          aria-label="Artwork. Scroll to zoom, drag to move. Use plus or minus to zoom and arrow keys to move."
+        >
+          <div class="viewport"></div>
+        </div>
+        <div class="viewer-info">
+          <button type="button" class="tool prev" aria-label="Previous image">
+            <svg
+              aria-hidden="true"
+              class="px"
+              viewBox="0 0 20 20"
+              focusable="false"
+              fill="currentColor"
+              fill-rule="evenodd"
+              shape-rendering="crispEdges"
+            >
+              <path d="M11 2H8v2H6v2H4v2H2v4h2v2h2v2h2v2h3v-3H9v-2H7v-1h12V8H7V7h2V5h2Z" />
+            </svg>
+          </button>
+          <div class="description" aria-live="polite" aria-atomic="true">
+            <span id="counter"></span>
+            <p id="caption"></p>
+          </div>
+          <button type="button" class="tool next" aria-label="Next image">
+            <svg
+              aria-hidden="true"
+              class="px"
+              viewBox="0 0 20 20"
+              focusable="false"
+              fill="currentColor"
+              fill-rule="evenodd"
+              shape-rendering="crispEdges"
+            >
+              <path d="M9 2h3v2h2v2h2v2h2v4h-2v2h-2v2h-2v2H9v-3h2v-2h2v-1H1V8h12V7h-2V5H9Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
     </dialog>
   </body>
 </html>

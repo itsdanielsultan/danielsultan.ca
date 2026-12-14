@@ -1,12 +1,18 @@
 # Daniel Sultan
 
-The home page follows nine moments from learning at home to working in personal banking. The story, album, projects, experience and contact details have direct links. On wide landscape screens the illustration sits beside the dialogue. On other screens the dialogue sits below the action.
+Serve the directory over HTTP. The site has no build step or runtime dependencies.
 
-## Review a change
+## Pages
 
-- Serve the site at the root of a static HTTP server. Check the title and last scene on a small phone, a landscape phone, a tablet, an ordinary laptop and an ultrawide display. Keep the character’s shoes on the rock and grass. Check that the text clears the skyline.
-- Click the character to change the jacket. Switch to night and check the backpack, shoes, face and hair. The jacket colour follows the small character on the chapter trail.
-- Use **Start story**, each arrow and the trail. Open a full scene, move between illustrations and press Escape. Repeat in the album. Check keyboard focus and reduced motion. Site search opens from its button. The site leaves browser shortcuts alone.
-- Switch desk views. Try all three objects, spin the miniature, move the skyline comparison, open a gallery, try a study question and play Synapse. Check filtering and contact links.
-- Review the published artwork, mobile sources, link previews and downloadable files. Keep original personal photos, reference sheets and working files out of the public tree.
-- Check the [credits](proof.html), [media notes](assets/work/SOURCES.md), résumé aliases and page titles after content changes.
+Use the cardinal to go home. The project desk links to the city, the two study guides, the Mac apps, the Raycast selection and the memory game. Experience, Writing, Story, Album and About & contact have their own URLs. The contact URL and old chapter anchors still work.
+
+## Checking a change
+
+1. Check that the navigation labels, order and controls match across the pages. Use Tab, Enter, arrow keys and Escape. The site leaves browser shortcuts alone.
+2. On the opening screen, select the jacket, change the light and open Story. Test all nine chapters and revisit one by its URL.
+3. Enlarge a landscape. Check plus, minus, 0, wheel, touch and arrow keys. The large view uses the same source pixels as the artwork on the page. Try all six album illustrations.
+4. At the desk, try all three objects and the cup. On the city page, move the divider by hand and with the keyboard. The left shows changes. The right is the existing city. Try all three views.
+5. Check both branches of the quiz, five memory rounds, replay and reset. Check the contact link and résumé. Test the narrowest screen in both orientations.
+6. Compare every link preview with its page. Keep unprocessed personal photos out of the public tree.
+
+The original drawings and source files are held separately. See proof.html for credits and licences.

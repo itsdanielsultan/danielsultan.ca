@@ -425,6 +425,7 @@ html:not(.js) .nav-tools {
   height: auto;
 }
 .opening p {
+  text-wrap: wrap;
   font: 700 min(2.04vw, 3.24svh)/1.14 var(--arcade);
   letter-spacing: -0.015em;
   max-width: none;

@@ -573,7 +573,7 @@ html:has(.home) {
   min-width: 0;
 }
 @media (prefers-reduced-motion: no-preference) {
-  html:has(.home) {
+  html:has(.home):not(.opening-chapter) {
     scroll-behavior: smooth;
   }
   .traveller {
@@ -1453,4 +1453,21 @@ html:not(.js) .travel {
 }
 [data-light="night"] .p-story .travel {
   color: #c4dbff;
+}
+
+/* Keep the photographer and the crane together on a narrow screen. */
+@media (max-aspect-ratio: 9/10) {
+  #parking-lot .vista {
+    max-height: 120vw;
+  }
+  #parking-lot .vista img {
+    object-position: 55% top;
+  }
+  #parking-lot .vista::after {
+    height: 14%;
+  }
+  #parking-lot .art-corner {
+    left: 12px;
+    right: auto;
+  }
 }

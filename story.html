@@ -32,14 +32,15 @@
     <link rel="preload" href="assets/arcade/cardinal-text.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add("js");
+      if (location.hash) document.documentElement.classList.add("opening-chapter");
       try {
         if (localStorage.getItem("ds-light") === "night") document.documentElement.dataset.light = "night";
       } catch {}
     </script>
     <link rel="stylesheet" href="screen.css?v=ds261213g" />
-    <link rel="stylesheet" href="journey.css?v=ds261213g" />
+    <link rel="stylesheet" href="journey.css?v=0fd7d9b404" />
     <script defer src="desk.js?v=ds261213g"></script>
-    <script defer src="journey.js?v=ds261213g"></script>
+    <script defer src="journey.js?v=44131499e2"></script>
     <script defer src="pixels.js?v=ds261213g"></script>
     <script defer src="viewer.js?v=ds261213g"></script>
   </head>

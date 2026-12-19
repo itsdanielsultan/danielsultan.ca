@@ -5,6 +5,13 @@
   const rail = document.querySelector(".trail");
   if (!rail) return;
   document.documentElement.classList.add("in-chapter");
+  // Open a shared link directly on its scene. Keep smooth movement for later chapter changes.
+  const initial = sections.find((scene) => location.hash === "#" + scene.id)?.querySelector(".scene-art");
+  if (initial) {
+    initial.fetchPriority = "high";
+    initial.loading = "eager";
+  }
+  addEventListener("pageshow", () => document.documentElement.classList.remove("opening-chapter"), { once: true });
   const walker = rail.querySelector(".traveller");
   let active = -2,
     pending = false;

@@ -19,9 +19,11 @@
       anchor = document.getElementById(key);
     const idx = pages.indexOf(anchor?.closest(".memory"));
     if (idx >= 0) select(idx);
-    else if (key.startsWith("memory-")) {
+    else if (/^memory-\d+$/.test(key)) {
       const n = Number(key.split("-")[1]);
-      select(n < 4 ? 0 : n < 13 ? 2 : 4);
+      const year = n < 4 ? 2024 : n < 13 ? 2025 : 2026;
+      const replacement = document.getElementById("year-" + year)?.closest(".memory");
+      select(Math.max(0, pages.indexOf(replacement)), true);
     } else select(0);
   }
   follow();
